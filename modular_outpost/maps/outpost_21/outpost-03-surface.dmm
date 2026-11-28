@@ -2276,10 +2276,6 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
-"ada" = (
-/obj/structure/reagent_dispensers/fueltank,
-/turf/simulated/floor/outdoors/ice/turfpack/muriki,
-/area/mine/unexplored/muriki/valleyeast)
 "adb" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 6
@@ -16841,14 +16837,10 @@
 	},
 /area/muriki/grounds/engi)
 "aKp" = (
-/obj/item/material/barbedwire/start_active,
-/turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
-/area/muriki/grounds/sec)
+/obj/structure/reagent_dispensers/fueltank,
+/turf/simulated/floor/outdoors/ice/turfpack/muriki,
+/area/mine/unexplored/muriki/valleyeast)
 "aKq" = (
-/obj/item/beartrap{
-	anchored = 1;
-	deployed = 1
-	},
 /obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/sec)
@@ -16868,10 +16860,13 @@
 /turf/simulated/floor/tiled/steel_grid,
 /area/medical/virology)
 "aKt" = (
-/obj/effect/floor_decal/milspec/cargo,
-/obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/tiled/techmaint,
-/area/shuttle/trawler)
+/obj/item/beartrap{
+	anchored = 1;
+	deployed = 1
+	},
+/obj/item/material/barbedwire/start_active,
+/turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
+/area/muriki/grounds/sec)
 "aKu" = (
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -16945,6 +16940,7 @@
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/mine/explored/muriki/mountaineast)
 "aKE" = (
+/obj/effect/floor_decal/milspec/cargo,
 /obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
@@ -17033,9 +17029,9 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aKS" = (
-/obj/item/material/barbedwire/start_active,
-/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
-/area/muriki/grounds/shutt)
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techmaint,
+/area/shuttle/trawler)
 "aKT" = (
 /obj/effect/floor_decal/industrial/warning/dust,
 /turf/simulated/floor/plating,
@@ -17045,9 +17041,9 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/med)
 "aKV" = (
-/obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/tiled/techfloor,
-/area/shuttle/trawler)
+/obj/item/material/barbedwire/start_active,
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/grounds/shutt)
 "aKW" = (
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
@@ -17056,19 +17052,16 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/sci)
 "aKY" = (
-/turf/simulated/floor/outdoors/snow/gravsnow/turfpack/muriki,
-/area/muriki/grounds/shutt)
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techfloor,
+/area/shuttle/trawler)
 "aKZ" = (
 /obj/structure/lattice,
 /turf/simulated/open,
 /area/muriki/crewstairwell)
 "aLa" = (
-/obj/machinery/atmospherics/unary/vent_pump/on{
-	dir = 1
-	},
-/obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/tiled/techmaint,
-/area/shuttle/trawler)
+/turf/simulated/floor/outdoors/snow/gravsnow/turfpack/muriki,
+/area/muriki/grounds/shutt)
 "aLb" = (
 /obj/effect/zone_divider,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
@@ -17113,8 +17106,11 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aLl" = (
-/obj/structure/barricade/sandbag,
-/turf/simulated/floor/tiled/techfloor,
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
 "aLm" = (
 /obj/structure/fence/electric{
@@ -17123,21 +17119,17 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/engineering/engine_room)
 "aLn" = (
-/obj/item/material/barbedwire/start_active,
-/turf/simulated/floor/glass,
-/area/security/brig/observation)
+/obj/structure/barricade/sandbag,
+/turf/simulated/floor/tiled/techfloor,
+/area/shuttle/trawler)
 "aLo" = (
 /obj/structure/prop/rock,
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aLp" = (
-/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/tiled/techfloor,
-/area/shuttle/trawler)
+/obj/item/material/barbedwire/start_active,
+/turf/simulated/floor/glass,
+/area/security/brig/observation)
 "aLq" = (
 /obj/structure/fence/electric_sign{
 	dir = 4
@@ -17151,15 +17143,17 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/engineering/engine_room)
 "aLs" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techfloor,
+/area/shuttle/trawler)
+"aLt" = (
 /obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
-"aLt" = (
-/obj/structure/barricade{
-	material = "steel"
-	},
-/turf/simulated/floor/tiled,
-/area/quartermaster/mining)
 "aLu" = (
 /obj/item/beartrap{
 	anchored = 1;
@@ -17176,13 +17170,11 @@
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aLx" = (
-/obj/machinery/porta_turret/alien/destroyed{
-	dir = 9
+/obj/structure/barricade{
+	material = "steel"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
-	outdoors = 1
-	},
-/area/muriki/grounds/shutt)
+/turf/simulated/floor/tiled,
+/area/quartermaster/mining)
 "aLy" = (
 /obj/structure/atmopost,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
@@ -17192,7 +17184,12 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/engi)
 "aLA" = (
-/turf/simulated/wall/plastihull,
+/obj/machinery/porta_turret/alien/destroyed{
+	dir = 9
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
 /area/muriki/grounds/shutt)
 "aLB" = (
 /obj/structure/trailblazer/blue,
@@ -17209,6 +17206,13 @@
 	},
 /area/mine/unexplored/muriki/mountaineast)
 "aLE" = (
+/turf/simulated/wall/plastihull,
+/area/muriki/grounds/shutt)
+"aLF" = (
+/obj/structure/trailblazer/yellow,
+/turf/simulated/floor/outdoors/ice/turfpack/muriki,
+/area/muriki/grounds/engi)
+"aLG" = (
 /obj/machinery/porta_turret/alien/destroyed{
 	dir = 10
 	},
@@ -17216,19 +17220,8 @@
 	outdoors = 1
 	},
 /area/muriki/grounds/shutt)
-"aLF" = (
-/obj/structure/trailblazer/yellow,
-/turf/simulated/floor/outdoors/ice/turfpack/muriki,
-/area/muriki/grounds/engi)
-"aLG" = (
-/obj/structure/catwalk,
-/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
-	outdoors = 1
-	},
-/area/muriki/grounds/shutt)
 "aLH" = (
 /obj/structure/catwalk,
-/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -17240,9 +17233,8 @@
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aLJ" = (
-/obj/machinery/porta_turret/alien/destroyed{
-	dir = 5
-	},
+/obj/structure/catwalk,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -17252,6 +17244,14 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aLL" = (
+/obj/machinery/porta_turret/alien/destroyed{
+	dir = 5
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/grounds/shutt)
+"aLM" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
@@ -17260,7 +17260,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
-"aLM" = (
+"aLN" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/brown/border,
 /obj/structure/barricade{
@@ -17268,13 +17268,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
-"aLN" = (
-/obj/structure/barricade{
-	material = "steel"
-	},
-/obj/item/material/barbedwire/start_active,
-/turf/simulated/floor/glass,
-/area/security/brig/observation)
 "aLO" = (
 /obj/structure/prop/rock/sharp,
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
@@ -17286,11 +17279,12 @@
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/mine/explored/muriki/river/hole)
 "aLQ" = (
-/obj/structure/hull_corner/long_vert{
-	dir = 6
+/obj/structure/barricade{
+	material = "steel"
 	},
-/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
-/area/muriki/grounds/shutt)
+/obj/item/material/barbedwire/start_active,
+/turf/simulated/floor/glass,
+/area/security/brig/observation)
 "aLR" = (
 /obj/structure/prop/rock/flat,
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
@@ -17302,8 +17296,10 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aLT" = (
-/obj/effect/auto_roof,
-/turf/simulated/wall/plastihull,
+/obj/structure/hull_corner/long_vert{
+	dir = 6
+	},
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aLU" = (
 /obj/structure/prop/rock/small,
@@ -17328,11 +17324,8 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aLZ" = (
-/obj/machinery/atmospherics/unary/engine{
-	dir = 1
-	},
 /obj/effect/auto_roof,
-/turf/simulated/floor,
+/turf/simulated/wall/plastihull,
 /area/muriki/grounds/shutt)
 "aMa" = (
 /obj/machinery/self_destruct,
@@ -17343,13 +17336,11 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/muriki/grounds/terraform)
 "aMc" = (
-/obj/machinery/door/airlock/angled_bay/external/red,
-/obj/structure/fans/hardlight/colorable/abductor,
-/obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
-/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
-	outdoors = 1
+/obj/machinery/atmospherics/unary/engine{
+	dir = 1
 	},
+/obj/effect/auto_roof,
+/turf/simulated/floor,
 /area/muriki/grounds/shutt)
 "aMd" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -17434,6 +17425,15 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/muriki/grounds/terraform)
 "aMn" = (
+/obj/machinery/door/airlock/angled_bay/external/red,
+/obj/structure/fans/hardlight/colorable/abductor,
+/obj/machinery/door/firedoor/glass,
+/obj/effect/auto_roof,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/grounds/shutt)
+"aMo" = (
 /obj/machinery/atmospherics/unary/engine{
 	dir = 1
 	},
@@ -17442,23 +17442,12 @@
 	outdoors = 1
 	},
 /area/muriki/grounds/shutt)
-"aMo" = (
+"aMp" = (
 /obj/structure/hull_corner/long_vert{
 	dir = 10
 	},
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
-"aMp" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/brown/border,
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/structure/barricade{
-	material = "steel"
-	},
-/turf/simulated/floor/tiled/dark,
-/area/maintenance/disposal)
 "aMq" = (
 /obj/structure/flora/ausbushes/reedbush,
 /turf/simulated/floor/water/turfpack/muriki,
@@ -17487,20 +17476,27 @@
 /turf/simulated/flesh,
 /area/muriki/processor/gland/space)
 "aMv" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/brown/border,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/barricade{
+	material = "steel"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/maintenance/disposal)
+"aMw" = (
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/glass,
 /area/security/brig/observation)
-"aMw" = (
-/obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
-/area/muriki/grounds/shutt)
 "aMx" = (
 /obj/structure/flora/mushroom,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/mine/explored/muriki/mountainnorth)
 "aMy" = (
-/obj/effect/auto_roof,
-/turf/simulated/floor/tiled/techfloor/grid,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aMz" = (
 /obj/effect/step_trigger/dephase_shadekin,
@@ -17508,6 +17504,10 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/terraform)
 "aMA" = (
+/obj/effect/auto_roof,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/muriki/grounds/shutt)
+"aMB" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
@@ -17520,19 +17520,6 @@
 /obj/structure/barricade{
 	material = "steel"
 	},
-/turf/simulated/floor/tiled,
-/area/maintenance/disposal)
-"aMB" = (
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
 "aMC" = (
@@ -17584,7 +17571,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/structure/barricade/sandbag,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
 "aMH" = (
@@ -17595,16 +17582,22 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/waste)
 "aMJ" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/barricade/sandbag,
+/turf/simulated/floor/tiled,
+/area/maintenance/disposal)
+"aMK" = (
 /obj/structure/table/rack/gun_rack/steel,
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/muriki/grounds/shutt)
-"aMK" = (
-/obj/machinery/door/airlock/angled_bay/external/red,
-/obj/structure/fans/hardlight/colorable/abductor,
-/obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
-/turf/simulated/floor/reinforced,
 /area/muriki/grounds/shutt)
 "aML" = (
 /obj/structure/prop/rock,
@@ -17615,10 +17608,11 @@
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/muriki/yard)
 "aMN" = (
-/obj/structure/table/rack/gun_rack/steel,
+/obj/machinery/door/airlock/angled_bay/external/red,
+/obj/structure/fans/hardlight/colorable/abductor,
+/obj/machinery/door/firedoor/glass,
 /obj/effect/auto_roof,
-/obj/effect/map_effect/event_explosions/start_explosion/small,
-/turf/simulated/floor/tiled/techfloor/grid,
+/turf/simulated/floor/reinforced,
 /area/muriki/grounds/shutt)
 "aMO" = (
 /obj/structure/prop/rock/ice,
@@ -17644,6 +17638,12 @@
 /turf/simulated/floor/plating,
 /area/medical/reception)
 "aMQ" = (
+/obj/structure/table/rack/gun_rack/steel,
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/start_explosion/small,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/muriki/grounds/shutt)
+"aMR" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
 	},
@@ -17653,7 +17653,7 @@
 /obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
-"aMR" = (
+"aMS" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
 	},
@@ -17663,7 +17663,7 @@
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
-"aMS" = (
+"aMT" = (
 /obj/machinery/atmospherics/unary/engine{
 	dir = 1
 	},
@@ -17671,25 +17671,25 @@
 	outdoors = 1
 	},
 /area/muriki/grounds/shutt)
-"aMT" = (
+"aMU" = (
 /obj/structure/bed/chair/bay/shuttle{
 	dir = 4
 	},
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/muriki/grounds/shutt)
-"aMU" = (
+"aMV" = (
 /obj/effect/auto_roof,
 /turf/simulated/floor/blackhole,
 /area/muriki/grounds/shutt)
-"aMV" = (
+"aMW" = (
 /obj/structure/bed/chair/bay/shuttle{
 	dir = 8
 	},
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/muriki/grounds/shutt)
-"aMW" = (
+"aMX" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
 	},
@@ -17701,24 +17701,12 @@
 	},
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/waste)
-"aMX" = (
+"aMY" = (
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/danger/corner{
 	dir = 8
-	},
-/obj/structure/barricade{
-	material = "steel"
-	},
-/turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
-"aMY" = (
-/obj/effect/floor_decal/borderfloor/corner{
-	dir = 4
-	},
-/obj/effect/floor_decal/industrial/danger/corner{
-	dir = 4
 	},
 /obj/structure/barricade{
 	material = "steel"
@@ -17734,11 +17722,19 @@
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/muriki/yard)
 "aNc" = (
-/obj/structure/railing,
-/obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/plating,
+/obj/effect/floor_decal/borderfloor/corner{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/danger/corner{
+	dir = 4
+	},
+/obj/structure/barricade{
+	material = "steel"
+	},
+/turf/simulated/floor/tiled,
 /area/muriki/tramstation/waste)
 "aNd" = (
+/obj/structure/railing,
 /obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/waste)
@@ -17769,11 +17765,11 @@
 	},
 /area/specialty/stowaway_clubhouse)
 "aNj" = (
-/obj/structure/barricade/sandbag,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/waste)
 "aNk" = (
-/obj/item/material/barbedwire/start_active,
+/obj/structure/barricade/sandbag,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/waste)
 "aNl" = (
@@ -17791,6 +17787,17 @@
 /turf/simulated/floor/plating,
 /area/maintenance/wastedisposal)
 "aNo" = (
+/obj/item/material/barbedwire/start_active,
+/turf/simulated/floor/plating,
+/area/muriki/tramstation/waste)
+"aNp" = (
+/obj/structure/sign/warning/high_voltage{
+	pixel_x = -32
+	},
+/obj/effect/zone_divider,
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/grounds/tramborder)
+"aNq" = (
 /obj/item/beartrap{
 	anchored = 1;
 	deployed = 1
@@ -17800,36 +17807,17 @@
 	},
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
-"aNp" = (
-/obj/structure/sign/warning/high_voltage{
-	pixel_x = -32
-	},
-/obj/effect/zone_divider,
-/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
-/area/muriki/grounds/tramborder)
-"aNq" = (
+"aNr" = (
 /obj/effect/auto_roof,
 /obj/machinery/porta_turret/alien/destroyed,
 /turf/simulated/floor,
 /area/muriki/grounds/shutt)
-"aNr" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 9
-	},
-/obj/effect/floor_decal/industrial/danger{
-	dir = 9
-	},
-/obj/structure/barricade{
-	material = "steel"
-	},
-/turf/simulated/floor/tiled/steel_grid,
-/area/muriki/tramstation/waste)
 "aNs" = (
 /obj/effect/floor_decal/borderfloor{
-	dir = 5
+	dir = 9
 	},
 /obj/effect/floor_decal/industrial/danger{
-	dir = 5
+	dir = 9
 	},
 /obj/structure/barricade{
 	material = "steel"
@@ -17846,11 +17834,17 @@
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/mine/unexplored/muriki/valleyeast)
 "aNv" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 5
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 5
+	},
 /obj/structure/barricade{
 	material = "steel"
 	},
-/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
-/area/muriki/grounds/shutt)
+/turf/simulated/floor/tiled/steel_grid,
+/area/muriki/tramstation/waste)
 "aNw" = (
 /obj/effect/floor_decal/corner_kafel/white/diagonal,
 /obj/structure/cable/green{
@@ -17868,7 +17862,6 @@
 /turf/simulated/floor/tiled/kafel_full,
 /area/crew_quarters/kitchen)
 "aNx" = (
-/obj/effect/zone_divider,
 /obj/structure/barricade{
 	material = "steel"
 	},
@@ -17893,10 +17886,11 @@
 /turf/simulated/floor/plating/external/turfpack/muriki,
 /area/mine/unexplored/muriki/mountaineast)
 "aNC" = (
-/obj/machinery/atmospherics/unary/engine,
-/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
-	outdoors = 1
+/obj/effect/zone_divider,
+/obj/structure/barricade{
+	material = "steel"
 	},
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aND" = (
 /obj/structure/prop/rock/round,
@@ -17907,9 +17901,10 @@
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/tramborder)
 "aNF" = (
-/obj/structure/bed/chair/bay/shuttle,
-/obj/effect/auto_roof,
-/turf/simulated/floor/tiled/techfloor/grid,
+/obj/machinery/atmospherics/unary/engine,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
 /area/muriki/grounds/shutt)
 "aNG" = (
 /obj/machinery/door/firedoor/glass/hidden{
@@ -17918,9 +17913,10 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/bridge/hallway)
 "aNH" = (
-/obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
-/area/muriki/grounds/tramborder)
+/obj/structure/bed/chair/bay/shuttle,
+/obj/effect/auto_roof,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/muriki/grounds/shutt)
 "aNI" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/beige/border,
@@ -17938,8 +17934,8 @@
 /area/quartermaster/foyer)
 "aNJ" = (
 /obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/outdoors/ice/turfpack/muriki,
-/area/muriki/grounds/shutt)
+/turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
+/area/muriki/grounds/tramborder)
 "aNK" = (
 /obj/structure/flora/mushroom,
 /turf/simulated/floor/tiled/milspec/raised/turfpack/muriki,
@@ -17968,12 +17964,8 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/yard)
 "aNP" = (
-/obj/structure/window/reinforced/survival_pod,
-/obj/structure/salvageable/console{
-	dir = 1
-	},
-/obj/effect/auto_roof,
-/turf/simulated/floor/tiled/techfloor/grid,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aNQ" = (
 /obj/structure/flora/mushroom,
@@ -17982,18 +17974,20 @@
 	},
 /area/mine/explored/muriki/river/hole)
 "aNR" = (
+/obj/structure/window/reinforced/survival_pod,
+/obj/structure/salvageable/console{
+	dir = 1
+	},
+/obj/effect/auto_roof,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/muriki/grounds/shutt)
+"aNS" = (
 /obj/machinery/door/window/survival_pod{
 	dir = 2
 	},
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/muriki/grounds/shutt)
-"aNS" = (
-/obj/structure/barricade{
-	material = "steel"
-	},
-/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
-/area/muriki/grounds/sec)
 "aNT" = (
 /obj/structure/prop/rock/round,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
@@ -18003,12 +17997,11 @@
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/civ)
 "aNV" = (
-/obj/structure/bed/chair/bay/chair/padded/purple{
-	dir = 1
+/obj/structure/barricade{
+	material = "steel"
 	},
-/obj/effect/auto_roof,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/muriki/grounds/shutt)
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/grounds/sec)
 "aNW" = (
 /obj/random/landmine,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
@@ -18017,6 +18010,13 @@
 /obj/structure/prop/rock/small/alt,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/civ)
+"aNY" = (
+/obj/structure/bed/chair/bay/chair/padded/purple{
+	dir = 1
+	},
+/obj/effect/auto_roof,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/muriki/grounds/shutt)
 "aNZ" = (
 /obj/item/beartrap{
 	anchored = 1;
@@ -36432,7 +36432,10 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/structure/disposalpipe/junction,
+/obj/structure/disposalpipe/junction{
+	dir = 1;
+	icon_state = "pipe-j2"
+	},
 /turf/simulated/floor/tiled/steel,
 /area/hallway/secondary/exit)
 "ecm" = (
@@ -97041,7 +97044,7 @@ aGP
 aGP
 aGP
 eoE
-aMW
+aMX
 vaN
 hIW
 oIq
@@ -97364,8 +97367,8 @@ aGP
 aGP
 aGP
 aGP
-aNr
-aMX
+aNs
+aMY
 vaN
 kXY
 jwu
@@ -98984,8 +98987,8 @@ aGP
 aGP
 aeC
 aGP
-aNs
-aMY
+aNv
+aNc
 vaN
 kXY
 rPM
@@ -99147,7 +99150,7 @@ aGP
 aGP
 aGP
 gIo
-aMW
+aMX
 vaN
 vSh
 lQL
@@ -99309,10 +99312,10 @@ aGP
 aGP
 aGP
 gAF
-aMW
+aMX
 amC
 kXY
-aMp
+aMv
 foE
 biC
 aun
@@ -100605,7 +100608,7 @@ wUG
 cOq
 cOq
 jHV
-aNc
+aNd
 oYY
 klO
 lzA
@@ -100767,11 +100770,11 @@ wUG
 cOq
 cOq
 jHV
-aNc
+aNd
 oYY
-aMA
-aLL
-aLL
+aMB
+aLM
+aLM
 yiH
 awi
 amM
@@ -100929,11 +100932,11 @@ wUG
 cOq
 cOq
 jHV
-aNc
+aNd
 oYY
 crK
 wjC
-aLL
+aLM
 akX
 qAN
 vtA
@@ -101092,7 +101095,7 @@ cOq
 cOq
 jHV
 igC
-aMQ
+aMR
 huB
 emb
 jSy
@@ -101253,9 +101256,9 @@ wUG
 cOq
 cOq
 jHV
-aNd
+aNj
 oYY
-aMB
+aMG
 vaN
 jwV
 pvP
@@ -101415,11 +101418,11 @@ wUG
 cOq
 cOq
 jHV
-aNd
-aMQ
+aNj
+aMR
 qit
 vaN
-aLM
+aLN
 avy
 tph
 toQ
@@ -101576,10 +101579,10 @@ cOq
 wUG
 cOq
 cOq
-aNj
-aNj
-aMR
-aMG
+aNk
+aNk
+aMS
+aMJ
 hcT
 xze
 avz
@@ -101738,8 +101741,8 @@ cOq
 wUG
 cOq
 cOq
-aNk
-aNk
+aNo
+aNo
 jqI
 xEF
 gAm
@@ -101900,7 +101903,7 @@ cOq
 wUG
 cOq
 cOq
-aNk
+aNo
 igC
 wpx
 fOy
@@ -102062,7 +102065,7 @@ cOq
 wUG
 cOq
 cOq
-aNk
+aNo
 igC
 oYY
 qId
@@ -102224,7 +102227,7 @@ mWW
 fhe
 cOq
 cOq
-aNk
+aNo
 igC
 oYY
 hqG
@@ -102386,9 +102389,9 @@ cOq
 cOq
 cOq
 cOq
-aNk
+aNo
 igC
-aMQ
+aMR
 nfs
 aQw
 oBL
@@ -103030,9 +103033,9 @@ bfT
 bfT
 bfT
 bfT
-aNH
-aNH
-aNH
+aNJ
+aNJ
+aNJ
 qDk
 lTy
 qVJ
@@ -103364,7 +103367,7 @@ jbS
 jbS
 oLo
 wIv
-aLt
+aLx
 wCM
 tVm
 uut
@@ -106770,7 +106773,7 @@ act
 qVQ
 ady
 ady
-aKt
+aKE
 ady
 bhD
 aeh
@@ -106929,10 +106932,10 @@ aal
 aal
 abZ
 acu
-aLp
-aLa
+aLs
+aLl
 bhD
-aKE
+aKS
 bhD
 adV
 aei
@@ -107092,8 +107095,8 @@ abM
 aca
 avw
 acR
-aKV
-aKV
+aKY
+aKY
 pAZ
 pAZ
 adn
@@ -107253,8 +107256,8 @@ aby
 abN
 acb
 pAZ
-aKV
-aKV
+aKY
+aKY
 adn
 adz
 adG
@@ -107415,8 +107418,8 @@ abz
 aal
 dCZ
 acv
-aLl
-aLl
+aLn
+aLn
 ifl
 aal
 aal
@@ -110460,7 +110463,7 @@ aIh
 aqS
 aID
 aqq
-aNH
+aNJ
 aHB
 aHB
 asV
@@ -110784,7 +110787,7 @@ aIh
 aIh
 aID
 aHB
-aNH
+aNJ
 aHB
 aPi
 asV
@@ -110946,7 +110949,7 @@ aIh
 aIh
 aIE
 aHB
-aNH
+aNJ
 aPi
 aPi
 asV
@@ -113376,7 +113379,7 @@ aIH
 aIH
 aqO
 aHB
-aNH
+aNJ
 aPi
 aHB
 asV
@@ -115982,7 +115985,7 @@ uMJ
 uMJ
 apc
 eWW
-aNH
+aNJ
 bfT
 bfT
 bfT
@@ -128461,11 +128464,11 @@ aqi
 aqi
 aqi
 aQL
-aNS
-aNS
-aNS
-aNS
-aNS
+aNV
+aNV
+aNV
+aNV
+aNV
 aQL
 aBK
 aqi
@@ -128642,7 +128645,7 @@ vEe
 vEe
 nYj
 aqp
-aKp
+aKq
 oBE
 ann
 ann
@@ -128804,7 +128807,7 @@ dHT
 vEe
 aqi
 aqi
-aKp
+aKq
 oBE
 bnE
 bnE
@@ -128966,7 +128969,7 @@ dHT
 vEe
 aqi
 aqi
-aKp
+aKq
 oBE
 xgw
 xgw
@@ -129128,7 +129131,7 @@ uMF
 vEe
 aqi
 xgD
-aKp
+aKq
 oBE
 xgw
 xgw
@@ -129290,7 +129293,7 @@ dHT
 vEe
 aqi
 xgD
-aKp
+aKq
 oBE
 xgw
 xgw
@@ -129452,7 +129455,7 @@ tDT
 vEe
 aqi
 xgD
-aKq
+aKt
 oBE
 oBE
 oBE
@@ -129927,11 +129930,11 @@ amn
 fWC
 iqv
 qah
-aLN
-aLN
-aLN
-aLN
-aLN
+aLQ
+aLQ
+aLQ
+aLQ
+aLQ
 dHT
 dHT
 dHT
@@ -130090,10 +130093,10 @@ csu
 jkt
 qah
 lnx
-aMv
-aMv
-aMv
-aLN
+aMw
+aMw
+aMw
+aLQ
 dHT
 dHT
 dHT
@@ -130254,8 +130257,8 @@ oRo
 aSC
 aSB
 aTR
-aMv
-aLN
+aMw
+aLQ
 dHT
 dHT
 dHT
@@ -130416,8 +130419,8 @@ qah
 aWP
 iXR
 aSx
-aMv
-aLN
+aMw
+aLQ
 dHT
 dHT
 mRO
@@ -130578,8 +130581,8 @@ aWa
 aTT
 iXR
 aTS
-aMv
-aLN
+aMw
+aLQ
 dHT
 dHT
 dHT
@@ -130740,11 +130743,11 @@ aWa
 aTU
 aWO
 aTS
-aMv
-aLN
-aLn
-aLn
-aLn
+aMw
+aLQ
+aLp
+aLp
+aLp
 vEe
 aqi
 xgD
@@ -140949,8 +140952,8 @@ qIt
 qIt
 qIt
 qPM
-aKY
-aKY
+aLa
+aLa
 bfQ
 bfQ
 bfQ
@@ -141112,8 +141115,8 @@ aGo
 atj
 aGo
 aGo
-aKY
-aKY
+aLa
+aLa
 bfQ
 bfQ
 bfQ
@@ -141274,7 +141277,7 @@ pjW
 pjW
 pjW
 pjW
-aKY
+aLa
 aGo
 aGo
 aGo
@@ -141436,7 +141439,7 @@ aHu
 oGL
 oGL
 pjW
-aKY
+aLa
 pjW
 aGo
 aGo
@@ -141598,7 +141601,7 @@ pjW
 oGL
 oGL
 oGL
-aKY
+aLa
 pjW
 pjW
 pjW
@@ -141760,7 +141763,7 @@ pjW
 oGL
 oGL
 oGL
-aKY
+aLa
 oGL
 pjW
 pjW
@@ -141912,17 +141915,17 @@ bfQ
 bfQ
 bfQ
 bfQ
-aNv
 aNx
-aNv
-aNo
+aNC
+aNx
+aNq
 aGo
 aGo
 pjW
 oGL
 oGL
 oGL
-aKY
+aLa
 oGL
 oGL
 oGL
@@ -142084,7 +142087,7 @@ pjW
 aHt
 pjW
 oGL
-aKY
+aLa
 oGL
 aHl
 oGL
@@ -142246,7 +142249,7 @@ aGo
 aGo
 bzZ
 pjW
-aKY
+aLa
 oGL
 oGL
 pjW
@@ -142408,7 +142411,7 @@ aGo
 aGo
 pjW
 pjW
-aKY
+aLa
 oGL
 oGL
 pjW
@@ -142570,7 +142573,7 @@ aGo
 aGo
 aGo
 pjW
-aKY
+aLa
 pjW
 pjW
 pjW
@@ -142732,7 +142735,7 @@ aGo
 aGo
 aGo
 aGo
-aKY
+aLa
 aGo
 aGo
 aGo
@@ -142893,9 +142896,9 @@ bfQ
 bfQ
 bfQ
 aGo
-aKY
-aKY
-aKY
+aLa
+aLa
+aLa
 aGo
 aUx
 aGo
@@ -143058,7 +143061,7 @@ bfQ
 bfQ
 bfQ
 bfQ
-aKS
+aKV
 aUw
 bfQ
 bfQ
@@ -144339,7 +144342,7 @@ aOB
 aqw
 akr
 aHs
-aMw
+aMy
 pjW
 pjW
 oGL
@@ -144501,8 +144504,8 @@ aHR
 aOB
 akr
 aGo
-aMw
-aNJ
+aMy
+aNP
 oGL
 oGL
 aHL
@@ -144827,8 +144830,8 @@ akr
 bfQ
 aGo
 pjW
-aNJ
-aNJ
+aNP
+aNP
 aHK
 aGo
 pjW
@@ -144989,14 +144992,14 @@ akr
 bfQ
 aGo
 aGo
-aMw
+aMy
 aGo
 aCB
 aGo
 aGo
 aGo
-aMw
-aMw
+aMy
+aMy
 bfQ
 kaq
 aNm
@@ -145152,15 +145155,15 @@ bfQ
 bfQ
 bfQ
 bfQ
-aLs
+aLt
 bfQ
-aLs
-aLs
-aLs
+aLt
+aLt
+aLt
 bfQ
-aLs
-aLs
-aLx
+aLt
+aLt
+aLA
 mAK
 kaq
 aNm
@@ -145310,19 +145313,19 @@ aHR
 aHR
 aqw
 akr
-aLs
+aLt
 bfQ
 bfQ
 bfQ
 bfQ
-aNC
+aNF
+aLZ
+aLZ
+aMT
+bfQ
+bfQ
 aLT
-aLT
-aMS
-bfQ
-bfQ
-aLQ
-aLA
+aLE
 kaq
 aNm
 mAK
@@ -145473,18 +145476,18 @@ aNX
 aqw
 akr
 bfQ
-aLx
+aLA
 bfQ
 bfQ
-aLQ
 aLT
-aLT
-aLT
-aLT
-aLT
-aLT
-aLT
-aLE
+aLZ
+aLZ
+aLZ
+aLZ
+aLZ
+aLZ
+aLZ
+aLG
 bfQ
 mAK
 kaq
@@ -145635,19 +145638,19 @@ aqw
 aqw
 aOx
 bfQ
-aLT
-aOb
-aLT
-aLT
-aLT
-aMT
-aMT
-aMT
-aMJ
-aLT
 aLZ
+aOb
+aLZ
+aLZ
+aLZ
+aMU
+aMU
+aMU
+aMK
+aLZ
+aMc
 bfQ
-aLs
+aLt
 kaq
 aNm
 mAK
@@ -145797,19 +145800,19 @@ aqw
 aqw
 aOz
 aOo
-aLT
+aLZ
 aOd
-aNV
-aNP
-aNF
-aMU
-aMU
-aMU
-aLT
-aLT
-aLT
-aLG
-aLs
+aNY
+aNR
+aNH
+aMV
+aMV
+aMV
+aLZ
+aLZ
+aLZ
+aLH
+aLt
 aNy
 mAK
 mAK
@@ -145957,20 +145960,20 @@ aex
 aqw
 aqw
 aqw
-aLx
-aLT
-aLT
+aLA
+aLZ
+aLZ
 aOh
-aMy
-aNR
-aMy
-aMU
-aNq
-aMU
-aMK
-aMy
-aMc
-aLH
+aMA
+aNS
+aMA
+aMV
+aNr
+aMV
+aMN
+aMA
+aMn
+aLJ
 bfQ
 bfQ
 mAK
@@ -146121,18 +146124,18 @@ aqw
 aqw
 aOz
 aOt
-aLT
+aLZ
 aOh
-aNV
-aNP
-aNF
-aMU
-aMU
-aMU
-aLT
-aLT
-aLT
-aLG
+aNY
+aNR
+aNH
+aMV
+aMV
+aMV
+aLZ
+aLZ
+aLZ
+aLH
 bfQ
 bfQ
 mAK
@@ -146283,17 +146286,17 @@ aqw
 aNT
 aOz
 aOu
-aLT
+aLZ
 aOb
-aLT
-aLT
-aLT
-aMV
-aMV
-aMV
-aMN
-aLT
-aMn
+aLZ
+aLZ
+aLZ
+aMW
+aMW
+aMW
+aMQ
+aLZ
+aMo
 bfQ
 bfQ
 fKh
@@ -146445,18 +146448,18 @@ aqw
 aqw
 aOz
 bfQ
-aLJ
+aLL
 bfQ
 bfQ
-aMo
-aLT
-aLT
-aLT
-aLT
-aLT
-aLT
-aLT
-aLE
+aMp
+aLZ
+aLZ
+aLZ
+aLZ
+aLZ
+aLZ
+aLZ
+aLG
 bfQ
 mAK
 fKh
@@ -146611,14 +146614,14 @@ bfQ
 bfQ
 bfQ
 bfQ
-aNC
-aLT
-aLT
-aMS
+aNF
+aLZ
+aLZ
+aMT
 bfQ
 bfQ
-aMo
-aLA
+aMp
+aLE
 aBB
 aBA
 aBA
@@ -146780,7 +146783,7 @@ bfQ
 bfQ
 bfQ
 bfQ
-aLJ
+aLL
 bfQ
 mAK
 mAK
@@ -149055,7 +149058,7 @@ mAK
 aiR
 aiR
 aiR
-ada
+aKp
 aiU
 aiU
 aiU
