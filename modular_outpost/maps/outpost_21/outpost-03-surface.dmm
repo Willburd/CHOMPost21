@@ -18261,9 +18261,7 @@
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aOu" = (
-/obj/machinery/shipsensors{
-	dir = 1
-	},
+/obj/structure/prop/machine/bsb_off,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -21540,6 +21538,16 @@
 	},
 /turf/simulated/floor/wood/turfpack/muriki,
 /area/specialty/stowaway_clubhouse)
+"aWn" = (
+/obj/effect/auto_roof,
+/obj/machinery/porta_turret/alien/destroyed{
+	pixel_y = 1;
+	dir = 5
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
 "aWo" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
@@ -22745,6 +22753,13 @@
 	},
 /obj/effect/floor_decal/corner/white{
 	dir = 10
+	},
+/obj/machinery/button/remote/blast_door{
+	dir = 1;
+	id = "sensitive_lock";
+	name = "Sensitive Area Lockdown";
+	pixel_x = -5;
+	pixel_y = -25
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/bridge)
@@ -24129,6 +24144,15 @@
 	},
 /turf/simulated/floor/plating,
 /area/bridge)
+"bav" = (
+/obj/effect/auto_roof,
+/obj/machinery/atmospherics/unary/engine{
+	dir = 4
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
 "baw" = (
 /obj/effect/floor_decal/corner/white{
 	dir = 6
@@ -28099,6 +28123,15 @@
 	outdoors = 1
 	},
 /area/muriki/grounds/engi)
+"biG" = (
+/obj/effect/auto_roof,
+/obj/machinery/atmospherics/unary/engine{
+	dir = 8
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
 "biH" = (
 /obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
@@ -29183,6 +29216,85 @@
 	outdoors = 0
 	},
 /area/muriki/grounds/sci)
+"bli" = (
+/obj/structure/hull_corner/long_horiz{
+	dir = 5
+	},
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/yard)
+"blj" = (
+/obj/effect/auto_roof,
+/obj/machinery/porta_turret/alien/destroyed{
+	dir = 5
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blk" = (
+/obj/effect/auto_roof,
+/obj/structure/prop/machine/bsb_off,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"bll" = (
+/obj/structure/window/reinforced/survival_pod{
+	dir = 4
+	},
+/obj/structure/window/reinforced/survival_pod{
+	dir = 1
+	},
+/obj/structure/grille/bay,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 8
+	},
+/obj/structure/window/reinforced/survival_pod,
+/obj/effect/auto_roof,
+/turf/simulated/floor,
+/area/muriki/yard)
+"blm" = (
+/obj/effect/auto_roof,
+/obj/structure/bed/chair/bay/shuttle{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"bln" = (
+/obj/structure/table/rack/gun_rack/steel,
+/obj/effect/auto_roof,
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"blo" = (
+/obj/structure/hull_corner{
+	dir = 4
+	},
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/yard)
+"blp" = (
+/obj/effect/auto_roof,
+/obj/structure/salvageable/console{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"blq" = (
+/obj/effect/auto_roof,
+/obj/structure/bed/chair/bay/chair/padded/purple{
+	dir = 8
+	},
+/turf/simulated/floor/blackhole/grate/turfpack/muriki,
+/area/muriki/yard)
+"blr" = (
+/obj/effect/auto_roof,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 4
+	},
+/obj/structure/salvageable/console{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
 "bls" = (
 /obj/item/tool/wrench/pipe,
 /obj/structure/cable/yellow{
@@ -29192,12 +29304,118 @@
 	outdoors = 1
 	},
 /area/engineering/engine_room)
+"blt" = (
+/obj/effect/auto_roof,
+/obj/structure/bed/chair/bay/shuttle{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"blu" = (
+/obj/effect/auto_roof,
+/obj/effect/decal/cleanable/blood/old,
+/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/gewehrwolf,
+/turf/simulated/floor/blackhole/turfpack/muriki,
+/area/muriki/yard)
+"blv" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/blackhole/turfpack/muriki,
+/area/muriki/yard)
+"blw" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/turf/simulated/floor/blackhole/turfpack/muriki,
+/area/muriki/yard)
+"blx" = (
+/obj/structure/catwalk,
+/obj/effect/auto_roof,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"bly" = (
+/obj/effect/auto_roof,
+/obj/machinery/porta_turret/alien/destroyed{
+	dir = 1
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blz" = (
+/obj/effect/auto_roof,
+/obj/structure/salvageable/console{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole/grate/turfpack/muriki,
+/area/muriki/yard)
+"blA" = (
+/obj/effect/auto_roof,
+/turf/simulated/floor/blackhole/spirals/turfpack/muriki,
+/area/muriki/yard)
+"blB" = (
+/obj/effect/auto_roof,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/blackhole/grate/turfpack/muriki,
+/area/muriki/yard)
+"blC" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/blackhole/grate/turfpack/muriki,
+/area/muriki/yard)
+"blD" = (
+/obj/effect/auto_roof,
+/obj/machinery/porta_turret/alien/destroyed{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor,
+/area/muriki/yard)
+"blE" = (
+/obj/machinery/door/airlock/angled_bay/external/red{
+	dir = 4
+	},
+/obj/structure/fans/hardlight/colorable/abductor,
+/obj/machinery/door/firedoor/glass,
+/obj/effect/auto_roof,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"blF" = (
+/obj/effect/auto_roof,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
 "blG" = (
 /obj/structure/prop/rock/small,
 /turf/simulated/mineral/floor/turfpack/muriki{
 	ignore_mapgen = 1
 	},
 /area/mine/explored/muriki/river/hole)
+"blH" = (
+/obj/machinery/door/airlock/angled_bay/external/red{
+	dir = 4
+	},
+/obj/structure/fans/hardlight/colorable/abductor,
+/obj/machinery/door/firedoor/glass,
+/obj/effect/auto_roof,
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"blI" = (
+/obj/structure/hull_corner,
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/yard)
+"blJ" = (
+/obj/effect/auto_roof,
+/obj/structure/bed/chair/bay/chair/padded/purple{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/blackhole/grate/turfpack/muriki,
+/area/muriki/yard)
 "blK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -29214,6 +29432,13 @@
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/secelev)
+"blL" = (
+/obj/effect/auto_roof,
+/obj/structure/bed/chair/bay/shuttle{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/muriki/yard)
 "blM" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
@@ -29231,9 +29456,116 @@
 	},
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
+"blN" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood/old,
+/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/gewehrwolf,
+/turf/simulated/floor/blackhole/turfpack/muriki,
+/area/muriki/yard)
+"blO" = (
+/obj/effect/auto_roof,
+/obj/structure/bed/chair/bay/shuttle,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"blP" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
+/area/muriki/yard)
+"blQ" = (
+/obj/structure/hull_corner/long_horiz{
+	dir = 6
+	},
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/yard)
+"blR" = (
+/obj/effect/auto_roof,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blS" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blT" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/doggy,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
 "blU" = (
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
+"blV" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/decal/cleanable/molten_item,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blW" = (
+/obj/effect/auto_roof,
+/obj/machinery/porta_turret/alien/destroyed{
+	dir = 4
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blX" = (
+/obj/effect/auto_roof,
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/decal/cleanable/molten_item,
+/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/gewehrwolf,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blY" = (
+/obj/effect/auto_roof,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"blZ" = (
+/obj/effect/auto_roof,
+/obj/effect/floorbreak,
+/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/decal/cleanable/ash,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/yard)
+"bma" = (
+/obj/structure/loot_pile/mecha/durand/blackhole,
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/grounds/tramborder)
+"bmb" = (
+/obj/effect/auto_roof,
+/obj/machinery/porta_turret/alien/destroyed{
+	dir = 5
+	},
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/muriki/grounds/tramborder)
 "bmc" = (
 /obj/structure/closet/crate/freezer,
 /obj/machinery/ai_status_display{
@@ -29245,6 +29577,15 @@
 /obj/effect/floor_decal/corner/blue,
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
+"bmd" = (
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/start_explosion/small,
+/turf/simulated/wall/plastihull,
+/area/muriki/yard)
+"bme" = (
+/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/doggy,
+/turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
+/area/muriki/yard)
 "bmE" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -110941,7 +111282,7 @@ asV
 asV
 asV
 asV
-aOZ
+bmd
 aOZ
 aUL
 aPG
@@ -111100,7 +111441,7 @@ aNJ
 aHB
 aPi
 asV
-asV
+bme
 asV
 asV
 aOZ
@@ -122470,12 +122811,12 @@ asV
 asV
 asV
 asV
+bly
 asV
 asV
 asV
 asV
 asV
-aGf
 aGf
 aGf
 asV
@@ -122631,10 +122972,10 @@ asV
 asV
 asV
 asV
-asV
-asV
-asV
-asV
+blI
+aOZ
+blo
+blk
 asV
 asV
 asV
@@ -122792,11 +123133,11 @@ asV
 asV
 asV
 asV
-asV
-asV
-asV
-asV
-asV
+aOZ
+aOZ
+aOZ
+aOZ
+aOZ
 asV
 asV
 asV
@@ -122954,11 +123295,11 @@ asV
 asV
 asV
 asV
-asV
-asV
-asV
-asV
-asV
+bll
+blp
+blz
+blp
+bll
 asV
 asV
 asV
@@ -123115,13 +123456,13 @@ iYO
 asV
 asV
 asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+blQ
+aOZ
+blJ
+blA
+blq
+aOZ
+bli
 asV
 asV
 asV
@@ -123274,15 +123615,15 @@ aGf
 aGR
 asV
 iYO
+aOv
 asV
 asV
 asV
-asV
-asV
-asV
-aDF
-asV
-asV
+aOZ
+blr
+blB
+blr
+aOZ
 asV
 asV
 asV
@@ -123436,17 +123777,17 @@ aGf
 aGR
 asV
 iYO
+aOv
 asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+blX
+aOZ
+aOZ
+blL
+blC
+blt
+aOZ
+aOZ
+bav
 asV
 asV
 asV
@@ -123597,18 +123938,18 @@ aGg
 aGf
 aGR
 aGf
-iYO
+aPo
 asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+aOv
+blS
+blR
+blO
+blv
+blv
+blu
+blm
+aOZ
+aOZ
 asV
 asV
 asV
@@ -123759,18 +124100,18 @@ aGg
 aGf
 aGR
 aGf
-iYO
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+aPo
+aOv
+aOv
+blY
+blS
+blP
+blw
+blD
+blv
+blm
+aOZ
+aOZ
 asV
 asV
 asV
@@ -123923,16 +124264,16 @@ aGR
 asV
 iYO
 iYO
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+aOv
+blZ
+blT
+blP
+blN
+blv
+blw
+blm
+aOZ
+biG
 asV
 asV
 asV
@@ -124084,16 +124425,16 @@ aqq
 aHI
 aHB
 hZu
-bfT
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+aNJ
+aOv
+aOv
+blV
+bln
+aOZ
+blE
+aOZ
+bln
+aOZ
 asV
 asV
 asV
@@ -124248,15 +124589,15 @@ mYU
 aHB
 bfT
 aHB
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+blQ
+aOZ
+aOZ
+aOZ
+blF
+aOZ
+aOZ
+aOZ
+bli
 asV
 asV
 asV
@@ -124409,15 +124750,15 @@ mYU
 mYU
 aOq
 bfT
-aHB
+bma
 asV
-asV
-asV
-asV
-asV
-asV
-asV
-asV
+aOZ
+biG
+aOZ
+blH
+aOZ
+biG
+aOZ
 asV
 asV
 asV
@@ -124570,18 +124911,18 @@ mYU
 mYU
 mYU
 mYU
-bfT
-aHB
+aNJ
+bmb
+aOZ
+blW
 asV
+blx
+blx
+blx
 asV
-asV
-asV
-asV
-aDF
-asV
-asV
-asV
-asV
+blj
+aOZ
+aWn
 asV
 asV
 asV
@@ -124894,7 +125235,7 @@ mYU
 mYU
 aHB
 aHB
-bfT
+aNJ
 aHB
 asV
 asV
@@ -125217,7 +125558,7 @@ aGf
 aGf
 aCg
 asV
-iYO
+aPo
 iYO
 asV
 asV

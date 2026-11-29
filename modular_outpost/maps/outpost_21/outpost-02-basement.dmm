@@ -26452,7 +26452,7 @@
 /obj/effect/mine/claymore/flechette{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/steel,
+/turf/simulated/floor/plating,
 /area/crew_quarters/recreation_area_hallway)
 "aYI" = (
 /obj/structure/disposalpipe/segment,
@@ -28527,6 +28527,7 @@
 /obj/structure/sign/painting/public{
 	pixel_y = 32
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
 "bdD" = (
@@ -28572,6 +28573,7 @@
 /area/maintenance/spine/eng)
 "bdH" = (
 /obj/structure/catwalk,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 0
 	},
@@ -30995,6 +30997,60 @@
 	outdoors = 0
 	},
 /area/maintenance/cave)
+"bjw" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/obj/structure/sign/yessmoking_1{
+	pixel_y = -32
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating,
+/area/crew_quarters/recreation_area_hallway)
+"bjx" = (
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/steel_grid,
+/area/crew_quarters/recreation_area_hallway)
+"bjy" = (
+/obj/effect/floor_decal/borderfloor/corner{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/bordercorner{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/steel,
+/area/crew_quarters/recreation_area_hallway)
+"bjz" = (
+/obj/structure/catwalk,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating/turfpack/muriki,
+/area/crew_quarters/recreation_area_hallway)
+"bjA" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 1
+	},
+/turf/simulated/floor/plating,
+/area/crew_quarters/recreation_area_hallway)
+"bjB" = (
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 10
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 9
+	},
+/obj/effect/floor_decal/industrial/warning/dust,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 1
+	},
+/area/crew_quarters/recreation_area_hallway)
 "bjI" = (
 /obj/machinery/power/apc{
 	name = "south bump";
@@ -33448,7 +33504,7 @@
 	},
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/tiled/steel,
+/turf/simulated/floor/plating,
 /area/crew_quarters/recreation_area_hallway)
 "bpl" = (
 /obj/structure/disposalpipe/segment{
@@ -59240,7 +59296,8 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/steel,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating,
 /area/crew_quarters/recreation_area_hallway)
 "cun" = (
 /obj/machinery/atmospherics/unary/vent_pump{
@@ -59417,6 +59474,7 @@
 /obj/machinery/light/small{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -59638,7 +59696,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/steel,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating,
 /area/crew_quarters/recreation_area_hallway)
 "cvo" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -59654,7 +59713,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/steel,
+/turf/simulated/floor/plating,
 /area/crew_quarters/recreation_area_hallway)
 "cvp" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -59669,6 +59728,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
 "cvq" = (
@@ -59701,6 +59761,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel_grid,
 /area/crew_quarters/recreation_area_hallway)
 "cvs" = (
@@ -71694,6 +71755,7 @@
 	dir = 4;
 	icon_state = "pipe-j2"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
 "cXp" = (
@@ -137718,11 +137780,11 @@ cPZ
 cuv
 cuL
 cuI
-cuE
+bjB
 bdH
 aou
 bME
-bME
+bjz
 cvg
 aXy
 aXy
@@ -138369,7 +138431,7 @@ aKP
 aYG
 aqP
 cuz
-aPQ
+bjA
 aYH
 bpk
 aXc
@@ -138857,7 +138919,7 @@ mXl
 mXl
 cvs
 cvo
-aZS
+bjw
 bix
 biP
 cXg
@@ -139667,7 +139729,7 @@ mXl
 aZX
 cuj
 cvr
-cuj
+bjx
 bix
 biN
 iUJ
@@ -139829,7 +139891,7 @@ uXX
 aTt
 cXp
 cXo
-aRS
+bjy
 aTt
 bgW
 bqF

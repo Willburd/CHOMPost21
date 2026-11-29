@@ -277,7 +277,7 @@
 	},
 /obj/effect/floor_decal/corner/orange/full,
 /obj/item/geiger/wall/south,
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "aF" = (
 /obj/machinery/alarm{
@@ -299,6 +299,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
 "aI" = (
@@ -314,7 +315,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "aJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -1032,6 +1034,24 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
+"cf" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/brown/border,
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/lower/port)
 "cg" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_c,
 /obj/item/material/barbedwire/plastic/active{
@@ -1087,6 +1107,24 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"cl" = (
+/obj/machinery/atmospherics/pipe/simple/visible/red,
+/obj/effect/floor_decal/spline/plain{
+	dir = 4
+	},
+/obj/effect/floorbreak,
+/turf/simulated/floor/tiled/white,
+/area/offworld/orbital/phoronics)
+"cm" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/purple/border{
+	dir = 4
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
 "cn" = (
 /obj/machinery/computer/rcon{
 	dir = 4
@@ -1497,6 +1535,7 @@
 	name = "Emergency NanoMed";
 	pixel_x = -28
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "dk" = (
@@ -1650,7 +1689,8 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
 "dE" = (
-/turf/simulated/floor/tiled/milspec,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "dF" = (
 /obj/machinery/atmospherics/binary/circulator{
@@ -1701,6 +1741,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/mob/living/simple_mob/vore/blackhole/ranged/conscript/shield,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "dK" = (
@@ -2590,6 +2631,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "fX" = (
@@ -2648,6 +2690,7 @@
 /area/offworld/orbital/station/rust_core)
 "gd" = (
 /obj/effect/floor_decal/corner/orange/full,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_tool_storage)
 "ge" = (
@@ -2883,6 +2926,7 @@
 /area/offworld/orbital/station/atmos_primary)
 "gE" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_c,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "gF" = (
@@ -2962,6 +3006,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-10"
 	},
+/mob/living/simple_mob/vore/blackhole/templar/melee/hammer,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_tool_storage)
 "gN" = (
@@ -3637,6 +3682,7 @@
 /obj/effect/floor_decal/corner/black/border{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "id" = (
@@ -3826,6 +3872,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "it" = (
@@ -3882,6 +3929,7 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/danger,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "iy" = (
@@ -3929,6 +3977,9 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/danger,
+/obj/effect/mobblocker{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "iE" = (
@@ -3936,9 +3987,6 @@
 	req_one_access = list(1,5,10,19,31,47,48,52)
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/effect/mobblocker{
-	dir = 4
-	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "iF" = (
@@ -4087,7 +4135,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "iV" = (
 /obj/machinery/light,
@@ -4117,6 +4165,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
+/obj/effect/mobblocker{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "iZ" = (
@@ -4130,9 +4181,6 @@
 	req_one_access = list(1,5,10,19,31,47,48,52)
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/effect/mobblocker{
-	dir = 4
-	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "ja" = (
@@ -4165,6 +4213,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "jc" = (
@@ -4439,7 +4488,6 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "jx" = (
-/mob/living/simple_mob/vore/alienanimals/jil,
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 4
 	},
@@ -4640,6 +4688,9 @@
 /obj/effect/floor_decal/industrial/danger{
 	dir = 5
 	},
+/obj/effect/mobblocker{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "jO" = (
@@ -4728,6 +4779,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/taur/soldier/melee,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "jX" = (
@@ -4769,6 +4821,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "ka" = (
@@ -4834,6 +4887,7 @@
 	c_tag = "REX - Docking Arm Lower South";
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "kg" = (
@@ -4867,6 +4921,7 @@
 /obj/machinery/light{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "kj" = (
@@ -4888,6 +4943,7 @@
 	icon_state = "2-9"
 	},
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "kl" = (
@@ -5614,6 +5670,7 @@
 /obj/machinery/light,
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "lt" = (
@@ -8153,6 +8210,10 @@
 /obj/structure/lattice,
 /turf/space,
 /area/space)
+"qj" = (
+/obj/structure/girder,
+/turf/simulated/floor/airless,
+/area/space)
 "qk" = (
 /turf/simulated/wall,
 /area/offworld/orbital/station/rust_gas_storage)
@@ -8337,6 +8398,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "2-4"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "qC" = (
@@ -8843,6 +8905,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/smg_shield,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "rr" = (
@@ -9080,6 +9143,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "rO" = (
@@ -9419,6 +9483,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "ss" = (
@@ -10084,6 +10149,7 @@
 /obj/machinery/atmospherics/binary/pump/high_power{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "tG" = (
@@ -10858,7 +10924,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "vj" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
@@ -11186,6 +11252,7 @@
 	dir = 10
 	},
 /obj/item/geiger/wall/south,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "vR" = (
@@ -12542,6 +12609,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
 "yz" = (
@@ -13156,6 +13224,7 @@
 "zz" = (
 /obj/machinery/atmospherics/pipe/simple/visible/purple,
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/soldier/ranged/rifle,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "zA" = (
@@ -13415,6 +13484,7 @@
 	dir = 10
 	},
 /obj/effect/floor_decal/corner/black,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "zP" = (
@@ -13781,6 +13851,7 @@
 "AA" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red,
 /obj/effect/floor_decal/spline/plain/corner,
+/mob/living/simple_mob/vore/blackhole/templar/melee/hammer,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "AB" = (
@@ -13829,6 +13900,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/steel,
 /area/offworld/orbital/phoronics/bomb_test_range)
 "AF" = (
@@ -14147,6 +14219,7 @@
 	dir = 8;
 	icon_state = "pipe-c"
 	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/steel,
 /area/offworld/orbital/phoronics/bomb_test_range)
 "Bi" = (
@@ -14330,6 +14403,7 @@
 /obj/effect/floor_decal/corner/black{
 	dir = 1
 	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "BC" = (
@@ -14455,6 +14529,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/corner/black,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "BM" = (
@@ -14882,6 +14957,7 @@
 	pixel_x = -30;
 	pixel_y = -6
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "Cs" = (
@@ -14953,6 +15029,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "Cz" = (
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "CA" = (
@@ -15018,6 +15095,7 @@
 	color = "#00B8B2"
 	},
 /obj/machinery/atmospherics/pipe/manifold/visible/purple,
+/obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "CG" = (
@@ -15201,6 +15279,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "CW" = (
@@ -15285,6 +15364,7 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "Dd" = (
@@ -15512,6 +15592,7 @@
 	dir = 2;
 	icon_state = "pipe-j2"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "Dr" = (
@@ -15577,6 +15658,7 @@
 	pixel_x = -23;
 	pixel_y = 26
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "Dw" = (
@@ -15765,6 +15847,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "DP" = (
@@ -16468,6 +16551,8 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "EL" = (
+/obj/effect/decal/cleanable/blood/old,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/steel,
 /area/offworld/orbital/phoronics)
 "EM" = (
@@ -16667,6 +16752,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 1
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "Fh" = (
@@ -17114,6 +17200,7 @@
 	pixel_x = -23;
 	pixel_y = 26
 	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "Gi" = (
@@ -17264,6 +17351,7 @@
 	},
 /obj/machinery/hologram/holopad,
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/pistols,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/gas_storage)
 "GB" = (
@@ -17273,7 +17361,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "GC" = (
 /obj/effect/floor_decal/borderfloor{
@@ -17424,6 +17513,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "GQ" = (
@@ -17540,6 +17630,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/cyan{
 	dir = 6
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "Hg" = (
@@ -17627,6 +17718,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/mob/living/simple_mob/vore/blackhole/taur/soldier/ranged/lmg,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "Hp" = (
@@ -18649,6 +18741,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/mob/living/simple_mob/vore/blackhole/templar/melee/desword,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_tool_storage)
 "Ja" = (
@@ -18773,6 +18866,7 @@
 	icon_state = "2-8"
 	},
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "Jm" = (
@@ -19351,6 +19445,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
+/mob/living/simple_mob/vore/blackhole/soldier/ranged/lmg,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "Kn" = (
@@ -19659,6 +19754,7 @@
 	pixel_y = 28
 	},
 /obj/structure/disposalpipe/segment,
+/mob/living/simple_mob/vore/blackhole/soldier/ranged/lmg,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "KQ" = (
@@ -20008,6 +20104,7 @@
 	dir = 6
 	},
 /obj/effect/floor_decal/corner/purple,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "Lv" = (
@@ -20444,6 +20541,7 @@
 	icon_state = "2-4"
 	},
 /obj/effect/catwalk_plated,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
 "Ma" = (
@@ -20682,6 +20780,7 @@
 	dir = 8
 	},
 /obj/machinery/door/firedoor/glass/hidden,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "Mp" = (
@@ -20865,6 +20964,7 @@
 	pixel_y = 27;
 	dir = 8
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "MG" = (
@@ -21452,6 +21552,7 @@
 	},
 /obj/machinery/hologram/holopad,
 /obj/effect/floorbreak,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "NI" = (
@@ -21968,6 +22069,19 @@
 /obj/machinery/artifact_harvester,
 /turf/simulated/floor/tiled/dark,
 /area/offworld/orbital/xenoarcheology/isolation_c)
+"OC" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/black/border{
+	dir = 8
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
 "OD" = (
 /obj/machinery/artifact_scanpad,
 /obj/effect/floor_decal/industrial/rad_floor/yellow,
@@ -22550,6 +22664,17 @@
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
+"Ql" = (
+/obj/effect/floor_decal/corner/black{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/purple,
+/obj/effect/floorbreak,
+/turf/simulated/floor/tiled/white,
+/area/offworld/orbital/phoronics)
 "Qm" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -22582,6 +22707,7 @@
 	dir = 1
 	},
 /obj/effect/floorbreak,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "Qp" = (
@@ -22592,6 +22718,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Qq" = (
@@ -22966,6 +23093,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Rd" = (
@@ -23375,6 +23503,7 @@
 "RX" = (
 /obj/effect/floorbreak,
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "RY" = (
@@ -23399,6 +23528,7 @@
 /area/offworld/orbital/station/access_shaft/lower)
 "Sb" = (
 /obj/effect/floorbreak,
+/obj/item/beartrap/start_active,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "Sc" = (
@@ -23710,6 +23840,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "SA" = (
@@ -23749,6 +23880,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "SD" = (
@@ -24078,6 +24210,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "Tl" = (
@@ -24132,6 +24265,7 @@
 	dir = 9
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
+/obj/item/beartrap/start_active,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/central)
 "Ts" = (
@@ -24808,6 +24942,7 @@
 /area/maintenance/orbital/lower/fore)
 "UN" = (
 /obj/effect/floorbreak,
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "UO" = (
@@ -24826,6 +24961,40 @@
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
+"UR" = (
+/obj/machinery/atmospherics/pipe/simple/visible/purple,
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/phoronics)
+"US" = (
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/wood,
+/area/offworld/orbital/phoronics/breakroom)
+"UT" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 2
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/aux{
+	dir = 10
+	},
+/obj/structure/cable/green{
+	icon_state = "2-8"
+	},
+/obj/effect/floorbreak,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/phoronics)
+"UU" = (
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
+/obj/effect/floorbreak,
+/turf/simulated/floor/tiled/white,
+/area/offworld/orbital/phoronics/airlock)
 "UV" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "1-8"
@@ -24857,6 +25026,14 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"UX" = (
+/obj/item/beartrap/start_active,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/phoronics/airlock)
+"UY" = (
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/white,
+/area/offworld/orbital/phoronics)
 "UZ" = (
 /obj/structure/grille,
 /obj/structure/cable/green{
@@ -24878,6 +25055,93 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"Va" = (
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vb" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/aux,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vc" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
+"Vd" = (
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/stairs_lower)
+"Ve" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
+"Vf" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
+"Vg" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 1
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
+"Vh" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/old,
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
 "Vi" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -24892,6 +25156,56 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
+"Vj" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/fore)
+"Vk" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/mob/living/simple_mob/vore/blackhole/soldier/ranged/lmg,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/lower/fore)
+"Vl" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/fore)
+"Vm" = (
+/obj/structure/extinguisher_cabinet{
+	pixel_x = 5;
+	pixel_y = 28
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 5
+	},
+/obj/structure/cable/yellow{
+	icon_state = "4-8"
+	},
+/mob/living/simple_mob/vore/blackhole/ranged/conscript/shotgun,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/fore)
 "Vn" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/machinery/light{
@@ -24902,6 +25216,36 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"Vo" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
+"Vp" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
+"Vq" = (
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/smg_shield,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
+"Vr" = (
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
+"Vs" = (
+/obj/machinery/atmospherics/pipe/simple/visible/green,
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
 "Vu" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 5;
@@ -25028,6 +25372,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "6-8"
 	},
+/mob/living/simple_mob/vore/blackhole/taur/soldier/ranged/hmg,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "Wj" = (
@@ -25055,6 +25400,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "2-8"
 	},
+/mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "Wt" = (
@@ -36164,7 +36510,7 @@ kK
 RR
 RQ
 RO
-Sa
+Vc
 kn
 kf
 NH
@@ -36803,7 +37149,7 @@ bJ
 bH
 it
 tf
-lq
+Ve
 it
 dG
 xM
@@ -37612,7 +37958,7 @@ dl
 bQ
 by
 ll
-tf
+Vg
 ls
 ll
 xM
@@ -38529,11 +38875,11 @@ ei
 CC
 lV
 Ar
-ei
+Vr
 SO
 ei
 ei
-Ar
+Vp
 sF
 lt
 sz
@@ -38848,10 +39194,10 @@ fL
 TN
 vl
 Hm
+Vs
 Hi
 Hi
-Hi
-Hi
+Vs
 Hc
 Hb
 GX
@@ -39830,7 +40176,7 @@ gc
 ga
 eg
 oU
-sK
+Vo
 sC
 Gt
 fh
@@ -40151,7 +40497,7 @@ ei
 iF
 ZZ
 ZZ
-ei
+Vq
 UP
 UP
 rD
@@ -40529,7 +40875,7 @@ cE
 by
 ll
 Su
-lq
+Ve
 ll
 xM
 xM
@@ -40690,7 +41036,7 @@ pC
 dl
 by
 ll
-St
+Vh
 Sj
 ll
 xM
@@ -40853,7 +41199,7 @@ bQ
 by
 lj
 jQ
-dC
+Vf
 lj
 xM
 xM
@@ -41354,8 +41700,8 @@ qQ
 ka
 pT
 eE
-ff
-ff
+Va
+Va
 el
 gn
 ie
@@ -41624,7 +41970,7 @@ fK
 sx
 fw
 vB
-UC
+Vk
 vx
 fw
 eW
@@ -42474,7 +42820,7 @@ rK
 xJ
 Tk
 Sl
-bs
+Vd
 RY
 kW
 ae
@@ -42488,7 +42834,7 @@ Rs
 RK
 om
 iJ
-Rs
+Vb
 jb
 Rs
 io
@@ -42613,7 +42959,7 @@ pB
 cB
 Ka
 UI
-uc
+Uo
 ri
 DH
 aj
@@ -42671,7 +43017,7 @@ gn
 bq
 iL
 Qp
-Qj
+cf
 LJ
 KY
 Qa
@@ -43082,8 +43428,8 @@ sx
 sx
 fw
 aS
-fF
-Ty
+Vl
+Vj
 KZ
 GE
 Ak
@@ -43096,7 +43442,7 @@ na
 uM
 uc
 uc
-uc
+Uo
 fQ
 tF
 uH
@@ -43310,7 +43656,7 @@ iL
 Gb
 QU
 Ps
-FX
+OC
 QK
 FX
 ic
@@ -43467,7 +43813,7 @@ ro
 Rn
 Rf
 FX
-FX
+OC
 FX
 Pu
 CO
@@ -43637,7 +43983,7 @@ Pt
 QP
 FR
 AJ
-Nq
+cm
 NX
 QC
 Gd
@@ -44115,7 +44461,7 @@ EY
 EQ
 EG
 Es
-Cz
+UY
 FM
 Dt
 CT
@@ -44215,7 +44561,7 @@ fw
 fw
 fw
 fw
-wa
+Vm
 UK
 Pm
 vu
@@ -44441,7 +44787,7 @@ EK
 Eu
 Cz
 As
-BV
+US
 CW
 Cu
 Ag
@@ -45089,7 +45435,7 @@ EM
 Ez
 CX
 DX
-BY
+Ql
 BX
 BW
 BV
@@ -45413,7 +45759,7 @@ OH
 OH
 OH
 DZ
-QX
+UT
 QW
 BY
 BX
@@ -45578,7 +45924,7 @@ OH
 DB
 QX
 BZ
-BY
+Ql
 FM
 AU
 As
@@ -46062,7 +46408,7 @@ EC
 OI
 OH
 DE
-Da
+UR
 CE
 Cc
 BD
@@ -46718,7 +47064,7 @@ Ba
 yG
 AA
 Gw
-zR
+cl
 zR
 rq
 xK
@@ -47843,7 +48189,7 @@ OZ
 OP
 OH
 Eh
-DQ
+UU
 Dk
 FZ
 Co
@@ -48328,7 +48674,7 @@ xM
 xM
 xM
 CL
-Dw
+UX
 Dw
 Dw
 CL
@@ -49792,7 +50138,7 @@ xM
 xM
 xM
 dG
-Dp
+qj
 dG
 xM
 xM
