@@ -517,8 +517,10 @@
 	else
 		STOP_PROCESSING(SSbellies, src)
 	if(owner)
+		/* Outpost 21 edit - Disable soulgems
 		if(owner.soulgem?.linked_belly == src)
 			owner.soulgem.update_linked_belly(null)
+		*/
 		owner.vore_organs?.Remove(src)
 		owner = null
 	for(var/mob/observer/G in src)
