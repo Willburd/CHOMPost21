@@ -28355,6 +28355,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-6"
 	},
+/obj/machinery/vending/loadout/overwear,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/locker)
 "bdg" = (
@@ -30978,6 +30979,22 @@
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/external/turfpack/muriki,
 /area/maintenance/civ/east)
+"bju" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/machinery/vending/loadout/accessory,
+/turf/simulated/floor/tiled/steel,
+/area/crew_quarters/locker)
+"bjv" = (
+/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 0
+	},
+/area/maintenance/cave)
 "bjI" = (
 /obj/machinery/power/apc{
 	name = "south bump";
@@ -71619,6 +71636,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
+/obj/machinery/vending/loadout/uniform,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/locker)
 "cXj" = (
@@ -71651,6 +71669,7 @@
 	pixel_x = 27;
 	pixel_y = 28
 	},
+/obj/machinery/vending/loadout/clothing,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/locker)
 "cXm" = (
@@ -82346,7 +82365,7 @@
 	},
 /obj/structure/closet/secure_closet/guncabinet{
 	name = "Tank Keys";
-	req_one_access = list(1)
+	req_one_access = list(5)
 	},
 /obj/item/key/heavyarmor_medic,
 /turf/simulated/floor/tiled/techfloor/grid,
@@ -126358,7 +126377,7 @@ aYp
 gTT
 gTT
 bAg
-kqO
+bjv
 kqO
 alY
 czb
@@ -138681,7 +138700,7 @@ bix
 biO
 blo
 cXi
-blo
+bju
 blZ
 bna
 bof
