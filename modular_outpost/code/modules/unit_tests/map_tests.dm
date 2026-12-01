@@ -55,6 +55,8 @@
 	var/failures = 0
 
 	var/list/exempt_areas = typesof(/area/space,
+		/area/submap/event,
+		/area/submap/event/has_open_space,
 		/area/syndicate_station,
 		/area/skipjack_station,
 		/area/solar,
@@ -754,6 +756,8 @@
 		// Ignore elevators
 		var/area/ar = get_area(L)
 		if(istype(ar,/area/turbolift))
+			continue
+		if(istype(ar,/area/submap/event))
 			continue
 
 		// Lights that don't need support
