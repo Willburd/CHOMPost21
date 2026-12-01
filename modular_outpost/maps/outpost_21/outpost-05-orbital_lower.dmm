@@ -1951,14 +1951,6 @@
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/lightning,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
-"bze" = (
-/obj/machinery/door/airlock/angled_bay/external/red,
-/obj/structure/fans/hardlight/colorable/abductor,
-/obj/machinery/door/firedoor/glass,
-/obj/effect/mobblocker,
-/obj/effect/auto_roof,
-/turf/simulated/wall/plastihull,
-/area/submap/event)
 "bzl" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 8
@@ -16802,7 +16794,7 @@
 	alpha = 1
 	},
 /obj/effect/auto_roof,
-/turf/simulated/wall/plastihull,
+/turf/simulated/floor/reinforced,
 /area/submap/event)
 "mmK" = (
 /obj/machinery/pointdefense{
@@ -23838,13 +23830,6 @@
 	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/offworld/orbital/station/spelunker)
-"rDd" = (
-/obj/machinery/door/airlock/angled_bay/external/red,
-/obj/structure/fans/hardlight/colorable/abductor,
-/obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
-/turf/simulated/wall/plastihull,
-/area/submap/event)
 "rDx" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/border_only,
@@ -32095,7 +32080,7 @@
 	},
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
 /obj/effect/auto_roof,
-/turf/space,
+/turf/simulated/floor/reinforced,
 /area/submap/event)
 "xUA" = (
 /obj/structure/handrail{
@@ -64227,7 +64212,7 @@ vlq
 vlq
 vlq
 vlq
-bze
+gbU
 tqp
 yiY
 pWk
@@ -69027,13 +69012,13 @@ vlq
 vlq
 vlq
 mmn
-rAO
-rDd
+low
+yiY
 dbh
 iiT
 dbh
-rDd
-rAO
+yiY
+low
 mmn
 vlq
 vlq
@@ -79709,19 +79694,19 @@ vlq
 vlq
 vlq
 wVM
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
 wVM
 izF
 izF
@@ -79729,19 +79714,19 @@ izF
 izF
 izF
 wVM
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
-mOb
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
+dAD
 wVM
 vlq
 vlq
@@ -85196,7 +85181,7 @@ vlq
 vlq
 vlq
 vlq
-bze
+gbU
 tqp
 yiY
 pWk
