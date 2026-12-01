@@ -766,7 +766,7 @@
 	},
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/energy/plasma/x16b;
-	faction = blackhole;
+	faction = "blackhole";
 	shot_delay = 5
 	},
 /turf/simulated/floor,
