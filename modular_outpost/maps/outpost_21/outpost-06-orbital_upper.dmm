@@ -3,6 +3,12 @@
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
+"aab" = (
+/turf/simulated/wall/plastihull,
+/area/submap/event/has_open_space)
+"aac" = (
+/turf/simulated/floor/airless,
+/area/submap/event/has_open_space)
 "aad" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -151,7 +157,7 @@
 	dir = 1
 	},
 /turf/simulated/wall/plastihull,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aax" = (
 /obj/structure/disposalpipe/segment{
 	dir = 8;
@@ -193,31 +199,31 @@
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaE" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaF" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 10
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaG" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 6
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaH" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaI" = (
 /obj/structure/hull_corner/long_horiz{
 	dir = 5
@@ -247,25 +253,25 @@
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaO" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 5
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaP" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaQ" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 9
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aaR" = (
 /obj/structure/closet/firecloset/full,
 /turf/simulated/floor/blackhole,
@@ -330,7 +336,7 @@
 	dir = 2
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aba" = (
 /obj/machinery/conveyor{
 	dir = 1;
@@ -421,7 +427,7 @@
 	},
 /obj/effect/floor_decal/industrial/outline/red,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abl" = (
 /obj/machinery/atmospherics/pipe/tank/phoron/full,
 /obj/structure/window/reinforced/survival_pod{
@@ -432,7 +438,7 @@
 	},
 /obj/effect/floor_decal/industrial/outline/red,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abm" = (
 /obj/machinery/atmospherics/pipe/tank/phoron/full,
 /obj/structure/window/reinforced/survival_pod{
@@ -446,13 +452,13 @@
 	},
 /obj/effect/floor_decal/industrial/outline/red,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abn" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abo" = (
 /obj/structure/fuel_port{
 	pixel_y = 26
@@ -461,7 +467,7 @@
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abp" = (
 /obj/structure/fuel_port{
 	pixel_y = 26
@@ -470,7 +476,7 @@
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abq" = (
 /obj/machinery/door/airlock/angled_bay/hatch{
 	dir = 4
@@ -480,7 +486,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abr" = (
 /obj/structure/fuel_port{
 	pixel_y = 26
@@ -489,7 +495,7 @@
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abs" = (
 /obj/machinery/door/airlock/angled_bay/hatch{
 	dir = 4
@@ -535,7 +541,7 @@
 "abz" = (
 /obj/structure/sign/signnew/radiation,
 /turf/simulated/wall/plastihull,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abA" = (
 /obj/structure/window/reinforced/survival_pod,
 /obj/structure/grille/bay,
@@ -546,7 +552,7 @@
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abB" = (
 /obj/structure/window/reinforced/survival_pod,
 /obj/structure/grille/bay,
@@ -554,7 +560,7 @@
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abC" = (
 /obj/structure/window/reinforced/survival_pod,
 /obj/structure/grille/bay,
@@ -565,7 +571,7 @@
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abD" = (
 /obj/machinery/door/airlock/angled_bay/hatch,
 /obj/machinery/door/firedoor/glass,
@@ -588,7 +594,7 @@
 /area/submap/event)
 "abG" = (
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "abH" = (
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -724,18 +730,18 @@
 	},
 /mob/living/simple_mob/vore/blackhole,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "acd" = (
 /obj/structure/bed/chair/bay/chair/padded/purple,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ace" = (
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 2
 	},
 /mob/living/simple_mob/vore/blackhole,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "acf" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 5
@@ -785,11 +791,11 @@
 "ack" = (
 /obj/machinery/computer,
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "acl" = (
 /obj/structure/table/steel_reinforced,
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "acm" = (
 /obj/structure/bed/double/padded,
 /obj/item/bedsheet/purpledouble,
@@ -835,7 +841,7 @@
 /area/submap/event)
 "acs" = (
 /turf/simulated/floor/glass/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "act" = (
 /obj/machinery/conveyor{
 	dir = 1
@@ -908,6 +914,12 @@
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
+"acz" = (
+/obj/machinery/atmospherics/unary/engine/biggest{
+	dir = 1
+	},
+/turf/simulated/floor/airless,
+/area/submap/event/has_open_space)
 "acA" = (
 /obj/structure/railing/overhang/grey,
 /obj/structure/disposalpipe/segment{
@@ -979,18 +991,18 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "acJ" = (
 /obj/structure/ladder/top_hatch,
 /obj/effect/floor_decal/industrial/outline/red,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "acK" = (
 /obj/machinery/computer{
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "acL" = (
 /obj/machinery/conveyor{
 	dir = 1
@@ -1154,14 +1166,14 @@
 	},
 /mob/living/simple_mob/vore/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ade" = (
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "adf" = (
 /obj/effect/floor_decal/industrial/warning/color/tile/red,
 /turf/simulated/floor/airless,
@@ -1509,7 +1521,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "adT" = (
 /obj/machinery/light/small{
 	dir = 1
@@ -1546,7 +1558,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "adY" = (
 /obj/machinery/conveyor{
 	dir = 4
@@ -1591,7 +1603,7 @@
 	},
 /mob/living/simple_mob/vore/blackhole/soldier/ranged/shotgun,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aed" = (
 /obj/structure/bed/chair/bay/chair/padded/purple,
 /obj/structure/window/reinforced/survival_pod{
@@ -1602,7 +1614,7 @@
 	},
 /mob/living/simple_mob/vore/blackhole/soldier/ranged/smg,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aee" = (
 /obj/machinery/computer{
 	dir = 8
@@ -1612,12 +1624,12 @@
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aef" = (
 /obj/effect/floor_decal/industrial/outline/red,
 /obj/machinery/door/window/survival_pod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeg" = (
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 4
@@ -1630,7 +1642,7 @@
 	},
 /mob/living/simple_mob/vore/blackhole,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeh" = (
 /obj/machinery/computer{
 	dir = 8
@@ -1639,7 +1651,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aei" = (
 /obj/machinery/computer{
 	dir = 4
@@ -1648,7 +1660,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aej" = (
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 4
@@ -1661,7 +1673,7 @@
 	},
 /mob/living/simple_mob/vore/blackhole/soldier/ranged/plasma,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aek" = (
 /obj/machinery/computer{
 	dir = 8
@@ -1673,17 +1685,17 @@
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ael" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aem" = (
 /obj/structure/railing/grey{
 	dir = 1
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aen" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/smg,
 /turf/simulated/floor/blackhole,
@@ -1705,15 +1717,15 @@
 "aeq" = (
 /obj/effect/mobblocker,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aer" = (
 /obj/effect/mobblocker,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aes" = (
 /obj/effect/mobblocker,
 /turf/simulated/wall/plastihull,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aet" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 10
@@ -1721,31 +1733,31 @@
 /obj/machinery/mech_recharger,
 /obj/effect/decal/mecha_wreckage/gunpod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeu" = (
 /obj/effect/floor_decal/industrial/warning/color/red,
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aev" = (
 /obj/effect/floor_decal/industrial/warning/color/red,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aew" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 6
 	},
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aex" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aey" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/hmg,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aez" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 10
@@ -1753,35 +1765,31 @@
 /obj/mecha/combat/fighter/gunpod/loaded,
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeA" = (
 /obj/effect/floor_decal/industrial/warning/color/red,
 /obj/mecha/combat/fighter/gunpod/loaded,
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeB" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 8
 	},
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeC" = (
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeD" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 4
 	},
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
-"aeE" = (
-/obj/structure/grille/bay,
-/turf/space,
-/area/offworld/orbital/exterior)
+/area/submap/event/has_open_space)
 "aeF" = (
 /obj/structure/lattice,
 /obj/structure/hull_corner/long_vert{
@@ -1793,7 +1801,7 @@
 /obj/machinery/mech_recharger,
 /obj/effect/decal/mecha_wreckage/gunpod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeH" = (
 /obj/structure/lattice,
 /obj/structure/hull_corner/long_vert{
@@ -1806,7 +1814,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeJ" = (
 /obj/structure/reagent_dispensers/fueltank/high,
 /obj/structure/window/reinforced/survival_pod{
@@ -1816,61 +1824,61 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeK" = (
 /obj/effect/mobblocker,
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeL" = (
 /obj/effect/mobblocker,
 /obj/structure/window/reinforced/survival_pod{
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeM" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeN" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 6
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeO" = (
 /obj/machinery/door/window/survival_pod{
 	dir = 2
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeP" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 10
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeQ" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 6
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeR" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 10
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeS" = (
 /mob/living/simple_mob/vore/blackhole/trooper/melee,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeT" = (
 /obj/structure/prop/statue/pillar/dark,
 /turf/simulated/floor/blackhole,
@@ -1878,11 +1886,11 @@
 "aeU" = (
 /obj/structure/closet/alien,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeV" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/smg,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aeW" = (
 /obj/machinery/light{
 	dir = 1
@@ -1929,11 +1937,11 @@
 /obj/item/weldpack,
 /obj/item/clothing/glasses/welding,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afb" = (
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/shotgun,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afc" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 1
@@ -1977,11 +1985,11 @@
 /obj/structure/table/steel_reinforced,
 /obj/item/clothing/glasses/welding,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afi" = (
 /obj/item/weldpack,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afj" = (
 /obj/structure/table/marble,
 /obj/random/mre,
@@ -1999,7 +2007,7 @@
 "afm" = (
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afn" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 8
@@ -2009,7 +2017,7 @@
 "afo" = (
 /mob/living/simple_mob/mechanical/mecha/combat/blackhole/gewehrwolf/machinegun,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afp" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/storage/toolbox/syndicate{
@@ -2017,12 +2025,12 @@
 	},
 /obj/item/storage/toolbox/syndicate,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afq" = (
 /obj/mecha/combat/fighter/gunpod/loaded,
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afr" = (
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 2
@@ -2073,7 +2081,7 @@
 "afw" = (
 /mob/living/simple_mob/mechanical/mecha/combat/blackhole/gewehrwolf/plasma,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afx" = (
 /obj/machinery/light{
 	dir = 8
@@ -2113,24 +2121,24 @@
 /obj/machinery/mech_recharger,
 /obj/mecha/combat/fighter/gunpod/loaded,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afD" = (
 /obj/machinery/mech_recharger,
 /obj/mecha/combat/fighter/gunpod/loaded,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afE" = (
 /mob/living/simple_mob/vore/blackhole/templar/melee/desword,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afF" = (
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afG" = (
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afH" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 8
@@ -2138,7 +2146,7 @@
 /obj/mecha/combat/fighter/gunpod/loaded,
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afI" = (
 /obj/machinery/shipsensors{
 	dir = 8
@@ -2239,31 +2247,31 @@
 	},
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afW" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 1
 	},
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afX" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afY" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 5
 	},
 /obj/machinery/mech_recharger,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "afZ" = (
 /obj/machinery/rnd/production/circuit_imprinter,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aga" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
 /turf/simulated/floor/reinforced,
@@ -2507,7 +2515,7 @@
 "agI" = (
 /obj/structure/reagent_dispensers/fueltank/high,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "agJ" = (
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 2
@@ -2730,7 +2738,7 @@
 "ahl" = (
 /obj/structure/reagent_dispensers/coolanttank,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ahm" = (
 /obj/structure/shuttle/engine/heater{
 	dir = 8
@@ -2833,7 +2841,7 @@
 "ahB" = (
 /mob/living/simple_mob/vore/blackhole_obelisk,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ahC" = (
 /obj/structure/window/reinforced/survival_pod,
 /obj/structure/window/reinforced/survival_pod{
@@ -2933,24 +2941,10 @@
 	},
 /turf/simulated/floor,
 /area/submap/event)
-"ahP" = (
-/obj/structure/lattice,
-/obj/structure/hull_corner{
-	dir = 4
-	},
-/turf/space,
-/area/offworld/orbital/exterior)
 "ahQ" = (
 /obj/structure/railing/overhang/grey,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
-"ahR" = (
-/obj/structure/lattice,
-/obj/structure/hull_corner{
-	dir = 1
-	},
-/turf/space,
-/area/offworld/orbital/exterior)
 "ahS" = (
 /obj/structure/catwalk,
 /obj/machinery/light{
@@ -3015,7 +3009,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aia" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 4
@@ -3102,7 +3096,7 @@
 "aim" = (
 /obj/machinery/light/small,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ain" = (
 /obj/structure/table/standard,
 /obj/effect/floor_decal/borderfloor,
@@ -3235,7 +3229,7 @@
 "aiD" = (
 /obj/structure/railing/grey,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aiE" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 10
@@ -3613,13 +3607,13 @@
 	light_color = "#FF3A3A"
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ajy" = (
 /obj/structure/railing/grey{
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ajz" = (
 /obj/structure/catwalk,
 /obj/machinery/light{
@@ -3627,7 +3621,7 @@
 	},
 /mob/living/simple_mob/mechanical/mecha/combat/blackhole/gewehrwolf,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ajA" = (
 /obj/structure/fuel_port{
 	pixel_y = -26;
@@ -3844,13 +3838,13 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ajV" = (
 /obj/structure/railing/grey{
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ajW" = (
 /obj/structure/shuttle/engine/heater{
 	dir = 8
@@ -4051,7 +4045,7 @@
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aku" = (
 /obj/structure/shuttle/engine/heater{
 	dir = 8
@@ -4217,20 +4211,20 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "akN" = (
 /obj/structure/railing/grey,
 /obj/structure/railing/grey{
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "akO" = (
 /obj/machinery/light/floortube{
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "akP" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 5;
@@ -4254,14 +4248,14 @@
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "akR" = (
 /obj/structure/railing/grey,
 /obj/structure/railing/grey{
 	dir = 4
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "akS" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow,
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/ion,
@@ -4329,14 +4323,14 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ala" = (
 /obj/machinery/light{
 	light_color = "#FF3A3A";
 	dir = 4
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "alb" = (
 /obj/item/modular_computer/console,
 /turf/simulated/floor/tiled/techfloor/grid,
@@ -4483,7 +4477,7 @@
 	},
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/sniper,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "alp" = (
 /obj/structure/window/maintenance_panel{
 	dir = 1
@@ -4692,7 +4686,7 @@
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "alQ" = (
 /obj/structure/catwalk,
 /obj/machinery/light{
@@ -4788,7 +4782,7 @@
 "ame" = (
 /obj/structure/ladder/top_hatch,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amf" = (
 /obj/structure/railing/grey{
 	dir = 1
@@ -4800,7 +4794,7 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amg" = (
 /obj/structure/railing/grey{
 	dir = 4
@@ -4812,7 +4806,7 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amh" = (
 /obj/machinery/atmospherics/unary/vent_pump/engine,
 /turf/simulated/floor/reinforced/phoron,
@@ -4823,24 +4817,24 @@
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amj" = (
 /obj/structure/catwalk,
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/rifle,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amk" = (
 /obj/structure/catwalk,
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/smg_shield,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aml" = (
 /obj/machinery/light{
 	light_color = "#FF3A3A";
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amm" = (
 /obj/machinery/atmospherics/binary/pump/high_power/on{
 	target_pressure = 15000;
@@ -4861,7 +4855,7 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amo" = (
 /obj/structure/railing/grey{
 	dir = 4
@@ -4871,7 +4865,7 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amp" = (
 /obj/structure/railing/grey{
 	dir = 8
@@ -4881,16 +4875,16 @@
 	dir = 4
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amq" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /turf/simulated/floor/glass/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amr" = (
 /turf/simulated/open/indoor/turfpack/airless,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ams" = (
 /obj/structure/hull_corner/long_vert{
 	dir = 6
@@ -4914,7 +4908,7 @@
 	dir = 8
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amw" = (
 /obj/structure/catwalk,
 /obj/machinery/light{
@@ -4923,7 +4917,7 @@
 	},
 /mob/living/simple_mob/mechanical/mecha/combat/blackhole/gewehrwolf,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amx" = (
 /obj/structure/catwalk,
 /obj/machinery/light{
@@ -4931,7 +4925,7 @@
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amy" = (
 /obj/machinery/pointdefense{
 	id_tag = "pd_blackhole"
@@ -4947,7 +4941,7 @@
 	dir = 1
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amA" = (
 /obj/structure/railing/grey{
 	dir = 8
@@ -4957,50 +4951,53 @@
 	dir = 1
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amB" = (
 /obj/structure/railing/grey{
 	dir = 1
 	},
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amC" = (
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amD" = (
 /obj/structure/cryofeed{
 	dir = 2
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
+"amE" = (
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
 "amF" = (
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amG" = (
 /obj/structure/railing/overhang/grey{
 	dir = 8
 	},
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amH" = (
 /mob/living/simple_mob/vore/blackhole/conscript,
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amI" = (
 /obj/structure/prop/cryopod{
 	dir = 1
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amJ" = (
 /obj/structure/prop/cryopod{
 	dir = 1
@@ -5009,30 +5006,30 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amK" = (
 /obj/structure/railing/grey{
 	dir = 8
 	},
 /obj/structure/prop/statue/pillar/dark,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amL" = (
 /obj/structure/railing/overhang/grey,
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amM" = (
 /obj/structure/railing/grey{
 	dir = 4
 	},
 /obj/structure/prop/statue/pillar/dark,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amN" = (
 /mob/living/simple_mob/vore/blackhole/ranged/conscript/smg,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amO" = (
 /obj/structure/prop/cryopod{
 	dir = 1
@@ -5041,7 +5038,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amP" = (
 /mob/living/simple_mob/mechanical/blackhole,
 /mob/living/simple_mob/mechanical/blackhole,
@@ -5049,7 +5046,7 @@
 /mob/living/simple_mob/mechanical/blackhole,
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amQ" = (
 /obj/machinery/light/small{
 	dir = 4
@@ -5060,28 +5057,28 @@
 /mob/living/simple_mob/mechanical/blackhole,
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amR" = (
 /obj/structure/bed/pod,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amS" = (
 /obj/structure/bed/pod,
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amT" = (
 /obj/machinery/light/small{
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amU" = (
 /obj/machinery/light/small{
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/spirals,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amV" = (
 /obj/structure/bed/pod,
 /mob/living/simple_mob/mechanical/blackhole,
@@ -5090,7 +5087,7 @@
 /mob/living/simple_mob/mechanical/blackhole,
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amW" = (
 /obj/structure/hull_corner/long_vert{
 	dir = 5
@@ -5106,24 +5103,24 @@
 "amY" = (
 /obj/structure/table/bench/steel,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "amZ" = (
 /obj/structure/table/bench/steel,
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/pistols,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ana" = (
 /mob/living/simple_mob/vore/blackhole/soldier/ranged/lmg,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anb" = (
 /obj/machinery/vending/sovietvend,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anc" = (
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "and" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 1
@@ -5134,36 +5131,36 @@
 /obj/structure/bed/pod,
 /mob/living/simple_mob/vore/blackhole/conscript,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anf" = (
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 1
 	},
 /obj/machinery/light,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ang" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/light/small{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anh" = (
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ani" = (
 /mob/living/simple_mob/vore/blackhole/ranged/conscript/shotgun,
 /turf/simulated/floor/glass/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anj" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/smg_shield,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ank" = (
 /mob/living/simple_mob/vore/blackhole/templar/melee/hammer,
 /turf/simulated/floor/glass/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anl" = (
 /obj/machinery/atmospherics/binary/pump/high_power/on{
 	target_pressure = 15000;
@@ -5176,11 +5173,11 @@
 /obj/structure/table/steel_reinforced,
 /obj/item/storage/firstaid,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ann" = (
 /obj/machinery/vending/sovietsoda,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ano" = (
 /obj/effect/mobblocker{
 	alpha = 1
@@ -5190,13 +5187,13 @@
 "anp" = (
 /obj/machinery/iv_drip,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anq" = (
 /obj/machinery/vending/medical{
 	req_access = null
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anr" = (
 /obj/structure/grille/rustic,
 /turf/simulated/floor/airless,
@@ -5204,22 +5201,22 @@
 "ans" = (
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ant" = (
 /obj/machinery/iv_drip,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anu" = (
 /obj/machinery/bodyscanner,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anv" = (
 /obj/machinery/body_scanconsole,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anw" = (
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anx" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/storage/firstaid/o2,
@@ -5227,11 +5224,11 @@
 /obj/item/storage/firstaid/o2,
 /obj/item/storage/firstaid/o2,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "any" = (
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anz" = (
 /obj/structure/bed/chair/bay/comfy/purple,
 /turf/simulated/floor/blackhole/spirals,
@@ -5240,11 +5237,11 @@
 /obj/structure/bed/pod,
 /mob/living/simple_mob/vore/blackhole/soldier/melee,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anB" = (
 /obj/structure/table/steel_reinforced,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anC" = (
 /obj/structure/lattice,
 /obj/structure/hull_corner/long_vert{
@@ -5262,25 +5259,25 @@
 	},
 /obj/item/storage/firstaid/combat,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anE" = (
 /obj/machinery/sleeper{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anF" = (
 /mob/living/simple_mob/vore/blackhole/ranged/conscript/shotgun,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anG" = (
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/flagbearer,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anH" = (
 /obj/machinery/oxygen_pump/mobile/stabilizer,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anI" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/reagent_containers/glass/bottle/biomass,
@@ -5289,13 +5286,13 @@
 /obj/item/reagent_containers/glass/bottle/biomass,
 /obj/item/reagent_containers/glass/bottle/biomass,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anJ" = (
 /obj/machinery/atmospherics/pipe/simple/visible{
 	dir = 5
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anK" = (
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/sniper/gauss,
 /obj/structure/railing/overhang/grey,
@@ -5331,7 +5328,7 @@
 "anM" = (
 /obj/machinery/atmospherics/pipe/manifold/visible,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anN" = (
 /obj/machinery/atmospherics/pipe/manifold/visible,
 /obj/structure/table/steel_reinforced,
@@ -5341,22 +5338,22 @@
 	pixel_y = 12
 	},
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anO" = (
 /obj/machinery/atmospherics/pipe/simple/visible{
 	dir = 9
 	},
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anP" = (
 /obj/machinery/atmospherics/portables_connector,
 /obj/machinery/portable_atmospherics/canister/oxygen/prechilled,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anQ" = (
 /obj/machinery/atmospherics/unary/cryo_cell,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anR" = (
 /obj/structure/window/plastitanium{
 	dir = 1
@@ -5373,74 +5370,74 @@
 	dir = 1
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anT" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anU" = (
 /obj/machinery/organ_printer/flesh/full,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anV" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/secure{
 	name = "Clone Processing"
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anW" = (
 /obj/machinery/clonepod,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anX" = (
 /obj/machinery/clonepod,
 /obj/machinery/light{
 	light_color = "#A663FF"
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anY" = (
 /obj/structure/prop/cryopod{
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "anZ" = (
 /obj/structure/prop/cryopod{
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aoa" = (
 /obj/machinery/clonepod,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aob" = (
 /obj/structure/salvageable/implant_container,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aoc" = (
 /obj/machinery/optable,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aod" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/storage/firstaid/surgery,
 /obj/item/implanter,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aoe" = (
 /obj/structure/salvageable/server,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aof" = (
 /obj/structure/salvageable/data,
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aog" = (
 /obj/machinery/clonepod,
 /obj/machinery/light{
@@ -5448,7 +5445,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aoh" = (
 /obj/machinery/clonepod,
 /obj/machinery/light{
@@ -5456,13 +5453,13 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aoi" = (
 /obj/machinery/implantchair{
 	name = "mysterious implanter"
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "aoj" = (
 /obj/structure/salvageable/implant_container,
 /obj/machinery/light{
@@ -5470,7 +5467,239 @@
 	dir = 1
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
+"aok" = (
+/obj/machinery/door/airlock/angled_bay/hatch,
+/obj/machinery/door/firedoor/glass,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/submap/event/has_open_space)
+"aol" = (
+/obj/machinery/door/airlock/angled_bay/hatch{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/submap/event/has_open_space)
+"aom" = (
+/turf/simulated/floor/reinforced,
+/area/submap/event/has_open_space)
+"aon" = (
+/turf/simulated/floor/blackhole/spirals,
+/area/submap/event/has_open_space)
+"aoo" = (
+/obj/structure/bed/chair/bay/chair/padded/purple{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aop" = (
+/obj/structure/table/steel_reinforced,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoq" = (
+/obj/structure/bed/chair/bay/chair/padded/purple{
+	dir = 8
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aor" = (
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aos" = (
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aot" = (
+/obj/structure/window/reinforced/survival_pod,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 4
+	},
+/obj/structure/grille/bay,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 8
+	},
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"aou" = (
+/obj/structure/window/reinforced/survival_pod{
+	dir = 4
+	},
+/obj/structure/grille/bay,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 8
+	},
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"aov" = (
+/obj/structure/window/reinforced/survival_pod{
+	dir = 4
+	},
+/obj/structure/window/reinforced/survival_pod{
+	dir = 1
+	},
+/obj/structure/grille/bay,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 8
+	},
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"aow" = (
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/rifle,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aox" = (
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/smg,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoy" = (
+/obj/structure/prop/statue/pillar/dark,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoz" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoA" = (
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoB" = (
+/obj/structure/closet/firecloset/full,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoC" = (
+/obj/structure/closet/emcloset,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoD" = (
+/obj/structure/closet/firecloset/full,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoE" = (
+/obj/structure/closet/emcloset,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoF" = (
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoG" = (
+/obj/machinery/light,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoH" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoI" = (
+/obj/structure/railing/overhang/grey{
+	dir = 1
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoJ" = (
+/obj/machinery/light/small,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoK" = (
+/obj/structure/railing/overhang/grey{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoL" = (
+/obj/structure/railing/overhang/grey{
+	dir = 8
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoM" = (
+/obj/structure/railing/overhang/grey,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoN" = (
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoO" = (
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoP" = (
+/mob/living/simple_mob/vore/blackhole/trooper/ranged/smg_shield,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoQ" = (
+/obj/machinery/door/airlock/angled_bay/standard/glass{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/submap/event/has_open_space)
+"aoR" = (
+/obj/structure/window/reinforced/survival_pod{
+	dir = 4
+	},
+/obj/structure/window/reinforced/survival_pod{
+	dir = 1
+	},
+/obj/structure/grille/bay,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 8
+	},
+/obj/structure/window/reinforced/survival_pod,
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"aoS" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoT" = (
+/obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/angled_bay/hatch{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/submap/event/has_open_space)
+"aoU" = (
+/obj/machinery/light/small{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoV" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
+"aoW" = (
+/obj/machinery/light/small{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoX" = (
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event/has_open_space)
+"aoY" = (
+/mob/living/simple_mob/vore/blackhole/grotesque,
+/turf/simulated/floor/blackhole,
+/area/submap/event/has_open_space)
 "ape" = (
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 6
@@ -6845,7 +7074,7 @@
 	},
 /obj/structure/window/reinforced/survival_pod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "bzZ" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable/green{
@@ -7012,7 +7241,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "bId" = (
 /obj/machinery/message_server,
 /turf/simulated/floor/greengrid,
@@ -7626,7 +7855,7 @@
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ckg" = (
 /obj/effect/floor_decal/spline/plain,
 /obj/effect/mobblocker{
@@ -8140,8 +8369,6 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/obj/structure/cable/yellow,
-/obj/structure/cable/yellow,
 /obj/machinery/shieldwallgen{
 	anchored = 1;
 	req_access = null
@@ -9860,7 +10087,7 @@
 /obj/item/healthanalyzer/phasic,
 /obj/item/healthanalyzer/phasic,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "eiF" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 4
@@ -10219,7 +10446,7 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "eDN" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/border_only,
@@ -11362,7 +11589,7 @@
 "fEV" = (
 /mob/living/simple_mob/mechanical/mecha/combat/blackhole/gewehrwolf/machinegun,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "fHg" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 10
@@ -11758,7 +11985,7 @@
 	},
 /obj/structure/window/reinforced/survival_pod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "gat" = (
 /obj/effect/shuttle_landmark/premade/generic/crash_rec_trawlerbad,
 /turf/simulated/mineral/vacuum,
@@ -11799,7 +12026,7 @@
 	pixel_x = 29
 	},
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "gdE" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -12329,7 +12556,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "gIE" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -12363,7 +12590,7 @@
 	dir = 4
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "gJH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -12445,7 +12672,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "gNe" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
@@ -12806,7 +13033,7 @@
 "hhP" = (
 /obj/structure/reagent_dispensers/watertank,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "hhR" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
@@ -13923,7 +14150,7 @@
 "hZX" = (
 /mob/living/simple_mob/vore/blackhole/templar/melee,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "iak" = (
 /obj/item/radio/intercom{
 	dir = 1;
@@ -14072,7 +14299,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ijX" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_r,
 /obj/structure/cable/green{
@@ -14097,7 +14324,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ior" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 10
@@ -14812,7 +15039,7 @@
 "jgv" = (
 /obj/machinery/mecha_part_fabricator_tg,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "jgy" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -14854,7 +15081,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "jiP" = (
 /obj/machinery/door/firedoor/glass,
 /obj/structure/grille,
@@ -15166,7 +15393,7 @@
 "juW" = (
 /obj/structure/catwalk,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "jvr" = (
 /obj/machinery/light,
 /obj/machinery/elevator_warning,
@@ -16136,7 +16363,7 @@
 	dir = 4
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "kpg" = (
 /obj/effect/shuttle_landmark/premade/orbital_escape/pod_one,
 /turf/simulated/wall/fancy_shuttle/window{
@@ -16728,7 +16955,7 @@
 	dir = 4
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "kUZ" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -16975,7 +17202,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/standard/glass,
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "leF" = (
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
@@ -17941,7 +18168,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "lQe" = (
 /obj/structure/bed/chair/bay/comfy/purple,
 /mob/living/simple_mob/vore/blackhole/taur/soldier/melee,
@@ -18480,7 +18707,7 @@
 "miF" = (
 /obj/machinery/sleep_console,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "miI" = (
 /obj/machinery/atmospherics/pipe/tank/phoron/full{
 	dir = 8
@@ -19140,7 +19367,7 @@
 /obj/item/storage/pouch/ifak,
 /obj/item/storage/pouch/ifak,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "mMf" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/structure/panic_button{
@@ -19512,7 +19739,7 @@
 "nhh" = (
 /obj/structure/bed/chair/bay/chair/padded/purple,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "nhm" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -19635,7 +19862,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "nnX" = (
 /obj/structure/lattice,
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
@@ -19976,7 +20203,7 @@
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "nDs" = (
 /obj/machinery/porta_turret/ai_defense,
 /obj/item/geiger/wall/east,
@@ -20540,7 +20767,7 @@
 	},
 /obj/structure/window/reinforced/survival_pod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "oaB" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
@@ -20614,7 +20841,7 @@
 "oeC" = (
 /obj/structure/table/steel_reinforced,
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "ofb" = (
 /obj/machinery/door/firedoor/glass,
 /obj/structure/grille,
@@ -21619,7 +21846,7 @@
 /obj/machinery/oxygen_pump/mobile/stabilizer,
 /obj/machinery/light,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "pgA" = (
 /obj/structure/lattice,
 /obj/effect/floor_decal/industrial/warning/dust,
@@ -21764,7 +21991,7 @@
 	shot_delay = 5
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "pmr" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
@@ -22322,7 +22549,7 @@
 "pKa" = (
 /obj/structure/prop/statue/pillar/dark,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "pKb" = (
 /obj/structure/cable/yellow{
 	icon_state = "4-9"
@@ -22910,7 +23137,7 @@
 "qkZ" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/smg_shield,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "qlg" = (
 /obj/effect/floor_decal/industrial/loading{
 	dir = 8
@@ -23015,7 +23242,7 @@
 	dir = 4
 	},
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "qpj" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
@@ -23057,7 +23284,7 @@
 	pixel_x = 28
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "qsF" = (
 /obj/machinery/particle_accelerator/control_box,
 /turf/simulated/floor/tiled/milspec/airless,
@@ -23637,7 +23864,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "qVx" = (
 /obj/machinery/power/rad_collector,
 /turf/simulated/floor/tiled/milspec/airless,
@@ -24098,7 +24325,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "rut" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 10
@@ -24539,7 +24766,7 @@
 /obj/structure/catwalk,
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/sniper,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "rSH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 1
@@ -24991,7 +25218,7 @@
 "sjL" = (
 /obj/structure/railing/grey,
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "sjX" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -25425,7 +25652,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "sFi" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -26520,7 +26747,7 @@
 	},
 /obj/structure/window/reinforced/survival_pod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "txK" = (
 /turf/simulated/wall/r_wall,
 /area/offworld/orbital/station/access_shaft/upper_connector)
@@ -26783,7 +27010,7 @@
 	},
 /obj/structure/bed/pod,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "tGv" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
@@ -27338,7 +27565,7 @@
 /obj/item/storage/firstaid/fire,
 /obj/item/storage/firstaid/fire,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "uim" = (
 /obj/structure/reagent_dispensers/water_cooler/full,
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -27723,7 +27950,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "uyl" = (
 /obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor,
@@ -27733,7 +27960,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "uzH" = (
 /mob/living/simple_mob/vore/blackhole/taur/soldier/melee,
 /obj/effect/decal/cleanable/blood/old,
@@ -29133,7 +29360,7 @@
 	shot_delay = 5
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "vHE" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
@@ -29331,7 +29558,7 @@
 	dir = 8
 	},
 /turf/simulated/open/indoor/turfpack,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "vPb" = (
 /obj/effect/floor_decal/steeldecal/steel_decals3{
 	dir = 9
@@ -29842,7 +30069,7 @@
 /obj/structure/table/steel_reinforced,
 /obj/item/storage/firstaid/surgery,
 /turf/simulated/floor/tiled/old_cargo/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "wpf" = (
 /obj/structure/railing/grey{
 	dir = 8
@@ -30471,7 +30698,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/blackhole,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "wIQ" = (
 /obj/machinery/hologram/holopad,
 /obj/structure/barricade/sandbag,
@@ -31006,7 +31233,7 @@
 "xlT" = (
 /obj/structure/railing/grey,
 /turf/simulated/floor,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "xmd" = (
 /turf/simulated/floor/wood,
 /area/offworld/orbital/station/bar)
@@ -31071,7 +31298,7 @@
 /obj/item/storage/firstaid/toxin,
 /obj/item/storage/firstaid/toxin,
 /turf/simulated/floor/blackhole/grate,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "xpg" = (
 /obj/structure/bed/chair/backed_red{
 	dir = 1
@@ -31486,7 +31713,7 @@
 /obj/machinery/mech_recharger,
 /obj/effect/decal/mecha_wreckage/gunpod,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "xFj" = (
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
@@ -31587,7 +31814,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/old_tile/white,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "xKL" = (
 /obj/machinery/light/small{
 	dir = 8
@@ -31679,12 +31906,6 @@
 /obj/structure/cable/blue,
 /turf/simulated/floor,
 /area/submap/event)
-"xOf" = (
-/obj/structure/hull_corner{
-	dir = 4
-	},
-/turf/space,
-/area/offworld/orbital/exterior)
 "xOm" = (
 /obj/machinery/ai_status_display,
 /obj/effect/step_trigger/dephase_shadekin,
@@ -31765,7 +31986,7 @@
 "xUh" = (
 /obj/machinery/light,
 /turf/simulated/floor/glass/reinforced,
-/area/submap/event)
+/area/submap/event/has_open_space)
 "xUX" = (
 /obj/structure/cable/cyan{
 	icon_state = "0-8"
@@ -73302,39 +73523,39 @@ ovt
 ovt
 ovt
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
 aao
 ovt
 ovt
@@ -73464,6 +73685,53 @@ ovt
 ovt
 ovt
 aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
 ovt
 ovt
 ovt
@@ -73478,76 +73746,29 @@ ovt
 ovt
 ovt
 aao
-ovt
-ovt
-ovt
-ovt
-ovt
-aao
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-aao
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-aao
-ovt
-cOu
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 aar
-ovt
-cOu
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 aao
-ovt
-cOu
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 aar
-ovt
-cOu
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 aao
 ovt
 ovt
@@ -73626,39 +73847,39 @@ ovt
 ovt
 ovt
 agz
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
 agz
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
 agz
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
 agz
 ovt
 ovt
@@ -73771,56 +73992,56 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
 aao
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-cOu
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
 aao
-ovt
-cOu
+aao
+aao
+aao
+aao
+aao
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 aar
 aaz
 aar
-ovt
-cOu
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 aao
 ovt
 ovt
@@ -73933,22 +74154,22 @@ ovt
 ovt
 ovt
 aan
-lwS
-ovt
-cOu
+aao
+aaz
+adC
 aap
-ovt
-sBG
-ovt
-cLB
+aaz
+amW
+aaz
+mug
 aap
-xOf
-ovt
-ovt
-cOu
+aau
+aaz
+aaz
+adC
 aap
-ovt
-sBG
+aaz
+amW
 amu
 amy
 amy
@@ -73958,83 +74179,83 @@ amu
 amu
 amu
 ams
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 ovt
 aar
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-ovt
-cOu
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaz
+adC
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 aap
 aap
 aap
@@ -74094,44 +74315,44 @@ ovt
 ovt
 ovt
 ovt
-tVV
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aeF
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
 abG
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -74145,32 +74366,32 @@ abG
 abG
 abG
 abG
-aap
+aab
 uxT
-aap
-ahP
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-aeF
-aap
-aap
-aap
-aap
-aap
+aab
+ahq
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+tVV
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -74191,7 +74412,7 @@ abG
 abG
 abG
 abG
-aap
+aab
 abk
 aaD
 aaN
@@ -74255,25 +74476,25 @@ ovt
 ovt
 ovt
 cOu
-aap
-aap
-aap
+aab
+aab
+aab
 amS
-ahF
-aap
+aoS
+aab
 amR
-ahF
-aap
+aoS
+aab
 amR
-ahF
-aap
+aoS
+aab
 amR
-ahF
-aap
+aoS
+aab
 amR
-ahF
-aap
-aap
+aoS
+aab
+aab
 amr
 amr
 amr
@@ -74289,9 +74510,9 @@ abG
 abG
 abG
 abG
-aap
-aap
-aap
+aab
+aab
+aab
 abG
 abG
 abG
@@ -74307,32 +74528,32 @@ abG
 abG
 abG
 abG
-aap
+aab
 aim
-aap
-aap
-xOf
-ovt
-ovt
-ovt
-lwS
-ovt
-ovt
-ovt
-ovt
-ovt
-lwS
-ovt
-ovt
-ovt
-cOu
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aau
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+adC
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -74353,7 +74574,7 @@ abG
 abG
 abG
 abG
-aap
+aab
 abl
 aaH
 aaO
@@ -74415,36 +74636,36 @@ ovt
 ovt
 ovt
 cOu
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
 amS
-qDx
-aap
+aos
+aab
 amS
-qDx
-aap
+aos
+aab
 amR
-qDx
-aap
+aos
+aab
 ane
-qDx
-aap
+aos
+aab
 amS
-qDx
-aap
-aap
+aos
+aab
+aab
 abG
 abG
 abG
 abG
 abG
-aaJ
-aaJ
-aaJ
-aaJ
+amE
+amE
+amE
+amE
 abG
 abG
 abG
@@ -74469,11 +74690,11 @@ abG
 abG
 abG
 abG
-aap
+aab
 qUK
-aap
-aap
-aap
+aab
+aab
+aab
 ahq
 aao
 aao
@@ -74486,15 +74707,15 @@ aao
 aan
 aao
 aao
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -74509,12 +74730,12 @@ abG
 abG
 abG
 abG
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
 abz
 abl
 aaO
@@ -74575,29 +74796,29 @@ ovt
 ovt
 ovt
 cOu
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
 amz
 kpb
 kpb
@@ -74631,32 +74852,32 @@ kpb
 kpb
 kpb
 kpb
-aap
-aaK
-aaK
-aap
-aap
-aap
-ovt
-sBG
+aab
+aor
+aor
+aab
+aab
+aab
+aaz
+amW
 aao
-ovt
+aaz
 aar
-ovt
+aaz
 aar
-ovt
+aaz
 aao
-ovt
-cOu
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aaz
+adC
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -74671,18 +74892,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
-aap
+aab
+aom
+aom
+aom
+aom
+aom
+aab
 abm
 aaZ
 aaP
-aap
-aap
+aab
+aab
 aap
 aap
 aap
@@ -74735,31 +74956,31 @@ ovt
 ovt
 aan
 cLB
-aap
-aap
-aap
-aap
-abL
-abL
+aab
+aab
+aab
+aab
+aon
+aon
 amT
-abL
-abL
+aon
+aon
 amT
-abL
-abL
+aon
+aon
 amT
-abL
-abL
+aon
+aon
 amT
-abL
-abL
+aon
+aon
 ruh
 amH
-abL
+aon
 amT
 amH
-abL
-abD
+aon
+aok
 juW
 juW
 juW
@@ -74793,32 +75014,32 @@ juW
 juW
 rRU
 juW
-abD
-aaK
-aaK
-aaK
+aok
+aor
+aor
+aor
 vGH
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -74833,18 +75054,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
+aab
+aom
+aom
+aom
+aom
+aom
 abA
 aaG
 aaQ
 aaE
 aaw
-aaq
+aac
 aaq
 aas
 aaq
@@ -74895,33 +75116,33 @@ ovt
 ovt
 ovt
 cOu
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-afz
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aoT
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
 oeC
 amY
-aaK
+aor
 amI
 amD
-aap
+aab
 eDy
 eDy
 eDy
@@ -74955,32 +75176,32 @@ eDy
 eDy
 eDy
 eDy
-aap
-aaK
+aab
+aor
 afF
 afF
-aaK
-aap
+aor
+aab
 ahl
-byy
-aaR
-aap
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-aap
-aap
+aoF
+aoB
+aab
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aab
+aab
 abG
 abG
 abG
@@ -74995,18 +75216,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
+aab
+aom
+aom
+aom
+aom
+aom
 abB
 abn
-aaJ
+amE
 aaE
 aaw
-aaq
+aac
 aaq
 aaq
 aaq
@@ -75055,45 +75276,45 @@ ovt
 ovt
 ovt
 cOu
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 amR
-qDx
-aap
-qDx
+aos
+aab
+aos
 amS
-aap
-qDx
+aab
+aos
 amS
-aap
-qDx
+aab
+aos
 ane
-aap
-qDx
+aab
+aos
 amR
-aap
+aab
 oeC
 amZ
-aaK
+aor
 amI
 amD
-aap
+aab
 abG
 abG
 abG
-aaJ
+amE
 xlT
 juW
 ajV
-aaJ
-aaJ
-aaJ
+amE
+amE
+amE
 abG
 abG
 abG
@@ -75107,7 +75328,7 @@ abG
 abG
 abG
 abG
-aaJ
+amE
 abG
 abG
 sjL
@@ -75117,17 +75338,17 @@ abG
 abG
 abG
 abG
-aap
-adN
-aaK
-aaK
-acn
-aap
+aab
+aoN
+aor
+aor
+aoJ
+aab
 ahl
-aaK
-abI
-aap
-qDx
+aor
+aoC
+aab
+aos
 afV
 afC
 aeB
@@ -75140,9 +75361,9 @@ aeB
 aeB
 aeB
 aet
-qDx
-aap
-aap
+aos
+aab
+aab
 abG
 abG
 abG
@@ -75157,18 +75378,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
+aab
+aom
+aom
+aom
+aom
+aom
 abC
 abn
-aaJ
+amE
 aaF
 aaw
-aaq
+aac
 aaq
 aaq
 aaq
@@ -75215,48 +75436,48 @@ ovt
 ovt
 ovt
 cOu
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 amR
-hlr
-aap
-hlr
+aoW
+aab
+aoW
 anA
-aap
-hlr
+aab
+aoW
 amR
-aap
-hlr
+aab
+aoW
 amR
-aap
-hlr
+aab
+aoW
 ane
-aap
+aab
 anb
-aiJ
-aaK
+aoU
+aor
 amJ
 amD
-aap
+aab
 abG
 abG
-aaJ
-aaJ
+amE
+amE
 xlT
 juW
 ajV
-aaJ
-aaJ
-aaJ
-aaJ
+amE
+amE
+amE
+amE
 abG
 abG
 abG
@@ -75268,10 +75489,10 @@ abG
 abG
 abG
 abG
-aaJ
-aaJ
-aaJ
-aaJ
+amE
+amE
+amE
+amE
 xlT
 juW
 ajV
@@ -75279,17 +75500,17 @@ abG
 abG
 abG
 abG
-aap
+aab
 vGH
-aaK
-aaK
-aaK
-aap
+aor
+aor
+aor
+aab
 ahl
-aaK
+aor
 hhP
-aap
-qDx
+aab
+aos
 afW
 aeC
 aeC
@@ -75302,9 +75523,9 @@ aeC
 aeC
 aeC
 aeu
-qDx
-aap
-aap
+aos
+aab
+aab
 abG
 aem
 abG
@@ -75319,18 +75540,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
-aap
+aab
+aom
+aom
+aom
+aom
+aom
+aab
 abo
-aaJ
-aap
-aap
-aap
+amE
+aab
+aab
+aab
 aap
 aap
 aap
@@ -75375,42 +75596,42 @@ ovt
 ovt
 ovt
 ovt
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
 aob
 anY
 anY
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-afz
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aoT
+aab
+aab
+aab
 abG
 abG
-aaJ
+amE
 akt
 akN
 juW
@@ -75438,61 +75659,61 @@ akN
 juW
 qoP
 kpb
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-abs
-aap
-aap
-abs
-aap
-aap
-qDx
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aol
+aab
+aab
+aol
+aab
+aab
+aos
 afX
-abH
-abH
-abH
-abH
-abH
-abH
-abH
-abH
-abH
-abH
+aom
+aom
+aom
+aom
+aom
+aom
+aom
+aom
+aom
+aom
 aev
-qDx
-aap
-aap
-qDx
-aap
-tRl
-adc
-adc
-adc
-adc
-acH
-aap
-aap
+aos
+aab
+aab
+aos
+aab
+aov
+aou
+aou
+aou
+aou
+aot
+aab
+aab
 abG
 abG
 abG
 abG
-aap
-aap
-aap
-aap
-aap
-abs
-aap
+aab
+aab
+aab
+aab
+aab
+aol
+aab
 aaE
 aaN
 aaw
-aaq
-aaq
+aac
+aac
 aas
 aaq
 ovt
@@ -75537,16 +75758,16 @@ ovt
 ovt
 ovt
 aan
-aap
-aap
+aab
+aab
 anW
 aog
 anW
-alu
+aoX
 ans
-alu
-aap
-aap
+aoX
+aab
+aab
 anP
 anJ
 anH
@@ -75558,21 +75779,21 @@ anx
 xpa
 anp
 anp
-aap
+aab
 nhh
-aaK
+aor
 vGH
-aaK
+aor
 adS
-aap
+aab
 ana
-qDx
-qDx
-aap
-aap
-aap
-aap
-aap
+aos
+aos
+aab
+aab
+aab
+aab
+aab
 amw
 juW
 juW
@@ -75600,20 +75821,20 @@ juW
 juW
 juW
 ajx
-aap
-agH
-qDx
-qDx
-qDx
-qDx
-agx
-qDx
-agx
-qDx
-qDx
-agG
-aap
-qDx
+aab
+aoE
+aos
+aos
+aos
+aos
+aoA
+aos
+aoA
+aos
+aos
+aoD
+aab
+aos
 afW
 afD
 aeC
@@ -75626,35 +75847,35 @@ aeC
 aeG
 aeC
 xFh
-qDx
-aap
-aap
-qDx
+aos
+aab
+aab
+aos
 pmc
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
+aos
+aos
+aos
+aos
+aos
+aos
 pmc
-aap
+aab
 abG
 abG
 abG
 abG
-aap
+aab
 ack
-abL
-abL
-aap
-abH
-aap
+aon
+aon
+aab
+aom
+aab
 abp
 aaN
 aaw
-aaq
-aaq
+aac
+aac
 aaq
 aaq
 ovt
@@ -75698,17 +75919,17 @@ ovt
 ovt
 ovt
 tBy
-aap
-aap
+aab
+aab
 aoi
-qDx
+aos
 anh
 anh
 anh
 anh
-qDx
-aap
-aap
+aos
+aab
+aab
 anQ
 anM
 anh
@@ -75719,22 +75940,22 @@ anh
 anh
 anh
 anh
-qDx
-aap
+aos
+aab
 nhh
 anh
 anh
 anh
 anf
-aap
-tps
-aaK
-qDx
-qDx
-qDx
-qDx
+aab
+aoO
+aor
+aos
+aos
+aos
+aos
 pmc
-aap
+aab
 ajy
 ajy
 ajy
@@ -75762,20 +75983,20 @@ ajy
 ajy
 ajy
 ajy
-aap
-agG
-aaK
-aaK
+aab
+aoD
+aor
+aor
 ijj
 ijj
-aaK
-aaK
-aaK
-aaK
-aaK
-qDx
-qDx
-qDx
+aor
+aor
+aor
+aor
+aor
+aos
+aos
+aos
 afY
 aeD
 aeD
@@ -75788,35 +76009,35 @@ aeD
 aeD
 aeD
 aew
-qDx
-aap
-aap
-qDx
-aaK
-aaK
-aaK
-aaK
-aaK
-aaK
-adR
-qDx
-aap
+aos
+aab
+aab
+aos
+aor
+aor
+aor
+aor
+aor
+aor
+aow
+aos
+aab
 abG
 abG
 abG
 abG
-aap
+aab
 ack
 acc
-abL
-abD
-abH
-abD
+aon
+aok
+aom
+aok
 aaE
 aaN
 aaw
-aaq
-aaq
+aac
+aac
 aaq
 aaq
 ovt
@@ -75860,8 +76081,8 @@ ovt
 ovt
 ovt
 ovt
-aap
-aap
+aab
+aab
 aob
 anh
 aoc
@@ -75869,8 +76090,8 @@ anh
 aoc
 anh
 pmc
-aap
-aap
+aab
+aab
 anS
 anN
 anw
@@ -75889,21 +76110,21 @@ anj
 anh
 adS
 cjx
-qDx
-aaK
+aos
+aor
 ijj
 ijj
-aaK
-aaK
-qDx
-aap
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
+aor
+aor
+aos
+aab
+amE
+amE
+amE
+amE
+amE
+amE
+amE
 abG
 sjL
 nDb
@@ -75916,69 +76137,69 @@ juW
 juW
 nDb
 ajV
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aap
-qDx
-aaK
+amE
+amE
+amE
+amE
+amE
+amE
+amE
+amE
+aab
+aos
+aor
 aiD
 abG
 abG
-abH
-qDx
-abH
-abH
-abH
+aom
+aos
+aom
+aom
+aom
 aeV
-qDx
-abH
-abH
+aos
+aom
+aom
 afE
 afw
 afm
-abH
-abH
+aom
+aom
 aeS
-abH
-qDx
-qDx
-qDx
-qDx
-qDx
-aap
-aap
-qDx
-aen
-aaK
-aaK
-aaK
-aaK
-aaK
-aaK
-qDx
-aap
-aap
-tRl
-adc
-acH
-aap
+aom
+aos
+aos
+aos
+aos
+aos
+aab
+aab
+aos
+aox
+aor
+aor
+aor
+aor
+aor
+aor
+aos
+aab
+aab
+aov
+aou
+aot
+aab
 ack
-aaK
-abL
-aap
-aap
-aap
+aor
+aon
+aab
+aab
+aab
 abq
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
 aap
 aap
 aar
@@ -76020,19 +76241,19 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aap
-aap
-aap
+aaC
+aab
+aab
+aab
 aoi
 anh
 aod
 anh
 aod
 anh
-alu
+aoX
 anW
-aap
+aab
 anQ
 anO
 anw
@@ -76043,104 +76264,104 @@ anv
 anw
 anv
 ans
-agS
-aap
+aoG
+aab
 jhU
 acs
 ani
 acs
-aaK
+aor
 anc
-abL
-abL
+aon
+aon
 abG
 abG
 amB
-abL
-abL
-aap
-aap
-tRl
-adc
-adc
-adc
-adc
-adc
-acH
-aap
-aap
-aap
-ahY
-aap
-abw
-aap
+aon
+aon
+aab
+aab
+aov
+aou
+aou
+aou
+aou
+aou
+aot
+aab
+aab
+aab
+aoR
+aab
+aoQ
+aab
 cjx
-aap
-aap
-aap
-tRl
-adc
-adc
-adc
-adc
-adc
-acH
-aap
-aap
-tps
-aaK
+aab
+aab
+aab
+aov
+aou
+aou
+aou
+aou
+aou
+aot
+aab
+aab
+aoO
+aor
 aiD
 abG
 abG
-abH
-qDx
-abH
+aom
+aos
+aom
 hZX
-abH
-abH
-qDx
-abH
+aom
+aom
+aos
+aom
 aeV
-abH
+aom
 afm
 afm
 afb
-abH
-abH
+aom
+aom
 aeN
 aeI
-aap
-aap
-aap
-aap
-aap
-aap
-qDx
-aaK
+aab
+aab
+aab
+aab
+aab
+aab
+aos
+aor
 oeC
 bHA
 lPM
 nYP
 oeC
-aaK
-qDx
-qDx
-aap
+aor
+aos
+aos
+aab
 acI
 acI
 acI
 acl
 acl
-aaK
-abL
-abL
+aor
+aon
+aon
 abA
-aaJ
+amE
 aaE
 aaw
-aaq
-aaq
-aas
+aac
+aac
+acz
 aaq
 ovt
 ovt
@@ -76182,10 +76403,10 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aap
-aap
-aap
+aaC
+aab
+aab
+aab
 pmc
 ans
 ans
@@ -76193,9 +76414,9 @@ ans
 ans
 ans
 ans
-qDx
-aap
-alu
+aos
+aab
+aoX
 ans
 any
 anw
@@ -76205,7 +76426,7 @@ anw
 any
 anw
 ans
-qDx
+aos
 cjx
 anm
 acs
@@ -76213,96 +76434,96 @@ acs
 acs
 adS
 cjx
-qDx
-aaK
+aos
+aor
 amK
 uzD
-aeT
-aaK
-agS
-aap
+aoy
+aor
+aoG
+aab
 pmc
-qDx
+aos
 akO
-qDx
+aos
 pKa
-qDx
-qDx
+aos
+aos
 akO
-qDx
+aos
 pmc
-aap
+aab
 acs
 acs
 acs
 acs
 acs
-aap
+aab
 pmc
-qDx
-qDx
+aos
+aos
 akO
 pKa
-qDx
+aos
 akO
-qDx
-qDx
+aos
+aos
 pmc
-aap
-qDx
-aaK
+aab
+aos
+aor
 aiD
 abG
 abG
-abH
-qDx
-abH
-abH
-abH
-abH
-agv
-abH
-abH
+aom
+aos
+aom
+aom
+aom
+aom
+aoz
+aom
+aom
 aeV
 afm
 afo
-abH
-abH
-abH
+aom
+aom
+aom
 aeO
 aeJ
-aap
-aap
+aab
+aab
 pmc
 aeq
 pmc
-aap
-qDx
-aaK
+aab
+aos
+aor
 gIi
 aeg
-abH
+aom
 aec
 txJ
-aaK
-aaK
-qDx
-aap
-qDx
+aor
+aor
+aos
+aab
+aos
 add
-qDx
-qDx
-qDx
-aaK
-abM
-abM
+aos
+aos
+aos
+aor
+aoo
+aoo
 abB
-aaJ
+amE
 aaE
 aaw
-aaq
-aaq
-aaq
+aac
+aac
+aac
 aaq
 ovt
 ovt
@@ -76344,10 +76565,10 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aap
-aap
-aap
+aaC
+aab
+aab
+aab
 aoi
 anh
 aoa
@@ -76356,7 +76577,7 @@ aoe
 aoa
 ans
 anX
-aap
+aab
 anT
 ans
 any
@@ -76367,104 +76588,104 @@ anB
 anw
 anw
 ans
-qDx
+aos
 leE
-aaK
+aor
 acs
 ank
 acs
-aaK
+aor
 anc
-qDx
-aaK
-qDx
+aos
+aor
+aos
 amF
-qDx
+aos
 afF
-qDx
+aos
 leE
-qDx
-aaK
-aaK
-aaK
-alh
-aaK
-aaK
-aaK
-aaK
-qDx
-aap
+aos
+aor
+aor
+aor
+aoP
+aor
+aor
+aor
+aor
+aos
+aab
 amq
 acs
 acs
 acs
 xUh
-aap
-qDx
-aaK
-aaK
-alh
-aaK
-aaK
-aaK
-aaK
-aaK
-qDx
+aab
+aos
+aor
+aor
+aoP
+aor
+aor
+aor
+aor
+aor
+aos
 leE
-qDx
-aaK
-qDx
-aap
+aos
+aor
+aos
+aab
 uzD
-qDx
-adl
-qDx
-aeT
-aaK
-agH
-aap
+aos
+aoK
+aos
+aoy
+aor
+aoE
+aab
 jgv
-qDx
+aos
 afF
-aaK
-aaK
-aaK
-aaK
-aeT
+aor
+aor
+aor
+aor
+aoy
 aeP
 aeK
-aap
-aap
+aab
+aab
 aex
 aer
-qDx
-aap
-qDx
+aos
+aab
+aos
 nhh
 oeC
 aeh
-aap
+aab
 gas
 oeC
 adS
-aaK
-qDx
-abD
-qDx
+aor
+aos
+aok
+aos
 acs
 acs
 acs
-qDx
+aos
 acd
-abN
-abN
+aop
+aop
 abC
-aaJ
+amE
 aaF
 aaw
-aaq
-aaq
-aaq
+aac
+aac
+aac
 aaq
 ovt
 ovt
@@ -76507,9 +76728,9 @@ ovt
 ovt
 ovt
 aan
-aap
-aap
-aap
+aab
+aab
+aab
 aoj
 anh
 anh
@@ -76517,9 +76738,9 @@ anh
 anh
 anh
 ans
-qDx
+aos
 anV
-alj
+aoY
 ans
 any
 anw
@@ -76529,32 +76750,32 @@ anB
 any
 fEV
 anh
-qDx
+aos
 cjx
 ann
 acs
 pmc
 acs
-aaK
+aor
 anc
-qDx
-qDx
+aos
+aos
 amL
 ahB
 amC
 afG
-qDx
+aos
 cjx
-qDx
-abL
-abL
-abL
-abL
-abL
-abL
-abL
-abL
-qDx
+aos
+aon
+aon
+aon
+aon
+aon
+aon
+aon
+aon
+aos
 leE
 acs
 acs
@@ -76562,30 +76783,30 @@ acJ
 acs
 acs
 leE
-qDx
-aaK
-aaK
-aaK
-aaK
-aaK
-aaK
-aaK
-aaK
-qDx
+aos
+aor
+aor
+aor
+aor
+aor
+aor
+aor
+aor
+aos
 cjx
-qDx
-qDx
-aap
-aap
-aap
-ahQ
+aos
+aos
+aab
+aab
+aab
+aoM
 ahB
-ahr
-qDx
-agS
-aap
-aap
-aap
+aoI
+aos
+aoG
+aab
+aab
+aab
 afZ
 afG
 aeU
@@ -76593,40 +76814,40 @@ afp
 afh
 afa
 aeU
-qDx
+aos
 aeq
-abD
+aok
 aeq
 aey
 aes
-qDx
-abD
-qDx
+aos
+aok
+aos
 nhh
-abN
-aap
-aap
-aap
-abN
+aop
+aab
+aab
+aab
+aop
 adS
-aaK
+aor
 pmc
-aap
-qDx
+aab
+aos
 acs
 acJ
 acs
-qDx
+aos
 acd
-abN
-abN
-aap
-abs
-aap
-aap
-aap
-aap
-aap
+aop
+aop
+aab
+aol
+aab
+aab
+aab
+aab
+aab
 aap
 aao
 aan
@@ -76668,10 +76889,10 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aap
-aap
-aap
+aaC
+aab
+aab
+aab
 aoi
 anh
 aoa
@@ -76680,7 +76901,7 @@ aoe
 aoa
 ans
 anX
-aap
+aab
 anT
 ans
 any
@@ -76691,104 +76912,104 @@ anw
 anw
 anw
 anh
-qDx
+aos
 leE
-aaK
+aor
 acs
 acs
 acs
-aaK
+aor
 anc
-qDx
-aaK
-qDx
+aos
+aor
+aos
 amG
-qDx
+aos
 afF
-qDx
+aos
 leE
-qDx
-aaK
-aaK
-aaK
-alh
-aaK
-aaK
-aaK
-aaK
-qDx
-aap
+aos
+aor
+aor
+aor
+aoP
+aor
+aor
+aor
+aor
+aos
+aab
 amq
 acs
 acs
 acs
 xUh
-aap
-qDx
-aaK
-aaK
-alh
-aaK
-aaK
-aaK
-aaK
-aaK
-qDx
+aab
+aos
+aor
+aor
+aoP
+aor
+aor
+aor
+aor
+aor
+aos
 leE
-qDx
-aaK
-qDx
-aap
+aos
+aor
+aos
+aab
 ahZ
-qDx
-adn
-qDx
-aeT
-aaK
-agG
-aap
+aos
+aoL
+aos
+aoy
+aor
+aoD
+aab
 jgv
-qDx
+aos
 afF
-aaK
-aaK
+aor
+aor
 afi
-aaK
-aeT
+aor
+aoy
 aeQ
 aeL
-aap
-aap
+aab
+aab
 aex
 aer
-qDx
-aap
-qDx
+aos
+aab
+aos
 nhh
 oeC
 aei
-aap
+aab
 bzD
 oeC
 adS
-aaK
-qDx
-abD
-qDx
+aor
+aos
+aok
+aos
 acs
 acs
 acs
-qDx
+aos
 acd
-abN
-abN
+aop
+aop
 abA
-aaJ
+amE
 aaG
 aaw
-aaq
-aaq
-aas
+aac
+aac
+acz
 aaq
 ovt
 ovt
@@ -76830,10 +77051,10 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aap
-aap
-aap
+aaC
+aab
+aab
+aab
 pmc
 ans
 ans
@@ -76841,9 +77062,9 @@ ans
 ans
 ans
 ans
-qDx
-aap
-alu
+aos
+aab
+aoX
 ans
 ans
 anh
@@ -76861,96 +77082,96 @@ acs
 ani
 adS
 cjx
-qDx
-aaK
+aos
+aor
 amM
 ahZ
-aeT
-aaK
-agS
-aap
+aoy
+aor
+aoG
+aab
 pmc
-qDx
+aos
 sFf
-qDx
+aos
 pKa
-qDx
-qDx
+aos
+aos
 sFf
-qDx
+aos
 pmc
-aap
+aab
 acs
 acs
 acs
 acs
 acs
-aap
+aab
 pmc
-qDx
-qDx
+aos
+aos
 sFf
 pKa
-qDx
+aos
 sFf
-qDx
-qDx
+aos
+aos
 pmc
-aap
+aab
 qkZ
-aaK
+aor
 aiD
 abG
 abG
-abH
-qDx
-abH
-abH
-abH
-abH
-agx
-abH
+aom
+aos
+aom
+aom
+aom
+aom
+aoA
+aom
 aeV
 afm
 afm
 afo
-abH
-abH
-abH
+aom
+aom
+aom
 aeO
 aeJ
-aap
-aap
+aab
+aab
 pmc
 aeq
 pmc
-aap
-qDx
-aaK
+aab
+aos
+aor
 gIi
 aej
-abH
+aom
 aed
 adX
-aaK
-aaK
-qDx
-aap
-qDx
+aor
+aor
+aos
+aab
+aos
 ade
-qDx
-qDx
-qDx
-aaK
-abO
-abO
+aos
+aos
+aos
+aor
+aoq
+aoq
 abB
-aaJ
+amE
 aaE
 aaw
-aaq
-aaq
-aaq
+aac
+aac
+aac
 aaq
 ovt
 ovt
@@ -76992,127 +77213,127 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aap
-aap
-aap
+aaC
+aab
+aab
+aab
 aoi
 anh
 aod
 anh
 aod
 anh
-alu
+aoX
 anW
-aap
-alu
-alu
-alu
-qDx
-qDx
+aab
+aoX
+aoX
+aoX
+aos
+aos
 tGt
 tGt
 qrn
-qDx
-qDx
+aos
+aos
 pgl
-aap
+aab
 nmV
 acs
 acs
 acs
-aaK
+aor
 anc
-abL
-abL
+aon
+aon
 abG
 abG
 amB
-abL
-abL
-aap
-aap
-tRl
-adc
-adc
-adc
-adc
-adc
-acH
-aap
-aap
-aap
-ahY
-aap
-abw
-aap
+aon
+aon
+aab
+aab
+aov
+aou
+aou
+aou
+aou
+aou
+aot
+aab
+aab
+aab
+aoR
+aab
+aoQ
+aab
 cjx
-aap
-aap
-aap
-tRl
-adc
-adc
-adc
-adc
-adc
-acH
-aap
-aap
-tps
-aaK
+aab
+aab
+aab
+aov
+aou
+aou
+aou
+aou
+aou
+aot
+aab
+aab
+aoO
+aor
 aiD
 abG
 abG
-abH
-qDx
-abH
+aom
+aos
+aom
 hZX
-abH
-abH
-qDx
+aom
+aom
+aos
 afE
 aeV
 aeV
 afm
-abH
-abH
+aom
+aom
 afb
 aeV
 aeR
 aeM
-aap
-aap
-aap
-aap
-aap
-aap
-qDx
-aaK
+aab
+aab
+aab
+aab
+aab
+aab
+aos
+aor
 oeC
 aek
 aef
 aee
 oeC
-aaK
-qDx
-qDx
-aap
+aor
+aos
+aos
+aab
 acK
 acK
 acK
 acl
 acl
-aaK
-abL
-abL
+aor
+aon
+aon
 abC
-aaJ
+amE
 aaE
 aaw
-aaq
-aaq
-aaq
+aac
+aac
+aac
 aaq
 ovt
 ovt
@@ -77156,8 +77377,8 @@ ovt
 ovt
 ovt
 sJn
-aap
-aap
+aab
+aab
 aob
 anh
 aoc
@@ -77165,34 +77386,34 @@ anh
 aoc
 anh
 pmc
-aap
-aap
-aap
-aap
-afz
-aap
-afz
-aap
-aap
-aap
-afz
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aoT
+aab
+aoT
+aab
+aab
+aab
+aoT
+aab
+aab
+aab
 nhh
 anh
 anj
 anh
 adS
 cjx
-qDx
-aaK
+aos
+aor
 wID
 wID
-aaK
-aaK
-qDx
-aap
+aor
+aor
+aos
+aab
 abG
 abG
 abG
@@ -77212,69 +77433,69 @@ juW
 juW
 alP
 aem
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
-aaJ
+amE
+amE
+amE
+amE
+amE
+amE
+amE
 abG
-aap
-qDx
-aaK
+aab
+aos
+aor
 aiD
 abG
 abG
-abH
-qDx
-abH
-abH
-abH
+aom
+aos
+aom
+aom
+aom
 aeV
-qDx
-abH
+aos
+aom
 aeV
-abH
+aom
 afw
-abH
-abH
-abH
-abH
-abH
-qDx
-qDx
-qDx
-qDx
-qDx
-aap
-aap
-qDx
+aom
+aom
+aom
+aom
+aom
+aos
+aos
+aos
+aos
+aos
+aab
+aab
+aos
 ael
-aaK
-aaK
-aaK
-aaK
-aaK
-aaK
-qDx
-aap
-aap
-tRl
-adc
-acH
-aap
+aor
+aor
+aor
+aor
+aor
+aor
+aos
+aab
+aab
+aov
+aou
+aot
+aab
 ack
-aaK
-abL
-aap
-aap
-aap
+aor
+aon
+aab
+aab
+aab
 abq
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
 aap
 aap
 aar
@@ -77318,43 +77539,43 @@ ovt
 ovt
 ovt
 ovt
-aap
-aap
+aab
+aab
 aoi
-qDx
+aos
 anh
 anh
 anh
 anh
-qDx
-aap
-aap
+aos
+aab
+aab
 anU
 anw
 anw
-aap
+aab
 anw
 ant
 woS
-aap
+aab
 anw
 ant
 woS
-aap
+aab
 nhh
 anh
 anh
 anh
 anf
-aap
-tps
-aaK
-qDx
-qDx
-qDx
-qDx
+aab
+aoO
+aor
+aos
+aos
+aos
+aos
 pmc
-aap
+aab
 kpb
 kpb
 kpb
@@ -77382,20 +77603,20 @@ akt
 akt
 kpb
 kpb
-aap
-agG
-aaK
-aaK
+aab
+aoD
+aor
+aor
 wID
 wID
-aaK
-aaK
-aaK
-aaK
-aaK
-qDx
-qDx
-qDx
+aor
+aor
+aor
+aor
+aor
+aos
+aos
+aos
 afV
 afH
 aeB
@@ -77408,35 +77629,35 @@ aeB
 aeB
 aeB
 aez
-qDx
-aap
-aap
-qDx
-aaK
+aos
+aab
+aab
+aos
+aor
 ael
-aaK
-aaK
-aaK
-aaK
-adR
-qDx
-aap
+aor
+aor
+aor
+aor
+aow
+aos
+aab
 abG
 abG
 abG
 abG
-aap
+aab
 ack
 ace
-abL
-abD
-abH
-abD
+aon
+aok
+aom
+aok
 aaE
 aaN
 aaw
-aaq
-aaq
+aac
+aac
 aas
 aaq
 ovt
@@ -77481,42 +77702,42 @@ ovt
 ovt
 ovt
 aan
-aap
-aap
+aab
+aab
 anW
 aoh
 anW
-alu
+aoX
 ans
-alu
-aap
-aap
+aoX
+aab
+aab
 anU
 gMt
 anI
-aap
+aab
 anw
 gMt
 gdg
-aap
+aab
 anw
 gMt
 gdg
-aap
+aab
 nhh
-aaK
+aor
 vGH
-aaK
+aor
 adS
-aap
-qDx
-qDx
+aab
+aos
+aos
 amN
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
 amx
 juW
 juW
@@ -77544,20 +77765,20 @@ juW
 juW
 juW
 ajz
-aap
-agH
-qDx
-qDx
-qDx
-qDx
-agv
-qDx
-agv
-qDx
-qDx
-agH
-aap
-qDx
+aab
+aoE
+aos
+aos
+aos
+aos
+aoz
+aos
+aoz
+aos
+aos
+aoE
+aab
+aos
 afW
 aeC
 aeC
@@ -77570,35 +77791,35 @@ aeC
 aeC
 aeC
 aeu
-qDx
-aap
-aap
-qDx
+aos
+aab
+aab
+aos
 pmc
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
+aos
+aos
+aos
+aos
+aos
+aos
 pmc
-aap
+aab
 abG
 abG
 abG
 abG
-aap
+aab
 ack
-abL
-abL
-aap
-abH
-aap
+aon
+aon
+aab
+aom
+aab
 abp
 aaN
 aaw
-aaq
-aaq
+aac
+aac
 aaq
 aaq
 ovt
@@ -77643,39 +77864,39 @@ ovt
 ovt
 ovt
 ovt
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
 aob
 anZ
 anZ
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-afz
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aoT
+aab
+aab
+aab
 abG
 abG
 abG
@@ -77706,61 +77927,61 @@ akQ
 juW
 ajU
 eDy
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-abs
-aap
-aap
-abs
-aap
-aap
-qDx
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aol
+aab
+aab
+aol
+aab
+aab
+aos
 afX
-abH
-abH
-abH
-abH
-abH
-abH
-abH
-abH
-abH
-abH
+aom
+aom
+aom
+aom
+aom
+aom
+aom
+aom
+aom
+aom
 aev
-qDx
-aap
-aap
-qDx
-aap
-tRl
-adc
-adc
-adc
-adc
-acH
-aap
-aap
+aos
+aab
+aab
+aos
+aab
+aov
+aou
+aou
+aou
+aou
+aot
+aab
+aab
 abG
 abG
 abG
 abG
-aap
-aap
-aap
-aap
-aap
-abs
-aap
+aab
+aab
+aab
+aab
+aab
+aol
+aab
 aaE
 aaN
 aaw
-aaq
-aaq
+aac
+aac
 aaq
 aaq
 ovt
@@ -77807,37 +78028,37 @@ ovt
 ovt
 ovt
 qtB
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 amR
-ahF
-aap
-ahF
+aoS
+aab
+aoS
 amR
-aap
-ahF
+aab
+aoS
 amR
-aap
-aiO
+aab
+aoV
 amR
-aap
-ahF
+aab
+aoS
 amR
-aap
+aab
 anb
-aiO
-abL
+aoV
+aon
 amO
 amD
-aap
+aab
 abG
 abG
 abG
@@ -77862,8 +78083,8 @@ abG
 abG
 abG
 abG
-aaJ
-aaJ
+amE
+amE
 xlT
 juW
 aem
@@ -77871,17 +78092,17 @@ abG
 abG
 abG
 abG
-aap
+aab
 vGH
-aaK
-aaK
-aaK
-aap
+aor
+aor
+aor
+aab
 ahl
-aaK
+aor
 agI
-aap
-qDx
+aab
+aos
 afW
 afq
 aeC
@@ -77894,9 +78115,9 @@ aeC
 aeC
 aeC
 aeA
-qDx
-aap
-aap
+aos
+aab
+aab
 abG
 aem
 abG
@@ -77911,18 +78132,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
-aap
+aab
+aom
+aom
+aom
+aom
+aom
+aab
 abr
-aaJ
-aap
-aap
-aap
+amE
+aab
+aab
+aab
 aap
 aap
 aap
@@ -77971,35 +78192,35 @@ ovt
 ovt
 ovt
 qtB
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 amR
-qDx
-aap
-qDx
+aos
+aab
+aos
 amR
-aap
-qDx
+aab
+aos
 amR
-aap
-aaK
+aab
+aor
 amR
-aap
-qDx
+aab
+aos
 amR
-aap
+aab
 oeC
 amY
-abL
+aon
 amI
 amD
-aap
+aab
 abG
 abG
 abG
@@ -78024,8 +78245,8 @@ abG
 abG
 abG
 abG
-aaJ
-aaJ
+amE
+amE
 xlT
 juW
 aem
@@ -78033,17 +78254,17 @@ abG
 abG
 abG
 abG
-aap
-adN
+aab
+aoN
 afF
 afF
-acn
-aap
+aoJ
+aab
 ahl
-aaK
-aaR
-aap
-qDx
+aor
+aoB
+aab
+aos
 afY
 aeD
 aeD
@@ -78056,9 +78277,9 @@ aeD
 aeD
 aeD
 aew
-qDx
-aap
-aap
+aos
+aab
+aab
 abG
 abG
 abG
@@ -78073,18 +78294,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
+aab
+aom
+aom
+aom
+aom
+aom
 abA
 aaP
-aaJ
+amE
 aaG
 aaw
-aaq
+aac
 aaq
 aas
 aaq
@@ -78135,33 +78356,33 @@ ovt
 ovt
 ovt
 qtB
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-afz
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aoT
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
 oeC
 amY
-abL
+aon
 amI
 amD
-aap
+aab
 kpb
 kpb
 kpb
@@ -78195,32 +78416,32 @@ kpb
 kpb
 kpb
 kpb
-aap
-aaK
-aaK
-aaK
-aaK
-aap
+aab
+aor
+aor
+aor
+aor
+aab
 ahl
-agT
-abI
-aap
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-qDx
-aap
-aap
+aoH
+aoC
+aab
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aos
+aab
+aab
 abG
 abG
 abG
@@ -78235,18 +78456,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
+aab
+aom
+aom
+aom
+aom
+aom
 abB
 aaP
-aaJ
+amE
 aaE
 aaw
-aaq
+aac
 aaq
 aaq
 aaq
@@ -78299,31 +78520,31 @@ ovt
 ovt
 aan
 ldJ
-aap
-aap
-aap
-aap
-abL
-abL
+aab
+aab
+aab
+aab
+aon
+aon
 amU
-abL
-abL
+aon
+aon
 amU
-abL
-abL
+aon
+aon
 amU
-abL
-abL
+aon
+aon
 amU
-abL
-abL
+aon
+aon
 ang
-abL
-abL
+aon
+aon
 amU
-abL
-abL
-abD
+aon
+aon
+aok
 juW
 juW
 juW
@@ -78357,32 +78578,32 @@ juW
 juW
 juW
 juW
-abD
-aaK
-aaK
-aaK
+aok
+aor
+aor
+aor
 vGH
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -78397,18 +78618,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
+aab
+aom
+aom
+aom
+aom
+aom
 abC
 aaF
 aaO
 aaE
 aaw
-aaq
+aac
 aaq
 aaq
 aaq
@@ -78463,29 +78684,29 @@ ovt
 ovt
 ovt
 qtB
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
-afz
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
+aoT
+aab
+aab
 amA
 eDy
 eDy
@@ -78519,32 +78740,32 @@ eDy
 eDy
 eDy
 eDy
-aap
-aaK
-aaK
-aap
-aap
-aap
-ovt
-vbq
+aab
+aor
+aor
+aab
+aab
+aab
+aaz
+aay
 aao
-ovt
+aaz
 aar
-ovt
+aaz
 aar
-ovt
+aaz
 aao
-ovt
-qtB
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aaz
+xOy
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -78559,18 +78780,18 @@ abG
 abG
 abG
 abG
-aap
-abH
-abH
-abH
-abH
-abH
-aap
+aab
+aom
+aom
+aom
+aom
+aom
+aab
 abk
 aaZ
 aaP
-aap
-aap
+aab
+aab
 aap
 aap
 aap
@@ -78627,27 +78848,27 @@ ovt
 ovt
 ovt
 qtB
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
 amR
-qDx
-aap
+aos
+aab
 amR
-qDx
-aap
+aos
+aab
 amR
-qDx
-aap
+aos
+aab
 amR
-qDx
-aap
+aos
+aab
 amV
 amP
-aap
-aap
+aab
+aab
 abG
 abG
 abG
@@ -78681,11 +78902,11 @@ abG
 abG
 abG
 abG
-aap
+aab
 qUK
-aap
-aap
-aap
+aab
+aab
+aab
 iWX
 aao
 aao
@@ -78698,15 +78919,15 @@ aao
 aan
 aao
 aao
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -78721,12 +78942,12 @@ abG
 abG
 abG
 abG
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
 abz
 abl
 aaQ
@@ -78791,25 +79012,25 @@ ovt
 ovt
 ovt
 qtB
-aap
-aap
-aap
+aab
+aab
+aab
 amR
-hlr
-aap
+aoW
+aab
 amR
-hlr
-aap
+aoW
+aab
 amR
-hlr
-aap
+aoW
+aab
 amR
-hlr
-aap
+aoW
+aab
 amV
 amQ
-aap
-aap
+aab
+aab
 abG
 abG
 abG
@@ -78825,9 +79046,9 @@ abG
 abG
 abG
 abG
-aap
-aap
-aap
+aab
+aab
+aab
 abG
 abG
 abG
@@ -78843,32 +79064,32 @@ abG
 abG
 abG
 abG
-aap
+aab
 aim
-aap
-aap
-euZ
-ovt
-ovt
-ovt
-lwS
-ovt
-ovt
-ovt
-ovt
-ovt
-lwS
-ovt
-ovt
-ovt
-qtB
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aav
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+xOy
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -78889,7 +79110,7 @@ abG
 abG
 abG
 abG
-aap
+aab
 abl
 aaD
 aaQ
@@ -78954,44 +79175,44 @@ ovt
 ovt
 ovt
 ovt
-anC
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aeH
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
 abG
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -79005,32 +79226,32 @@ abG
 abG
 abG
 abG
-aap
+aab
 uxT
 aap
-ahR
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-aeH
-aap
-aap
-aap
-aap
-aap
+iWX
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+anC
+aab
+aab
+aab
+aab
+aab
 abG
 abG
 abG
@@ -79051,7 +79272,7 @@ abG
 abG
 abG
 abG
-aap
+aab
 abm
 aaH
 aaN
@@ -79117,22 +79338,22 @@ ovt
 ovt
 ovt
 aan
-lwS
-ovt
-qtB
+aao
+aaz
+xOy
 aap
-ovt
-vbq
-ovt
-ldJ
+aaz
+aay
+aaz
+acj
 aap
-euZ
-ovt
-ovt
-qtB
+aav
+aaz
+aaz
+xOy
 aap
-ovt
-vbq
+aaz
+aay
 amu
 amy
 amy
@@ -79142,83 +79363,83 @@ amu
 amu
 amu
 amt
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 ovt
 aar
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-ovt
-qtB
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
-aap
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaz
+xOy
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 aap
 aap
 aap
@@ -79279,42 +79500,42 @@ ovt
 ovt
 ovt
 ovt
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
 aao
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-qtB
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+xOy
 aap
-ovt
-vbq
+aaz
+aay
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
+aao
+aao
+aao
+aao
+aao
 aao
 aaz
 xOy
@@ -79458,39 +79679,39 @@ ovt
 ovt
 ovt
 agz
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
 agz
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
 agz
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
-aeE
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
+aaC
 agz
 ovt
 ovt
@@ -79620,6 +79841,53 @@ ovt
 ovt
 ovt
 aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aaz
+aao
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
+ovt
 ovt
 ovt
 ovt
@@ -79634,76 +79902,29 @@ ovt
 ovt
 ovt
 aao
-ovt
-ovt
-ovt
-ovt
-ovt
-aao
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-aao
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-ovt
-aao
-ovt
-qtB
+aaz
+xOy
 aap
-ovt
-vbq
+aaz
+aay
 aar
-ovt
-qtB
+aaz
+xOy
 aap
-ovt
-vbq
+aaz
+aay
 aao
-ovt
-qtB
+aaz
+xOy
 aap
-ovt
-vbq
+aaz
+aay
 aar
-ovt
-qtB
+aaz
+xOy
 aap
-ovt
-vbq
+aaz
+aay
 aao
 ovt
 ovt
@@ -79782,39 +80003,39 @@ ovt
 ovt
 ovt
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
 aao
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
-lwS
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
+aao
 aao
 ovt
 ovt

@@ -2276,6 +2276,10 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
+"ada" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/turf/simulated/floor/tiled/milspec/raised,
+/area/muriki/crew/arcade/lasertagstore)
 "adb" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 6
@@ -2424,6 +2428,19 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
+"adl" = (
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/wood,
+/area/crew_quarters/courtroom)
+"adm" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/steel,
+/area/hallway/primary/central_two)
 "adn" = (
 /obj/effect/floor_decal/borderfloorblack/corner,
 /obj/effect/floor_decal/corner/brown/bordercorner,
@@ -2578,6 +2595,15 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
+"adx" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/steel,
+/area/hallway/primary/central_two)
 "ady" = (
 /obj/effect/floor_decal/milspec/cargo,
 /turf/simulated/floor/tiled/techmaint,
@@ -2694,6 +2720,19 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
+"adF" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled/steel,
+/area/hallway/primary/central_two)
 "adG" = (
 /obj/structure/disposaloutlet{
 	dir = 1;
@@ -4859,6 +4898,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 9
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/quartermaster/foyer)
 "ahb" = (
@@ -5505,9 +5545,6 @@
 	dir = 8
 	},
 /obj/structure/barricade/sandbag,
-/obj/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 8
-	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
@@ -5564,6 +5601,7 @@
 "ahO" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "ahP" = (
@@ -7078,6 +7116,7 @@
 	dir = 4
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "alo" = (
@@ -7384,6 +7423,7 @@
 	dir = 4
 	},
 /obj/effect/landmark/start/command_officer,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "alP" = (
@@ -8521,6 +8561,9 @@
 	},
 /obj/item/geiger/wall/south,
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/plating,
 /area/bridge/hallway)
 "anV" = (
@@ -8889,11 +8932,8 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/aft)
 "aoP" = (
-/obj/structure/bed/chair/office/dark{
-	dir = 4
-	},
-/obj/effect/landmark/start/engineer,
 /obj/structure/ladder/top_hatch,
+/obj/structure/closet/firecloset/full,
 /turf/simulated/floor/tiled,
 /area/engineering/corepower)
 "aoQ" = (
@@ -9694,6 +9734,13 @@
 	},
 /turf/simulated/floor/carpet/tealcarpet,
 /area/bridge/hallway)
+"arc" = (
+/obj/effect/floor_decal/spline/plain{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/carpet/purcarpet,
+/area/crew_quarters/bar)
 "ard" = (
 /obj/structure/sign/secure_eshui_facility{
 	pixel_x = 32
@@ -10359,6 +10406,7 @@
 	dir = 1;
 	req_one_access = list(10)
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "asz" = (
@@ -11397,6 +11445,16 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
+"avp" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/wood,
+/area/crew_quarters/bar)
 "avq" = (
 /obj/effect/floor_decal/milspec/cargo,
 /obj/structure/cable/green{
@@ -11404,6 +11462,12 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
+"avr" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled,
+/area/hallway/secondary/engineering_hallway)
 "avs" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 9
@@ -11412,6 +11476,19 @@
 /obj/machinery/cryopod/robot,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/muriki/cybstorage)
+"avt" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled,
+/area/hallway/secondary/engineering_hallway)
 "avu" = (
 /obj/structure/cable/green{
 	icon_state = "1-10"
@@ -11756,6 +11833,16 @@
 	dir = 6
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/closet/wardrobe/red,
+/obj/item/storage/pouch/baton,
+/obj/item/storage/pouch/baton,
+/obj/item/storage/pouch/baton,
+/obj/item/universal_translator/ear,
+/obj/item/clothing/suit/storage/teshari/beltcloak/jobs/sec,
+/obj/item/clothing/under/teshari/undercoat/jobs/sec,
+/obj/item/clothing/suit/storage/teshari/cloak/jobs/sec,
+/obj/item/clothing/shoes/footwraps,
+/obj/item/clothing/shoes/footwraps,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/security/security_equiptment_storage)
 "avU" = (
@@ -13758,6 +13845,9 @@
 	},
 /obj/structure/ladder/top_hatch,
 /obj/structure/disposalpipe/segment,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/muriki/bathroom/securitypub)
 "aAS" = (
@@ -14479,6 +14569,13 @@
 /obj/effect/zone_divider,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/sec)
+"aCE" = (
+/obj/effect/floor_decal/corner/orange{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled,
+/area/hallway/secondary/engineering_hallway)
 "aCF" = (
 /obj/effect/floor_decal/industrial/warning/dust,
 /obj/effect/zone_divider,
@@ -16073,6 +16170,13 @@
 	},
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
+"aHD" = (
+/obj/effect/floor_decal/corner/orange{
+	dir = 6
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/simulated/floor/tiled,
+/area/hallway/secondary/engineering_hallway)
 "aHE" = (
 /obj/structure/bed/padded,
 /obj/effect/floor_decal/corner/black{
@@ -17721,6 +17825,13 @@
 /obj/structure/prop/rock/flat,
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/muriki/yard)
+"aNb" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4
+	},
+/obj/effect/landmark/start/engineer,
+/turf/simulated/floor/tiled,
+/area/engineering/corepower)
 "aNc" = (
 /obj/effect/auto_roof,
 /obj/structure/bed/chair/bay/shuttle{
@@ -18984,6 +19095,9 @@
 "aQN" = (
 /obj/effect/floor_decal/industrial/danger,
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
 "aQO" = (
@@ -19006,6 +19120,7 @@
 /area/bridge/hallway)
 "aQP" = (
 /obj/structure/ladder/top_hatch,
+/obj/machinery/autolathe,
 /turf/simulated/floor/tiled/milspec,
 /area/engineering/storage)
 "aQQ" = (
@@ -19036,6 +19151,7 @@
 	dir = 1
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/reagent_dispensers/watertank/high,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "aQT" = (
@@ -19089,6 +19205,9 @@
 	dir = 4
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
 "aQY" = (
@@ -19178,14 +19297,21 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/ladder/top_hatch,
+/obj/structure/closet/firecloset/full,
 /turf/simulated/floor/tiled,
 /area/quartermaster/office)
 "aRf" = (
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/secondary/exit)
 "aRg" = (
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/reinforced,
 /area/muriki/tramstation/civ)
 "aRh" = (
@@ -21031,6 +21157,7 @@
 /area/muriki/bridge/lockers)
 "aVB" = (
 /obj/structure/ladder/top_hatch,
+/obj/structure/closet/secure_closet/medical1,
 /turf/simulated/floor/tiled/white,
 /area/medical/exam_room)
 "aVC" = (
@@ -24707,6 +24834,9 @@
 	dir = 6
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
 "bbR" = (
@@ -24899,6 +25029,11 @@
 	pixel_y = -32
 	},
 /obj/structure/ladder/top_hatch,
+/obj/machinery/porta_turret/lasertag/red{
+	active_power_usage = 50;
+	name = "red team lasertag turret";
+	reqpower = 80
+	},
 /turf/simulated/floor/tiled/milspec/raised,
 /area/muriki/crew/arcade/lasertagstore)
 "bcn" = (
@@ -25279,6 +25414,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-5"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "bcW" = (
@@ -25689,6 +25825,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bdI" = (
@@ -26404,6 +26541,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "beW" = (
@@ -26457,11 +26595,13 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfa" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfb" = (
@@ -26568,6 +26708,7 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfj" = (
@@ -26825,6 +26966,7 @@
 	pixel_y = -32;
 	dir = 1
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfK" = (
@@ -26875,6 +27017,9 @@
 	pixel_x = -32
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/muriki/bathroom/bar)
 "bfO" = (
@@ -27974,7 +28119,7 @@
 "biJ" = (
 /obj/structure/ladder/top_hatch,
 /obj/effect/decal/cleanable/blood/old,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/plating,
 /area/hallway/secondary/exit)
 "biK" = (
 /obj/effect/decal/cleanable/blood/old,
@@ -29917,22 +30062,12 @@
 /turf/simulated/floor/outdoors/rocks/turfpack/muriki,
 /area/mine/unexplored/muriki/valleywest)
 "bud" = (
-/obj/structure/closet/wardrobe/red,
 /obj/effect/floor_decal/corner/red/full{
 	dir = 1
 	},
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 8
 	},
-/obj/item/storage/pouch/baton,
-/obj/item/storage/pouch/baton,
-/obj/item/storage/pouch/baton,
-/obj/item/universal_translator/ear,
-/obj/item/clothing/suit/storage/teshari/beltcloak/jobs/sec,
-/obj/item/clothing/suit/storage/teshari/cloak/jobs/sec,
-/obj/item/clothing/under/teshari/undercoat/jobs/sec,
-/obj/item/clothing/shoes/footwraps,
-/obj/item/clothing/shoes/footwraps,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/security/security_equiptment_storage)
 "bul" = (
@@ -31780,6 +31915,7 @@
 	},
 /obj/effect/landmark/redspaceexit,
 /obj/structure/table/woodentable,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "cbO" = (
@@ -32738,6 +32874,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "cuF" = (
@@ -33550,9 +33687,6 @@
 /turf/simulated/floor/tiled,
 /area/crew_quarters/cafeteria)
 "cKi" = (
-/obj/structure/closet/secure_closet/paramedic,
-/obj/random/medical,
-/obj/random/medical,
 /obj/structure/window/reinforced{
 	dir = 4;
 	health = 1e+006
@@ -33560,10 +33694,6 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 10
 	},
-/obj/item/clothing/under/teshari/undercoat/jobs/para,
-/obj/item/clothing/suit/storage/teshari/cloak/jobs/para,
-/obj/item/clothing/shoes/footwraps,
-/obj/item/clothing/shoes/footwraps,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay_emt_bay)
 "cKm" = (
@@ -39693,6 +39823,8 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "eVp" = (
@@ -42120,6 +42252,10 @@
 	dir = 9
 	},
 /obj/structure/ladder/top_hatch,
+/obj/machinery/medical_kiosk{
+	pixel_y = 2;
+	can_dispense = 1
+	},
 /turf/simulated/floor/tiled,
 /area/muriki/crew/engyaid)
 "fSP" = (
@@ -42437,6 +42573,9 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/plating,
 /area/bridge/hallway)
 "fYz" = (
@@ -42822,11 +42961,11 @@
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "gfy" = (
-/obj/machinery/oxygen_pump/mobile/stabilizer,
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
 /obj/effect/floor_decal/industrial/outline/cut_corners/blue,
+/obj/machinery/oxygen_pump/mobile/stabilizer,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay_emt_bay)
 "gfF" = (
@@ -43092,6 +43231,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "gkC" = (
@@ -45583,6 +45723,7 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "hel" = (
@@ -48376,6 +48517,13 @@
 	id_tag = "medding"
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/closet/secure_closet/paramedic,
+/obj/random/medical,
+/obj/random/medical,
+/obj/item/clothing/under/teshari/undercoat/jobs/para,
+/obj/item/clothing/suit/storage/teshari/cloak/jobs/para,
+/obj/item/clothing/shoes/footwraps,
+/obj/item/clothing/shoes/footwraps,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay_emt_bay)
 "hXK" = (
@@ -49292,7 +49440,6 @@
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_one)
 "ilf" = (
-/obj/machinery/chem_master,
 /obj/machinery/firealarm{
 	dir = 8;
 	pixel_x = -26
@@ -51567,6 +51714,7 @@
 	pixel_y = -32;
 	dir = 1
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "iZk" = (
@@ -58015,7 +58163,6 @@
 "lhB" = (
 /obj/effect/floor_decal/industrial/outline/red,
 /obj/structure/closet/crate,
-/obj/item/form_printer,
 /turf/simulated/floor/tiled{
 	icon_state = "monotile"
 	},
@@ -59268,6 +59415,9 @@
 /area/hallway/secondary/engineering_hallway)
 "lBL" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/plating,
 /area/bridge/hallway)
 "lBM" = (
@@ -62674,6 +62824,7 @@
 /obj/effect/landmark{
 	name = "blobstart"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "mMJ" = (
@@ -62777,6 +62928,9 @@
 	pixel_y = -32
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled,
 /area/quartermaster/foyer)
 "mRd" = (
@@ -64513,6 +64667,9 @@
 	c_tag = "MED - Chemistry"
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/chemistry)
 "nvm" = (
@@ -64535,7 +64692,6 @@
 /area/bridge/meeting_room)
 "nvx" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/bed/pillowpilefront/black,
 /obj/structure/bed/pillowpile/black,
 /turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
@@ -65213,6 +65369,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "nIL" = (
@@ -65557,6 +65714,7 @@
 	dir = 1
 	},
 /obj/structure/ladder/top_hatch,
+/obj/machinery/chem_master,
 /turf/simulated/floor/tiled/freezer,
 /area/security/detectives_office)
 "nSm" = (
@@ -67128,7 +67286,6 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/medical/medbay)
 "ouP" = (
-/obj/structure/reagent_dispensers/watertank/high,
 /obj/effect/floor_decal/borderfloor{
 	dir = 10
 	},
@@ -68294,6 +68451,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "oPk" = (
@@ -68445,6 +68603,9 @@
 	dir = 1
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled/dark,
 /area/muriki/arriveelev)
 "oSO" = (
@@ -72476,7 +72637,6 @@
 	dir = 1;
 	c_tag = "ENG - Receiver Control East"
 	},
-/obj/structure/closet/firecloset/full,
 /turf/simulated/floor/tiled,
 /area/engineering/corepower)
 "qrv" = (
@@ -74694,6 +74854,9 @@
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/machinery/light,
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "rfK" = (
@@ -77937,7 +78100,6 @@
 /turf/simulated/floor/tiled/kafel_full,
 /area/muriki/bathroom/cargopub)
 "spw" = (
-/obj/structure/closet/secure_closet/medical1,
 /obj/machinery/newscaster{
 	pixel_y = 32
 	},
@@ -78360,6 +78522,9 @@
 	dir = 8
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/wood,
 /area/rnd/breakroom)
 "sxz" = (
@@ -79610,7 +79775,6 @@
 /obj/structure/sign/warning/acid{
 	pixel_x = -32
 	},
-/obj/structure/closet/firecloset/full,
 /turf/simulated/floor/tiled,
 /area/quartermaster/office)
 "sVH" = (
@@ -83629,10 +83793,6 @@
 /turf/simulated/floor/tiled/dark,
 /area/crew_quarters/heads/hos)
 "uls" = (
-/obj/machinery/medical_kiosk{
-	pixel_y = 2;
-	can_dispense = 1
-	},
 /obj/effect/floor_decal/corner/blue/full{
 	dir = 8
 	},
@@ -83753,7 +83913,6 @@
 /area/muriki/bathroom/security)
 "uom" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner,
-/obj/structure/bed/pillowpilefront/black,
 /obj/structure/bed/pillowpile/black,
 /turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
@@ -83777,6 +83936,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "uoN" = (
@@ -85442,6 +85602,7 @@
 	name = "Engineering Lockdown"
 	},
 /obj/effect/floor_decal/milspec/hatchmarks,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/dark,
 /area/hallway/secondary/engineering_hallway)
 "uPO" = (
@@ -85726,6 +85887,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "uWQ" = (
@@ -88525,6 +88687,7 @@
 /obj/machinery/atm{
 	pixel_x = 28
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/quartermaster/foyer)
 "vTi" = (
@@ -88683,10 +88846,6 @@
 /mob/living/simple_mob/animal/synx/ai,
 /turf/simulated/floor/flesh/turfpack/muriki,
 /area/muriki/processor/hall)
-"vWh" = (
-/obj/machinery/autolathe,
-/turf/simulated/floor/tiled/milspec,
-/area/engineering/storage)
 "vWk" = (
 /obj/effect/floor_decal/corner/beige{
 	dir = 8
@@ -89248,7 +89407,6 @@
 /turf/simulated/floor/plating,
 /area/muriki/crew/arcade/lasertagstore)
 "wen" = (
-/obj/structure/reagent_dispensers/fueltank,
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
 	},
@@ -89271,6 +89429,7 @@
 /area/muriki/grounds/sec)
 "weM" = (
 /obj/effect/floor_decal/industrial/outline/cut_corners/orange,
+/obj/structure/reagent_dispensers/fueltank,
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
 "weP" = (
@@ -89400,6 +89559,9 @@
 	dir = 6
 	},
 /obj/structure/ladder/top_hatch,
+/obj/structure/barricade{
+	material = "steel"
+	},
 /turf/simulated/floor/tiled,
 /area/medical/surgeryobs)
 "wgM" = (
@@ -90271,6 +90433,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "wvT" = (
@@ -91895,6 +92058,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 9
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled,
 /area/quartermaster/foyer)
 "wYg" = (
@@ -92836,6 +93000,7 @@
 /area/mine/unexplored/muriki/valleywest)
 "xop" = (
 /obj/machinery/hologram/holopad,
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "xoB" = (
@@ -93098,7 +93263,6 @@
 "xts" = (
 /obj/machinery/elevator_warning,
 /obj/structure/blade_trap/start_active,
-/obj/structure/bed/pillowpilefront/black,
 /obj/structure/bed/pillowpile/black,
 /turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
@@ -95365,6 +95529,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "ykZ" = (
@@ -115459,7 +115624,7 @@ lqr
 qOH
 uXP
 oNO
-vWh
+oNO
 eGV
 tJA
 xPH
@@ -118386,8 +118551,8 @@ eTh
 gNo
 ahB
 ahI
-ahI
-ahI
+bjF
+bjF
 aih
 aIu
 ahV
@@ -118547,7 +118712,7 @@ kfl
 gNo
 gNo
 ahC
-ahI
+bjF
 ahO
 ahU
 aii
@@ -118871,7 +119036,7 @@ sNE
 ivE
 gTB
 rDC
-ahI
+bjF
 qoM
 ahV
 ahV
@@ -119493,7 +119658,7 @@ srg
 mxu
 nJV
 oqR
-kWn
+aNb
 kWn
 bEZ
 qtp
@@ -119991,11 +120156,11 @@ anA
 vbq
 miP
 aUn
-cch
-tbH
+aHD
+aCE
 bli
 iNM
-lfj
+avr
 aUf
 xBS
 bWF
@@ -120641,7 +120806,7 @@ qww
 ssd
 pvU
 jRM
-sut
+avt
 ehh
 bWF
 aUj
@@ -145949,7 +146114,7 @@ aFu
 reg
 oUz
 tUd
-tUd
+adl
 tUd
 eHT
 mSl
@@ -146111,7 +146276,7 @@ bcE
 bdL
 tUd
 tUd
-tUd
+adl
 tUd
 tUd
 rfF
@@ -146271,11 +146436,11 @@ bef
 bfx
 bdT
 oUz
+adl
 tUd
+adl
 tUd
-tUd
-tUd
-tUd
+adl
 eHT
 bcF
 cOX
@@ -146433,11 +146598,11 @@ beg
 bfx
 bdU
 tUd
-tUd
+adl
 tUd
 xop
 tUd
-tUd
+adl
 tUd
 bcG
 cOX
@@ -146595,11 +146760,11 @@ beh
 bfx
 bdV
 tUd
-tUd
+adl
 tUd
 mMH
 tUd
-tUd
+adl
 tUd
 aou
 cOX
@@ -147066,7 +147231,7 @@ bjy
 uch
 bjk
 iHH
-uch
+bjy
 bjc
 biV
 bfj
@@ -147712,19 +147877,19 @@ ykT
 xkK
 ixy
 rFr
-oQV
-lcp
+biX
+bjh
 kNq
 rkj
 uzV
 xoB
 bfc
 beV
-jIc
+adm
 gMA
 cux
-jIc
-jIc
+adm
+adm
 jIc
 bfy
 jIc
@@ -147874,9 +148039,9 @@ bjQ
 ajA
 sWb
 bjn
-oQV
+biX
 lcp
-kNq
+arc
 xvb
 iel
 nan
@@ -148043,8 +148208,8 @@ alE
 alG
 tpU
 ntj
-beT
-oFm
+adF
+adx
 cUF
 cUF
 cUF
@@ -148360,10 +148525,10 @@ aab
 aab
 tpU
 lzG
-kBC
+avp
 sQJ
 alO
-oQV
+biX
 alU
 tpU
 jAp
@@ -149174,7 +149339,7 @@ igh
 lcp
 alT
 oQV
-oQV
+biX
 bfm
 tpU
 beW
@@ -149683,7 +149848,7 @@ bcR
 bcD
 bcn
 bcn
-bcn
+ada
 aXU
 aqw
 aHR
