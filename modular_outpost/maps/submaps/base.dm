@@ -7,3 +7,6 @@
 /area/submap/event //To be used for Events not for regular PoIs
 	name = "Unknown"
 	requires_power = FALSE
+
+/area/submap/event/has_open_space
+	base_turf = /turf/simulated/open
