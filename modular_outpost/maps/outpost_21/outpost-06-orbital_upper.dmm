@@ -98,7 +98,8 @@
 "aan" = (
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/projectile/automatic/serdy/barka;
-	faction = blackhole;
+	faction = "blackhole";
+	;
 	shot_delay = 5
 	},
 /turf/simulated/floor/airless,
@@ -128,7 +129,8 @@
 "aat" = (
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/energy/plasma/x16b;
-	faction = blackhole;
+	faction = "blackhole";
+	;
 	shot_delay = 5
 	},
 /turf/simulated/floor/airless,
@@ -365,7 +367,8 @@
 "abd" = (
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/energy/plasma/x16b;
-	faction = blackhole;
+	faction = "blackhole";
+	;
 	shot_delay = 5
 	},
 /turf/simulated/floor,
@@ -3443,7 +3446,8 @@
 "ajd" = (
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/energy/plasma/x16b;
-	faction = blackhole;
+	faction = "blackhole";
+	;
 	shot_delay = 5
 	},
 /obj/machinery/light{
@@ -21760,7 +21764,8 @@
 "pmc" = (
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/energy/plasma/x16b;
-	faction = blackhole;
+	faction = "blackhole";
+	;
 	shot_delay = 5
 	},
 /turf/simulated/floor/blackhole/grate,
@@ -29129,7 +29134,8 @@
 "vGH" = (
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/energy/plasma/x16b;
-	faction = blackhole;
+	faction = "blackhole";
+	;
 	shot_delay = 5
 	},
 /turf/simulated/floor/blackhole,
