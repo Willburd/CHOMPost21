@@ -1,7 +1,7 @@
 /obj/effect/landmark/destroy_airlock
 	name = "Destroy Airlock"
 	icon_state = "warnmarker"
-	chance = 0
+	var/chance = 0
 
 /obj/effect/landmark/destroy_airlock/Initialize(mapload)
 	. = ..()
