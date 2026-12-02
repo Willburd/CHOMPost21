@@ -1379,6 +1379,7 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "bex" = (
@@ -1563,6 +1564,7 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "bjg" = (
@@ -1757,6 +1759,7 @@
 	req_one_access = list(19,24,40);
 	name = "Gas Storage"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "boS" = (
@@ -1969,6 +1972,7 @@
 	name = "Phoronics";
 	req_one_access = list(1,5,19,24,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics)
 "bzU" = (
@@ -2571,6 +2575,7 @@
 	name = "Isolation B";
 	req_one_access = list(19,48)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_b)
 "cby" = (
@@ -2736,6 +2741,7 @@
 	},
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "cgK" = (
@@ -2960,6 +2966,7 @@
 	name = "Xenoarcheology Equipment Storage";
 	req_one_access = list(1,5,19,48)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "cnP" = (
@@ -3544,6 +3551,7 @@
 	req_one_access = list(24,40)
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/phoronics/overflow_storage)
 "cJs" = (
@@ -3979,6 +3987,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "cXB" = (
@@ -4781,6 +4790,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/central)
 "dBt" = (
@@ -6306,6 +6316,7 @@
 	locked = 1
 	},
 /obj/effect/map_helper/airlock/door/int_door,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/central)
 "eBR" = (
@@ -6776,6 +6787,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "eRi" = (
@@ -6874,6 +6886,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "eTt" = (
@@ -6959,6 +6972,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/backup_power)
 "eZP" = (
@@ -7058,6 +7072,7 @@
 	name = "Phoronics Break Room";
 	req_one_access = list(1,5,19,24,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "fcj" = (
@@ -8149,6 +8164,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/bomb_test_range)
 "fUp" = (
@@ -8394,6 +8410,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "gfF" = (
@@ -10353,6 +10370,7 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "hAI" = (
@@ -11561,6 +11579,7 @@
 	name = "Xenoarcheology Equipment Storage";
 	req_one_access = list(1,5,19,48)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "ivr" = (
@@ -12107,6 +12126,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "iTO" = (
@@ -12440,6 +12460,7 @@
 	name = "Gas Storage"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "jfW" = (
@@ -13283,6 +13304,7 @@
 	name = "Isolation C";
 	req_one_access = list(19,48)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_c)
 "jFs" = (
@@ -13755,6 +13777,7 @@
 	name = "Phoronics Break Room";
 	req_one_access = list(1,5,19,24,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "kaE" = (
@@ -13917,6 +13940,7 @@
 	name = "Phoronics Break Room";
 	req_one_access = list(1,5,19,24,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "kgc" = (
@@ -14872,6 +14896,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_tool_storage)
 "kPY" = (
@@ -15830,6 +15855,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "lCw" = (
@@ -16054,6 +16080,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "lKm" = (
@@ -16567,6 +16594,7 @@
 	name = "Phoronics EVA";
 	req_one_access = list(1,5,19,24,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/airlock)
 "meT" = (
@@ -17118,6 +17146,7 @@
 	req_one_access = list(1,5,19,48)
 	},
 /obj/structure/disposalpipe/segment,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "mwV" = (
@@ -17599,6 +17628,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "mQJ" = (
@@ -17621,6 +17651,7 @@
 	req_one_access = list(1,5,10,19,31,47,48,52)
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "mRs" = (
@@ -17968,6 +17999,7 @@
 	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "nhE" = (
@@ -18049,6 +18081,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "njL" = (
@@ -18572,6 +18605,7 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "nDm" = (
@@ -19125,6 +19159,7 @@
 	req_one_access = list(1,5,10,19,31,47,48,52)
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "nZK" = (
@@ -19580,6 +19615,7 @@
 /obj/machinery/door/airlock/glass_engineeringatmos{
 	req_one_access = list(1,5,19,24)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/atmos_primary)
 "oqU" = (
@@ -19637,6 +19673,7 @@
 	req_one_access = list(1,5,19,48)
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/xenoarcheology)
 "orx" = (
@@ -20452,6 +20489,7 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "oWY" = (
@@ -20633,6 +20671,7 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/rust_entry)
 "pdR" = (
@@ -22665,6 +22704,7 @@
 /obj/machinery/door/airlock/glass_engineeringatmos{
 	req_one_access = list(1,5,19,24)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/atmos_primary)
 "qPV" = (
@@ -24830,6 +24870,7 @@
 	name = "Xenoarcheology";
 	req_one_access = list(1,5,19,48)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/xenoarcheology)
 "siN" = (
@@ -25009,6 +25050,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_backup_power)
 "spG" = (
@@ -25868,6 +25910,7 @@
 /obj/machinery/door/airlock/maintenance_hatch{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_gas_storage)
 "sRS" = (
@@ -26278,6 +26321,7 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "tlx" = (
@@ -27242,6 +27286,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "uaa" = (
@@ -29625,6 +29670,7 @@
 	name = "Isolation A";
 	req_one_access = list(19,48)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_a)
 "wdD" = (
@@ -31733,6 +31779,7 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "xGD" = (
@@ -32375,6 +32422,7 @@
 	name = "Phoronics";
 	req_one_access = list(1,5,19,24,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics)
 "ycA" = (

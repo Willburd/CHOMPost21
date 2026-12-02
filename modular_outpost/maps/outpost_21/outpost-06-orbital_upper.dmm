@@ -5769,6 +5769,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/security/armory)
 "apZ" = (
@@ -6733,6 +6734,7 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/metal_detector,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/fore)
 "bmJ" = (
@@ -11119,6 +11121,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "fkA" = (
@@ -12653,6 +12656,7 @@
 /obj/machinery/door/airlock/glass_command{
 	req_one_access = list(16,52,56)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techmaint,
 /area/ai_sat/access_shaft)
 "gMr" = (
@@ -16780,6 +16784,7 @@
 	icon_state = "4-10"
 	},
 /obj/machinery/door/firedoor,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/dockinghanger)
 "kJX" = (
@@ -16819,6 +16824,7 @@
 	req_one_access = list(1,5,10,24,29,40)
 	},
 /obj/effect/decal/cleanable/blood/old,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "kLZ" = (
@@ -17386,6 +17392,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/security/lockup)
 "llj" = (
@@ -18764,6 +18771,7 @@
 	},
 /obj/machinery/metal_detector,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/fore)
 "mjA" = (
@@ -18953,6 +18961,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techmaint,
 /area/ai_sat/access_shaft)
 "mss" = (
@@ -20644,6 +20653,7 @@
 	name = "Engineering Hallway";
 	req_one_access = list(1,5,10,24,29,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/aft)
 "nUV" = (
@@ -24306,6 +24316,7 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/metal_detector,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/security/holding_cell)
 "rtj" = (
@@ -24995,6 +25006,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/fore)
 "sdv" = (
@@ -25026,6 +25038,7 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/dockinghanger)
 "see" = (
@@ -25051,6 +25064,7 @@
 "sfa" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_command,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/fore)
 "sfb" = (
@@ -25825,6 +25839,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/dockingarm)
 "sJT" = (
@@ -27416,6 +27431,7 @@
 	locked = 1;
 	req_one_access = list(13,48,52)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/dockingarm)
 "tXu" = (
@@ -30584,6 +30600,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/effect/decal/cleanable/blood/old,
 /obj/effect/decal/cleanable/blood/old,
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "wFI" = (
@@ -31494,6 +31511,7 @@
 	name = "Engineering Hallway";
 	req_one_access = list(1,5,10,24,29,40)
 	},
+/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/aft)
 "xxI" = (
