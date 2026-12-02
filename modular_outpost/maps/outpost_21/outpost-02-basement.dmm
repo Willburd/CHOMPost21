@@ -1167,6 +1167,28 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/item/gun/projectile/automatic/serdy/type901/carbine,
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/rnd/xenobiology/xenobioh)
 "acI" = (
@@ -28956,7 +28978,6 @@
 /area/crew_quarters/locker)
 "beD" = (
 /obj/structure/closet/crate/wooden,
-/obj/item/gun/projectile/automatic/serdy/m4a1,
 /obj/item/tool/crowbar/brace_jack,
 /obj/item/gun/projectile/p92x/rubber,
 /turf/simulated/floor/reinforced,
@@ -31049,6 +31070,62 @@
 /obj/structure/blade_trap/start_active,
 /turf/simulated/floor/plating,
 /area/maintenance/scielevbasement)
+"bjC" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/item/gun/projectile/shotgun/pump/USDF,
+/obj/item/ammo_magazine/ammo_box/b12g/flechette,
+/obj/item/ammo_magazine/ammo_box/b12g/flechette,
+/obj/item/ammo_magazine/ammo_box/b12g/flechette,
+/obj/item/ammo_magazine/ammo_box/b12g/flechette,
+/turf/simulated/floor/tiled/milspec,
+/area/rnd/xenobiology/xenobioh)
+"bjD" = (
+/obj/item/gun/projectile/automatic/serdy/type901/carbine,
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/obj/item/ammo_magazine/type901/ap{
+	pixel_x = 6
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/rnd/xenobiology/xenobioh)
+"bjE" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/item/gun/projectile/automatic/serdy/m4a1,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/turf/simulated/floor/tiled/milspec,
+/area/rnd/xenobiology/xenobioh)
+"bjF" = (
+/obj/item/gun/projectile/automatic/serdy/m4a1,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/obj/item/ammo_magazine/m16/ap,
+/turf/simulated/floor/tiled/milspec,
+/area/rnd/xenobiology/xenobioh)
 "bjI" = (
 /obj/machinery/power/apc{
 	name = "south bump";
@@ -142906,9 +142983,9 @@ aax
 aaH
 abd
 abC
-abd
+bjE
 acF
-abd
+bjC
 adG
 abd
 afg
@@ -143068,9 +143145,9 @@ aay
 aaI
 abe
 abe
-abe
+bjF
 acG
-abe
+bjD
 abe
 abe
 afh
