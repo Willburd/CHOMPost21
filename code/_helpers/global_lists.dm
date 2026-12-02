@@ -797,6 +797,7 @@ GLOBAL_LIST_INIT(device_ringtones, list("beep" = 'sound/machines/twobeep.ogg',
 										"peep" = 'sound/voice/peep.ogg',
 										"quack" = 'sound/voice/quack.ogg',
 										"ough" = 'sound/misc/ough.ogg', // Outpost 21 edit - Enable
+										"gorp" = 'modular_outpost/sound/voice/gorp.ogg', // Outpost 21 edit - Enable
 										"stamp" = 'sound/bureaucracy/stamp.ogg',
 										"gnome" = 'sound/items/hooh.ogg',
 										"ratchet" = 'sound/items/Ratchet.ogg',
