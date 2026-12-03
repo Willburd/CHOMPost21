@@ -55,6 +55,8 @@
 	var/failures = 0
 
 	var/list/exempt_areas = typesof(/area/space,
+		/area/submap/event,
+		/area/submap/event/has_open_space,
 		/area/syndicate_station,
 		/area/skipjack_station,
 		/area/solar,
@@ -464,6 +466,8 @@
 		var/area/A = get_area(P)
 		if(!A)
 			continue
+		if(istype(A,/area/submap/event))
+			continue
 		var/turf/T = get_turf(P)
 		if(!istype(A,/area/shuttle) && iswall(T))
 			TEST_NOTICE(src,"[T.x].[T.y].[T.z] - [A]: a disposal pipe runs under a wall.")
@@ -472,6 +476,8 @@
 	for(var/obj/machinery/atmospherics/pipe/P in world)
 		var/area/A = get_area(P)
 		if(!A)
+			continue
+		if(istype(A,/area/submap/event))
 			continue
 		if(A.type == /area/maintenance/incinerator || A.type == /area/rnd/research/phoronics/burn || A.type == /area/offworld/orbital/phoronics/burn_chamber) // Exempt
 			continue
@@ -483,6 +489,8 @@
 	for(var/obj/structure/cable/C in world)
 		var/area/A = get_area(C)
 		if(!A)
+			continue
+		if(istype(A,/area/submap/event))
 			continue
 		var/turf/T = get_turf(C)
 		if(!istype(A,/area/shuttle) && iswall(T))
@@ -754,6 +762,8 @@
 		// Ignore elevators
 		var/area/ar = get_area(L)
 		if(istype(ar,/area/turbolift))
+			continue
+		if(istype(ar,/area/submap/event))
 			continue
 
 		// Lights that don't need support

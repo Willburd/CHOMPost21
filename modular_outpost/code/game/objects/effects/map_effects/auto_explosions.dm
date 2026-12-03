@@ -33,11 +33,14 @@
 
 /obj/effect/map_effect/event_explosions/start_explosion/Initialize(mapload)
 	. = ..()
+	// Forbid exploding during unit tests
+#ifndef UNIT_TESTS
 	addtimer(CALLBACK(src, PROC_REF(handle_explode)), 1 SECOND, TIMER_DELETE_ME)
 
 /obj/effect/map_effect/event_explosions/start_explosion/proc/handle_explode()
 	explosion(get_turf(src), dev_blast, heavy_blast, light_blast, light_blast)
 	qdel(src)
+#endif
 
 
 ///////////////////////////////////////////////////////////////////////////

@@ -406,7 +406,7 @@
 				balloon_alert(user, "you can't apply a splint to the arm you're using!")
 				return ITEM_INTERACT_FAILURE
 			user.balloon_alert_visible("[user] starts to apply \the [src] to their [limb].", "applying \the [src] to your [limb].", "You hear something being wrapped.")
-		if(!do_after(user, (2 + ((user == M)*3)) SECONDS, M)) // Outpost 21 edit - Bandage to seconds instead of ticks. other people bandaging you helps massively
+		if(do_after(user, (2 + ((user == M)*3)) SECONDS, M)) // Outpost 21 edit - Bandage to seconds instead of ticks. other people bandaging you helps massively
 			if(affecting.splinted)
 				balloon_alert(user, "[M]'s [limb] is already splinted!")
 				return ITEM_INTERACT_FAILURE
