@@ -1504,10 +1504,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
-"bhp" = (
-/obj/effect/floorbreak,
-/turf/simulated/mineral/floor/ignore_cavegen/turfpack/station,
-/area/offworld/orbital/station/beam_emitter)
 "bie" = (
 /obj/structure/cable/yellow{
 	icon_state = "2-8"
@@ -2905,7 +2901,7 @@
 	dir = 8
 	},
 /obj/effect/map_effect/event_explosions/start_explosion/small,
-/turf/simulated/mineral/floor/ignore_cavegen/turfpack/station,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "cms" = (
 /obj/effect/floor_decal/corner/black{
@@ -8142,6 +8138,7 @@
 /area/offworld/orbital/station/rust_core)
 "fTD" = (
 /obj/machinery/atmospherics/unary/heat_exchanger,
+/obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "fTZ" = (
@@ -24571,9 +24568,9 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
 "rXN" = (
-/obj/effect/floorbreak,
 /obj/effect/decal/cleanable/ash,
-/turf/simulated/mineral/floor/ignore_cavegen/turfpack/station,
+/obj/effect/floorbreak,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "rXO" = (
 /obj/machinery/light{
@@ -24587,7 +24584,7 @@
 "rXR" = (
 /obj/effect/floor_decal/industrial/outline/cut_corners/blue,
 /obj/effect/floorbreak,
-/turf/simulated/mineral/floor/ignore_cavegen/turfpack/station,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "rXY" = (
 /obj/machinery/light_switch/breaker{
@@ -50567,7 +50564,7 @@ tmd
 mKy
 rXN
 rXN
-bhp
+tmd
 tXJ
 tmd
 ibD
