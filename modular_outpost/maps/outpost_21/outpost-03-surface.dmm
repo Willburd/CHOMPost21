@@ -17110,6 +17110,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 4
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -17172,6 +17173,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 8
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -18098,6 +18100,7 @@
 	dir = 1
 	},
 /obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/muriki/grounds/shutt)
 "aOj" = (
@@ -18118,6 +18121,7 @@
 	dir = 1
 	},
 /obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -18367,12 +18371,6 @@
 /obj/structure/prop/rock/round,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/engi)
-"aOX" = (
-/obj/structure/table/rack/gun_rack/steel,
-/obj/effect/auto_roof,
-/obj/effect/map_effect/event_explosions/start_explosion/small,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/muriki/grounds/shutt)
 "aOY" = (
 /obj/structure/prop/rock/round,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
@@ -18439,6 +18437,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 1
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -18680,6 +18679,7 @@
 /area/muriki/grounds/shutt)
 "aPV" = (
 /obj/machinery/atmospherics/unary/engine,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -18849,12 +18849,6 @@
 /obj/structure/window/reinforced/survival_pod,
 /obj/effect/auto_roof,
 /turf/simulated/floor,
-/area/muriki/grounds/shutt)
-"aQt" = (
-/obj/structure/salvageable/shuttle_console,
-/obj/effect/auto_roof,
-/obj/effect/map_effect/event_explosions/start_explosion/small,
-/turf/simulated/floor/tiled/techfloor/grid,
 /area/muriki/grounds/shutt)
 "aQu" = (
 /obj/structure/salvageable/shuttle_console,
@@ -27155,6 +27149,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 4
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -27163,6 +27158,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 8
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -27397,7 +27393,6 @@
 	},
 /area/muriki/yard)
 "bho" = (
-/obj/effect/map_effect/event_explosions/start_explosion/small,
 /obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
@@ -27450,7 +27445,6 @@
 /turf/simulated/floor/blackhole/grate,
 /area/muriki/yard)
 "bhu" = (
-/obj/effect/map_effect/event_explosions/start_explosion/medium,
 /obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/blackhole/spirals,
@@ -27591,7 +27585,6 @@
 /turf/simulated/floor,
 /area/muriki/yard)
 "bhK" = (
-/obj/effect/map_effect/event_explosions/start_explosion/small,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -27690,11 +27683,6 @@
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
-"bhV" = (
-/obj/effect/auto_roof,
-/obj/effect/map_effect/event_explosions/start_explosion/small,
-/turf/simulated/wall/plastihull,
-/area/muriki/yard)
 "bhW" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/structure/cable/green{
@@ -111375,7 +111363,7 @@ asV
 asV
 asV
 asV
-bhV
+aLl
 aLl
 bhI
 bhc
@@ -146544,7 +146532,7 @@ aqw
 aUM
 aUE
 aOh
-aQt
+aQu
 aQj
 aQe
 aPX
@@ -147037,7 +147025,7 @@ aOh
 aPm
 aPm
 aPm
-aOX
+aOQ
 aOh
 aOl
 bfQ

@@ -674,6 +674,7 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "abU" = (
@@ -976,6 +977,7 @@
 /obj/machinery/light{
 	dir = 4
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "acH" = (
@@ -1484,6 +1486,7 @@
 	dir = 4;
 	pixel_x = 26
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "adN" = (
@@ -3703,6 +3706,7 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 8
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "ajD" = (
@@ -3730,6 +3734,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "ajG" = (
@@ -4137,6 +4142,7 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 1
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "aky" = (
@@ -4152,6 +4158,7 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 1
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "akA" = (
@@ -5239,6 +5246,7 @@
 	name = "engine fuel pump";
 	dir = 2
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /turf/simulated/floor,
 /area/submap/event)
 "anm" = (
@@ -5956,6 +5964,30 @@
 	},
 /turf/simulated/floor/blackhole,
 /area/submap/event)
+"apw" = (
+/obj/structure/cable/yellow{
+	icon_state = "1-4"
+	},
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/engine_core_starboard)
+"apx" = (
+/obj/structure/cable/yellow{
+	icon_state = "1-8"
+	},
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/engine_core_starboard)
+"apy" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
+/turf/simulated/floor/airless,
+/area/submap/event)
 "apz" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
@@ -5965,6 +5997,126 @@
 	},
 /turf/simulated/floor/wood,
 /area/ai)
+"apA" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/engine_core_port)
+"apB" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/engine_core_starboard)
+"apC" = (
+/obj/structure/cable/yellow{
+	icon_state = "6-9"
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/engine_core_starboard)
+"apD" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
+/turf/simulated/floor/airless,
+/area/submap/event/has_open_space)
+"apE" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/yellow{
+	dir = 1
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"apF" = (
+/obj/machinery/atmospherics/binary/pump/high_power/on{
+	target_pressure = 15000;
+	name = "engine fuel pump";
+	dir = 1
+	},
+/obj/machinery/light{
+	dir = 8
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"apG" = (
+/obj/machinery/atmospherics/pipe/simple/visible/yellow{
+	dir = 5
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"apH" = (
+/obj/machinery/atmospherics/pipe/simple/visible/yellow{
+	dir = 1
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"apI" = (
+/obj/machinery/atmospherics/pipe/simple/visible/yellow{
+	dir = 9
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event/has_open_space)
+"apJ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 6
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"apK" = (
+/obj/structure/fuel_port{
+	dir = 4;
+	pixel_x = 26
+	},
+/obj/machinery/light{
+	dir = 8
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"apL" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/medium,
+/turf/simulated/floor/airless,
+/area/submap/event)
+"apM" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 5
+	},
+/obj/structure/railing/overhang/hazard,
+/obj/structure/fuel_port{
+	pixel_y = -26;
+	dir = 1
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"apN" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 6
+	},
+/obj/structure/railing/overhang/hazard{
+	dir = 1
+	},
+/obj/structure/fuel_port{
+	pixel_y = 26
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"apO" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
+/turf/simulated/floor,
+/area/submap/event)
+"apP" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/obj/structure/railing/overhang/hazard{
+	dir = 4
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
 "apT" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
@@ -7137,6 +7289,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 4
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "btC" = (
@@ -14346,6 +14499,7 @@
 	dir = 2
 	},
 /mob/living/simple_mob/vore/blackhole/templar/melee/desword,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "hWH" = (
@@ -15665,6 +15819,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "5-10"
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_starboard)
 "jtn" = (
@@ -19623,6 +19778,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 8
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "mKX" = (
@@ -23104,6 +23260,7 @@
 /area/offworld/orbital/station/halls/central)
 "pYi" = (
 /obj/machinery/atmospherics/unary/engine,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "pYm" = (
@@ -23326,6 +23483,7 @@
 /area/offworld/orbital/station/storage_engine_core)
 "qhx" = (
 /obj/item/weldingtool,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
 "qhQ" = (
@@ -24838,6 +24996,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 4
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "rIT" = (
@@ -25556,6 +25715,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 1
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "slh" = (
@@ -46062,7 +46222,7 @@ kyX
 ljX
 qtI
 qtI
-qtI
+apA
 qtI
 qtI
 ljX
@@ -46222,11 +46382,11 @@ hEb
 qtI
 sfA
 qtI
+apA
 qtI
 qtI
 qtI
-qtI
-qtI
+apA
 qtI
 cuM
 qtI
@@ -46545,13 +46705,13 @@ hEb
 qhu
 qtI
 tuO
-qtI
+apA
 qtI
 qtI
 xQW
 qtI
 qtI
-qtI
+apA
 tuO
 qtI
 qhu
@@ -46870,11 +47030,11 @@ hEb
 qtI
 sfA
 qtI
+apA
 qtI
 qtI
 qtI
-qtI
-qtI
+apA
 qtI
 ntK
 qtI
@@ -52871,9 +53031,9 @@ qQH
 sZu
 hti
 hIy
+apw
 hIy
-hIy
-hIy
+apw
 iSM
 sZu
 sZu
@@ -53516,7 +53676,7 @@ sZu
 qQH
 sZu
 dwD
-sZu
+apB
 sRx
 sRx
 fBL
@@ -53840,7 +54000,7 @@ sZu
 qQH
 sZu
 lUo
-sZu
+apB
 sRx
 sRx
 fBL
@@ -54326,7 +54486,7 @@ qQH
 qQH
 qQH
 sZu
-fYQ
+apC
 sZu
 lNP
 lNP
@@ -54491,9 +54651,9 @@ qQH
 sZu
 kOk
 mZr
+apx
 mZr
-mZr
-mZr
+apx
 dAV
 sZu
 sZu
@@ -57384,7 +57544,7 @@ rSH
 cDM
 dTU
 aaq
-aaq
+apy
 ovt
 ovt
 ovt
@@ -58125,7 +58285,7 @@ rSH
 cDM
 and
 aaJ
-aaJ
+apO
 ovt
 ovt
 ovt
@@ -63659,11 +63819,11 @@ ovt
 acj
 aap
 abU
-abJ
+apK
 aaJ
-abx
+apJ
 abh
-aes
+apF
 aaL
 aap
 aav
@@ -64309,7 +64469,7 @@ aaz
 aap
 abK
 aaq
-aaq
+apy
 aaq
 aaY
 aap
@@ -70433,7 +70593,7 @@ ado
 acf
 ahj
 agR
-agF
+apP
 aep
 age
 adQ
@@ -70914,7 +71074,7 @@ ovt
 ovt
 aap
 aaq
-aaq
+apy
 aaq
 aap
 acr
@@ -70924,7 +71084,7 @@ acr
 aci
 aap
 aaq
-aaq
+apy
 aaq
 aap
 ovt
@@ -71079,11 +71239,11 @@ ovt
 ovt
 ovt
 aap
-aaq
+apL
 aaq
 aap
 aaq
-aaq
+apL
 aap
 ovt
 ovt
@@ -71129,11 +71289,11 @@ abF
 aby
 ado
 acf
-ahj
+apN
 agR
 agF
 aep
-age
+apM
 adQ
 ado
 aby
@@ -71612,7 +71772,7 @@ ovt
 ovt
 aap
 aaq
-aaq
+apy
 aaq
 aap
 acr
@@ -71622,7 +71782,7 @@ acr
 aci
 aap
 aaq
-aaq
+apy
 aaq
 aap
 ovt
@@ -71653,11 +71813,11 @@ ovt
 acj
 aap
 abU
-abJ
+apK
 aaJ
-abx
+apJ
 abh
-aes
+apF
 aaL
 aap
 aav
@@ -71777,11 +71937,11 @@ ovt
 ovt
 ovt
 aap
-aaq
+apL
 aaq
 aap
 aaq
-aaq
+apL
 aap
 ovt
 ovt
@@ -72303,7 +72463,7 @@ aaz
 aap
 abK
 aaq
-aaq
+apy
 aaq
 aaY
 aap
@@ -74899,11 +75059,11 @@ aab
 abl
 aaH
 aaO
-aaE
+apE
 aaw
 aaq
 aaq
-aaq
+apy
 aaq
 ovt
 ovt
@@ -75059,7 +75219,7 @@ aab
 aab
 abz
 abl
-aaO
+apG
 aaP
 aaF
 aaw
@@ -75546,11 +75706,11 @@ aom
 abB
 abn
 amE
-aaE
+apE
 aaw
 aac
 aaq
-aaq
+apy
 aaq
 ovt
 ovt
@@ -76193,11 +76353,11 @@ aab
 aim
 aab
 abp
-aaN
+apH
 aaw
 aac
 aac
-aaq
+apy
 aaq
 ovt
 ovt
@@ -76840,11 +77000,11 @@ aoo
 aoo
 abB
 amE
-aaE
+apE
 aaw
 aac
 aac
-aac
+apD
 aaq
 ovt
 ovt
@@ -77488,11 +77648,11 @@ aoq
 aoq
 abB
 amE
-aaE
+apE
 aaw
 aac
 aac
-aac
+apD
 aaq
 ovt
 ovt
@@ -78137,11 +78297,11 @@ aab
 aim
 aab
 abp
-aaN
+apH
 aaw
 aac
 aac
-aaq
+apy
 aaq
 ovt
 ovt
@@ -78786,11 +78946,11 @@ aom
 abB
 aaP
 amE
-aaE
+apE
 aaw
 aac
 aaq
-aaq
+apy
 aaq
 ovt
 ovt
@@ -79271,7 +79431,7 @@ aab
 aab
 abz
 abl
-aaQ
+apI
 aaP
 aaG
 aaw
@@ -79435,11 +79595,11 @@ aab
 abl
 aaD
 aaQ
-aaE
+apE
 aaw
 aaq
 aaq
-aaq
+apy
 aaq
 ovt
 ovt
@@ -83106,7 +83266,7 @@ ovt
 ovt
 aap
 aaq
-aaq
+apy
 agU
 aap
 ovt
@@ -83264,7 +83424,7 @@ ovt
 ovt
 aap
 aaq
-aaq
+apy
 agU
 aap
 aaq
@@ -83272,7 +83432,7 @@ aaq
 aaq
 aap
 aaq
-aaq
+apy
 agU
 aap
 ovt
@@ -83419,10 +83579,10 @@ ovt
 agy
 aap
 aaq
-aaq
+apy
 agU
 aaq
-aaq
+apy
 agU
 aap
 aaq
@@ -83438,10 +83598,10 @@ aaq
 aaq
 aap
 aaq
-aaq
+apy
 agU
 aaq
-aaq
+apy
 agU
 aap
 agy
@@ -88653,15 +88813,15 @@ acj
 aap
 ovt
 aap
-aaq
-aaq
-aap
-aaq
-aaq
+apL
 aaq
 aap
 aaq
+apy
 aaq
+aap
+aaq
+apL
 aap
 ovt
 aap

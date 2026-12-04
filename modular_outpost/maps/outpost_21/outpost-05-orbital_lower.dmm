@@ -25,6 +25,101 @@
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
+"aae" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
+/turf/simulated/floor/airless,
+/area/submap/event)
+"aaf" = (
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
+/turf/simulated/floor/airless,
+/area/submap/event)
+"aag" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/yellow{
+	dir = 1
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"aah" = (
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"aai" = (
+/obj/machinery/atmospherics/pipe/simple/visible/yellow{
+	dir = 5
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"aaj" = (
+/obj/machinery/atmospherics/pipe/simple/visible/yellow{
+	dir = 1
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"aak" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/yellow{
+	dir = 8
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"aal" = (
+/obj/machinery/atmospherics/unary/engine/bigger{
+	dir = 4
+	},
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/medium,
+/turf/simulated/floor/airless,
+/area/submap/event)
+"aam" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 9
+	},
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"aan" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 8
+	},
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"aao" = (
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/medium,
+/turf/simulated/floor/airless,
+/area/submap/event)
+"aap" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 10
+	},
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/turf/simulated/floor,
+/area/submap/event)
+"aaq" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 1
+	},
+/obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/medium,
+/turf/simulated/floor,
+/area/submap/event)
+"aar" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
+/turf/simulated/floor,
+/area/submap/event)
+"aas" = (
+/obj/effect/map_effect/event_explosions/chain_reaction/medium,
+/turf/simulated/floor/airless,
+/area/submap/event)
 "aaJ" = (
 /obj/machinery/light{
 	dir = 1
@@ -490,6 +585,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-8"
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "atF" = (
@@ -1324,6 +1420,7 @@
 	dir = 4;
 	pixel_x = 26
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "bcj" = (
@@ -6548,6 +6645,7 @@
 	dir = 1
 	},
 /obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "eHy" = (
@@ -9378,6 +9476,7 @@
 /obj/machinery/light/small{
 	dir = 8
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /turf/simulated/floor,
 /area/submap/event)
 "gMA" = (
@@ -16322,6 +16421,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 4
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "lSf" = (
@@ -18886,6 +18986,7 @@
 	dir = 8
 	},
 /obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "nMz" = (
@@ -19721,6 +19822,7 @@
 	dir = 6
 	},
 /obj/effect/auto_roof,
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "orA" = (
@@ -21324,6 +21426,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-8"
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "pHj" = (
@@ -23927,6 +24030,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-4"
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/big,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "rEr" = (
@@ -27555,6 +27659,7 @@
 /obj/machinery/atmospherics/unary/engine{
 	dir = 8
 	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
 /turf/simulated/floor,
 /area/submap/event)
 "uiP" = (
@@ -56480,11 +56585,11 @@ pWk
 jya
 lfF
 nin
-sYS
+aaq
 mZX
 oIG
 vuP
-vuP
+aaf
 vlq
 vlq
 vlq
@@ -61533,7 +61638,7 @@ vlq
 tYq
 xWT
 vuP
-vuP
+aaf
 dxR
 xWT
 vlq
@@ -61544,7 +61649,7 @@ vlq
 vlq
 xWT
 vuP
-vuP
+aaf
 dxR
 xWT
 irv
@@ -61698,12 +61803,12 @@ vuP
 vuP
 vuP
 xWT
-vuP
+aao
 tsS
 vuP
 vuP
 vuP
-tsS
+aal
 xWT
 vuP
 vuP
@@ -61862,7 +61967,7 @@ vrl
 xWT
 vrl
 vrl
-vuP
+aao
 tsS
 vrl
 vrl
@@ -62346,12 +62451,12 @@ tpR
 hHp
 xbN
 xWT
-esW
+aap
 qDX
 qKU
 xcv
 pNA
-pDu
+aam
 xWT
 tpR
 hHp
@@ -62511,7 +62616,7 @@ gvu
 rAO
 rxC
 jwM
-jwM
+aan
 rxC
 rAO
 gvu
@@ -63316,7 +63421,7 @@ vlq
 vlq
 xWT
 bWj
-low
+aah
 crm
 xWT
 nnM
@@ -63325,7 +63430,7 @@ iiT
 nnM
 xWT
 bWj
-low
+aah
 crm
 xWT
 viD
@@ -64831,13 +64936,13 @@ xWT
 vlq
 xWT
 vuP
-vuP
+aao
 xWT
 vuP
-vuP
+aaf
 vuP
 xWT
-vuP
+aao
 vuP
 xWT
 vlq
@@ -71194,7 +71299,7 @@ viD
 xWT
 ifU
 hEM
-hEM
+aas
 hEM
 aWD
 xWT
@@ -74828,11 +74933,11 @@ svi
 oLo
 gwT
 dVo
-xOA
+aag
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -74988,7 +75093,7 @@ igH
 svi
 txH
 oLo
-dVo
+aai
 jlr
 aOC
 uHd
@@ -75475,11 +75580,11 @@ weJ
 svi
 rTA
 iiq
-xOA
+aag
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -75742,7 +75847,7 @@ fXZ
 aon
 svi
 iiq
-iiq
+aar
 eaF
 svi
 rdV
@@ -76122,11 +76227,11 @@ ooc
 rEr
 svi
 ibb
-avI
+aaj
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -76769,11 +76874,11 @@ foW
 svi
 svi
 jlX
-xOA
+aag
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -77417,11 +77522,11 @@ ptv
 svi
 svi
 jlX
-xOA
+aag
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -78066,11 +78171,11 @@ omq
 kwJ
 svi
 ibb
-avI
+aaj
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -78715,11 +78820,11 @@ weJ
 svi
 jlr
 iiq
-xOA
+aag
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -79362,13 +79467,13 @@ brz
 iiq
 svi
 oLo
-joJ
+aak
 qAY
-xOA
+aag
 uHd
 hEM
 hEM
-hEM
+aae
 vlq
 vlq
 vlq
@@ -82502,7 +82607,7 @@ vlq
 tYq
 xWT
 vuP
-vuP
+aaf
 dxR
 xWT
 vlq
@@ -82513,7 +82618,7 @@ vlq
 vlq
 xWT
 vuP
-vuP
+aaf
 dxR
 xWT
 irv
@@ -82667,12 +82772,12 @@ vuP
 vuP
 vuP
 xWT
-vuP
+aao
 tsS
 vuP
 vuP
 vuP
-tsS
+aal
 xWT
 vuP
 vuP
@@ -82832,7 +82937,7 @@ xWT
 vrl
 vrl
 vuP
-tsS
+aal
 vrl
 vrl
 xWT
