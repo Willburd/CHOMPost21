@@ -607,6 +607,9 @@
 	dir = 4;
 	pixel_x = 26
 	},
+/obj/machinery/light{
+	dir = 8
+	},
 /turf/simulated/floor,
 /area/submap/event)
 "abK" = (
@@ -1729,6 +1732,17 @@
 	},
 /turf/simulated/floor/blackhole,
 /area/submap/event/has_open_space)
+"aes" = (
+/obj/machinery/atmospherics/binary/pump/high_power/on{
+	target_pressure = 15000;
+	name = "engine fuel pump";
+	dir = 1
+	},
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/simulated/floor,
+/area/submap/event)
 "aet" = (
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 10
@@ -2808,6 +2822,16 @@
 /obj/effect/floor_decal/industrial/warning/color/full/red,
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/rifle,
 /turf/simulated/floor/airless,
+/area/submap/event)
+"ahv" = (
+/obj/machinery/conveyor{
+	dir = 8
+	},
+/obj/structure/ship_munition/disperser_charge/explosive,
+/obj/machinery/light{
+	light_color = "#A663FF"
+	},
+/turf/simulated/floor/reinforced,
 /area/submap/event)
 "ahw" = (
 /obj/machinery/conveyor{
@@ -5860,6 +5884,78 @@
 /obj/machinery/light/floortube,
 /turf/simulated/floor/reinforced,
 /area/submap/event/has_open_space)
+"app" = (
+/obj/item/modular_computer/console{
+	dir = 8
+	},
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event)
+"apq" = (
+/obj/machinery/conveyor{
+	dir = 8
+	},
+/obj/structure/ship_munition/disperser_charge/emp,
+/obj/machinery/light{
+	light_color = "#A663FF";
+	dir = 1
+	},
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"apr" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 1
+	},
+/obj/structure/prop/machine/tgmc_console2/starts_on{
+	name = "sensor scrambler"
+	},
+/obj/machinery/light{
+	light_color = "#A663FF";
+	dir = 8
+	},
+/turf/simulated/floor,
+/area/submap/event)
+"aps" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 1
+	},
+/obj/structure/prop/machine/bsb_on{
+	name = "stealth drive"
+	},
+/obj/machinery/light{
+	light_color = "#A663FF";
+	dir = 4
+	},
+/turf/simulated/floor,
+/area/submap/event)
+"apt" = (
+/obj/machinery/light{
+	light_color = "#A663FF"
+	},
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event)
+"apu" = (
+/obj/item/modular_computer/console{
+	dir = 4
+	},
+/obj/machinery/light{
+	light_color = "#A663FF";
+	dir = 8
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event)
+"apv" = (
+/obj/item/modular_computer/console{
+	dir = 8
+	},
+/obj/machinery/light{
+	light_color = "#A663FF";
+	dir = 4
+	},
+/turf/simulated/floor/blackhole,
+/area/submap/event)
 "apz" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
@@ -7112,9 +7208,6 @@
 /obj/structure/grille,
 /obj/structure/window/reinforced,
 /obj/structure/window/reinforced{
-	dir = 1
-	},
-/obj/structure/window/reinforced{
 	dir = 4
 	},
 /obj/structure/transit_tube{
@@ -7122,6 +7215,9 @@
 	},
 /obj/structure/cable/orange{
 	icon_state = "0-8"
+	},
+/obj/structure/window/reinforced{
+	dir = 1
 	},
 /turf/simulated/floor/plating,
 /area/ai_sat/access_shaft)
@@ -8961,11 +9057,6 @@
 /obj/machinery/light,
 /turf/simulated/floor/greengrid,
 /area/ai_upload)
-"dhG" = (
-/obj/structure/transit_tube,
-/obj/effect/map_effect/event_explosions/chain_reaction/medium,
-/turf/space,
-/area/space)
 "diA" = (
 /obj/structure/window/maintenance_panel,
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
@@ -18143,15 +18234,15 @@
 /obj/machinery/door/firedoor/glass,
 /obj/structure/grille,
 /obj/structure/window/reinforced,
-/obj/structure/window/reinforced{
-	dir = 1
-	},
 /obj/structure/cable/orange,
 /obj/structure/cable/orange{
 	icon_state = "0-4"
 	},
 /obj/structure/cable/orange{
 	icon_state = "0-8"
+	},
+/obj/structure/window/reinforced{
+	dir = 1
 	},
 /turf/simulated/floor/plating,
 /area/ai_sat/access_shaft)
@@ -19255,7 +19346,6 @@
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_starboard)
 "mxf" = (
-/obj/machinery/teleport/hub,
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/offworld/orbital/station/teleport)
@@ -21531,10 +21621,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_starboard)
-"oFi" = (
-/obj/structure/salvageable/server,
-/turf/simulated/floor/tiled/milspec/raised,
-/area/offworld/orbital/station/teleport)
 "oGi" = (
 /obj/machinery/pointdefense{
 	id_tag = "pd_blackhole"
@@ -23525,9 +23611,6 @@
 	dir = 8
 	},
 /obj/structure/window/reinforced{
-	dir = 4
-	},
-/obj/structure/window/reinforced{
 	dir = 1
 	},
 /obj/structure/cable/orange{
@@ -23535,6 +23618,9 @@
 	},
 /obj/structure/cable/orange{
 	icon_state = "0-2"
+	},
+/obj/structure/window/reinforced{
+	dir = 4
 	},
 /turf/simulated/floor/plating,
 /area/ai_sat/access_shaft)
@@ -24332,8 +24418,6 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "rkU" = (
-/obj/structure/table/standard,
-/obj/item/hand_tele,
 /obj/effect/floor_decal/corner/white{
 	dir = 9
 	},
@@ -30695,9 +30779,6 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "wCm" = (
-/obj/structure/closet/crate,
-/obj/item/tool/crowbar/red,
-/obj/item/clothing/glasses/night,
 /obj/effect/floor_decal/corner/white/full,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
@@ -32217,11 +32298,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
-"xTS" = (
-/obj/structure/transit_tube,
-/obj/effect/map_effect/event_explosions/start_explosion/medium,
-/turf/space,
-/area/space)
 "xUh" = (
 /obj/machinery/light,
 /turf/simulated/floor/glass/reinforced,
@@ -40545,7 +40621,7 @@ tWo
 tWo
 tWo
 tWo
-pkQ
+tWo
 pkQ
 tWo
 sRx
@@ -40707,7 +40783,7 @@ tWo
 tWo
 tWo
 tWo
-pkQ
+tWo
 pkQ
 tWo
 sRx
@@ -40869,10 +40945,10 @@ tWo
 tWo
 tWo
 tWo
-pkQ
-pkQ
 tWo
-sRx
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -41031,10 +41107,10 @@ tWo
 tWo
 tWo
 tWo
-pkQ
-pkQ
 tWo
-sRx
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -41193,10 +41269,10 @@ tWo
 tWo
 tWo
 tWo
-pkQ
-pkQ
 tWo
-sRx
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -41353,12 +41429,12 @@ tWo
 tWo
 tWo
 tWo
-uKl
 tWo
-dhG
-pkQ
 tWo
-uKl
+tWo
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -41515,12 +41591,12 @@ tWo
 tWo
 tWo
 tWo
-uKl
 tWo
-pkQ
-pkQ
 tWo
-uKl
+tWo
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -41677,12 +41753,12 @@ tWo
 tWo
 tWo
 tWo
-uKl
-sRx
-pkQ
-pkQ
-sRx
-uKl
+tWo
+tWo
+tWo
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -41839,12 +41915,12 @@ tWo
 tWo
 tWo
 tWo
-uKl
-jCf
-mjb
-hJo
-jCf
-uKl
+tWo
+tWo
+tWo
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -42001,12 +42077,12 @@ tWo
 tWo
 tWo
 tWo
-uKl
-sRx
-dhG
-pkQ
-sRx
-uKl
+tWo
+tWo
+tWo
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -42163,12 +42239,12 @@ tWo
 tWo
 tWo
 tWo
-uKl
 tWo
-pkQ
-pkQ
 tWo
-uKl
+tWo
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -42325,12 +42401,12 @@ tWo
 tWo
 tWo
 tWo
-uKl
 tWo
-pkQ
-pkQ
 tWo
-uKl
+tWo
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -42489,10 +42565,10 @@ tWo
 tWo
 tWo
 tWo
-pkQ
-pkQ
 tWo
-sRx
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -42651,10 +42727,10 @@ tWo
 tWo
 tWo
 tWo
-xTS
-pkQ
 tWo
-sRx
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -42813,10 +42889,10 @@ tWo
 tWo
 tWo
 tWo
-pkQ
-pkQ
 tWo
-sRx
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -42975,10 +43051,10 @@ tWo
 tWo
 tWo
 tWo
-pkQ
-pkQ
 tWo
-sRx
+tWo
+tWo
+tWo
 tWo
 tWo
 tWo
@@ -43137,10 +43213,10 @@ tWo
 tWo
 tWo
 kcX
-eKA
+tWo
 pkQ
 tWo
-sRx
+tWo
 tWo
 tWo
 tWo
@@ -43302,7 +43378,7 @@ fWe
 uQA
 eKA
 tWo
-sRx
+tWo
 tWo
 tWo
 tWo
@@ -43464,7 +43540,7 @@ uQA
 fWe
 trt
 tWo
-sRx
+tWo
 tWo
 tWo
 tWo
@@ -43626,7 +43702,7 @@ fWe
 trt
 tWo
 tWo
-sRx
+tWo
 tWo
 tWo
 tWo
@@ -43788,7 +43864,7 @@ trt
 tWo
 tWo
 tWo
-sRx
+tWo
 tWo
 tWo
 tWo
@@ -43950,7 +44026,7 @@ tWo
 tWo
 tWo
 tWo
-sRx
+tWo
 tWo
 tWo
 tWo
@@ -48000,7 +48076,7 @@ cDt
 iaC
 iaC
 nFj
-oFi
+mxf
 btC
 vTJ
 nFj
@@ -57876,13 +57952,13 @@ aap
 aap
 aap
 abe
-abe
+apu
 kQX
 aap
-qDx
+apt
 aap
 uNE
-aRS
+apr
 leA
 cDM
 and
@@ -58200,13 +58276,13 @@ aap
 aap
 aap
 abg
-abg
+apv
 kQX
 aap
-qDx
+apt
 aap
 xnL
-hjV
+aps
 aaL
 cDM
 and
@@ -60666,13 +60742,13 @@ ovt
 ovt
 ovt
 abP
-ovt
+aaz
 aap
 xsT
 mOY
 aba
 aap
-ovt
+aaz
 mug
 ovt
 ovt
@@ -60992,9 +61068,9 @@ aat
 aap
 aap
 aap
-rRc
+apq
 wAz
-nOW
+ahv
 aap
 aap
 aap
@@ -62124,13 +62200,13 @@ ovt
 ovt
 ovt
 aeE
-abH
+afQ
 ahf
 mcr
 qDx
 mcr
 ahf
-abH
+afQ
 aeE
 ovt
 ovt
@@ -62288,9 +62364,9 @@ mug
 aap
 aap
 aap
-aaK
+abY
 abv
-aaK
+adU
 aap
 aap
 aap
@@ -62612,9 +62688,9 @@ acj
 aap
 aaK
 aaT
-aaK
+agT
 abd
-aaK
+agT
 aaT
 aaK
 aap
@@ -62772,13 +62848,13 @@ ovt
 ovt
 mug
 aap
-aaK
+adU
 aap
 aap
 abw
 aap
 aap
-aaK
+abY
 aap
 aau
 ovt
@@ -63260,9 +63336,9 @@ mug
 aap
 aaK
 aaW
-abg
+app
 qDx
-abg
+app
 aaW
 aaK
 aap
@@ -63587,7 +63663,7 @@ abJ
 aaJ
 abx
 abh
-aaX
+aes
 aaL
 aap
 aav
@@ -68986,9 +69062,9 @@ aat
 aap
 aap
 aap
-rRc
+apq
 wAz
-nOW
+ahv
 aap
 aap
 aap
@@ -70118,13 +70194,13 @@ ovt
 ovt
 ovt
 aeE
-abH
+afQ
 ahf
 mcr
 qDx
 mcr
 ahf
-abH
+afQ
 aeE
 ovt
 ovt
@@ -70282,9 +70358,9 @@ mug
 aap
 aap
 aap
-aaK
+abY
 abv
-aaK
+adU
 aap
 aap
 aap
@@ -70606,9 +70682,9 @@ acj
 aap
 aaK
 aaT
-aaK
+agT
 abd
-aaK
+agT
 aaT
 aaK
 aap
@@ -70766,13 +70842,13 @@ ovt
 ovt
 mug
 aap
-aaK
+adU
 aap
 aap
 abw
 aap
 aap
-aaK
+abY
 aap
 aau
 ovt
@@ -71254,9 +71330,9 @@ mug
 aap
 aaK
 aaW
-abg
+app
 qDx
-abg
+app
 aaW
 aaK
 aap
@@ -71581,7 +71657,7 @@ abJ
 aaJ
 abx
 abh
-aaX
+aes
 aaL
 aap
 aav
@@ -82480,9 +82556,9 @@ aat
 aap
 aap
 aap
-rRc
+apq
 wAz
-nOW
+ahv
 aap
 aap
 aap
@@ -83612,13 +83688,13 @@ ovt
 ovt
 ovt
 aeE
-abH
+afQ
 ahf
 mcr
 qDx
 mcr
 ahf
-abH
+afQ
 aeE
 ovt
 ovt
@@ -83776,9 +83852,9 @@ mug
 aap
 aap
 aap
-aaK
+abY
 abv
-aaK
+adU
 aap
 aap
 aap
@@ -84100,9 +84176,9 @@ acj
 aap
 aaK
 aaT
-aaK
+agT
 abd
-aaK
+agT
 aaT
 aaK
 aap
@@ -84260,13 +84336,13 @@ ovt
 ovt
 mug
 aap
-aaK
+adU
 aap
 aap
 abw
 aap
 aap
-aaK
+abY
 aap
 aau
 ovt
@@ -84748,9 +84824,9 @@ mug
 aap
 aaK
 aaW
-abg
+app
 qDx
-abg
+app
 aaW
 aaK
 aap
@@ -85075,7 +85151,7 @@ abJ
 aaJ
 abx
 abh
-aaX
+aes
 aaL
 aap
 aav

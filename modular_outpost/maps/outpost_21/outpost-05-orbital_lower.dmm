@@ -2912,13 +2912,6 @@
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/telecomms)
-"cmd" = (
-/obj/structure/confinement_beam_generator/focus{
-	dir = 8
-	},
-/obj/effect/map_effect/event_explosions/start_explosion/small,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/beam_emitter)
 "cms" = (
 /obj/effect/floor_decal/corner/black{
 	dir = 8
@@ -50463,7 +50456,7 @@ ram
 jfK
 mtr
 rXN
-cmd
+gnw
 fTD
 tlE
 lJH
