@@ -1768,7 +1768,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/trawler)
 "acv" = (
@@ -2120,7 +2120,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/trawler)
 "acS" = (
@@ -4619,7 +4619,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/medical/first_aid_station)
 "agF" = (
@@ -4629,7 +4629,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/medical/first_aid_station)
 "agG" = (
@@ -4645,7 +4645,7 @@
 "agH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "agI" = (
@@ -4859,7 +4859,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/quartermaster/foyer)
 "ahb" = (
@@ -5004,7 +5004,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "ahj" = (
@@ -5029,7 +5029,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "ahl" = (
@@ -5498,7 +5498,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "ahH" = (
@@ -5562,7 +5562,7 @@
 "ahO" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "ahP" = (
@@ -6341,7 +6341,7 @@
 /area/muriki/processor/gland/space)
 "ajA" = (
 /obj/effect/floor_decal/spline/plain,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/crew_quarters/cafeteria)
 "ajB" = (
@@ -7097,7 +7097,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
 "alq" = (
@@ -7384,7 +7384,7 @@
 	dir = 4
 	},
 /obj/effect/landmark/start/command_officer,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "alP" = (
@@ -7401,7 +7401,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "alR" = (
@@ -7453,7 +7453,7 @@
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/item/latexballon/whoopee,
 /obj/effect/landmark/start/command_officer,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "alW" = (
@@ -7789,7 +7789,7 @@
 /obj/effect/landmark{
 	name = "lightsout"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/exit)
 "amx" = (
@@ -9102,7 +9102,7 @@
 /obj/effect/floor_decal/corner/white/border{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/aft)
 "apm" = (
@@ -9486,7 +9486,7 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/tramborder)
 "aqr" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/sidewalk/slab/turfpack/muriki,
 /area/muriki/grounds/tramborder)
 "aqs" = (
@@ -10203,7 +10203,7 @@
 	pixel_x = -30;
 	pixel_y = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "asp" = (
@@ -10228,7 +10228,7 @@
 	dir = 4;
 	pixel_x = -24
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "asr" = (
@@ -10245,7 +10245,7 @@
 	dir = 6
 	},
 /obj/structure/ladder/top_hatch,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "ass" = (
@@ -10269,7 +10269,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "ast" = (
@@ -10360,7 +10360,7 @@
 	dir = 1;
 	req_one_access = list(10)
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "asz" = (
@@ -11452,7 +11452,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/trawler)
 "avx" = (
@@ -14479,7 +14479,7 @@
 "aCB" = (
 /obj/random/outcrop,
 /obj/effect/zone_divider,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aCC" = (
@@ -14621,7 +14621,7 @@
 	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/maintenance/disposal)
 "aDa" = (
@@ -16146,7 +16146,7 @@
 /area/muriki/grounds/tramborder)
 "aHO" = (
 /obj/structure/prop/rock/small,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aHP" = (
@@ -16570,7 +16570,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "aJs" = (
@@ -16583,7 +16583,7 @@
 /obj/structure/disposalpipe/junction/yjunction{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "aJu" = (
@@ -17244,7 +17244,7 @@
 /area/muriki/grounds/engi)
 "aLA" = (
 /obj/effect/floor_decal/milspec/cargo,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
 "aLB" = (
@@ -17262,7 +17262,7 @@
 	},
 /area/mine/unexplored/muriki/mountaineast)
 "aLE" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
 "aLF" = (
@@ -17318,7 +17318,7 @@
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aLN" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/trawler)
 "aLO" = (
@@ -17492,14 +17492,14 @@
 /area/muriki/yard)
 "aMo" = (
 /obj/effect/auto_roof,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/gewehrwolf,
 /turf/simulated/floor/blackhole/turfpack/muriki,
 /area/muriki/yard)
 "aMp" = (
 /obj/effect/auto_roof,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/blackhole/turfpack/muriki,
 /area/muriki/yard)
 "aMq" = (
@@ -17557,7 +17557,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
 "aMB" = (
@@ -17640,7 +17640,7 @@
 /area/muriki/yard)
 "aMN" = (
 /obj/effect/auto_roof,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/blackhole/grate/turfpack/muriki,
 /area/muriki/yard)
 "aMO" = (
@@ -17669,7 +17669,7 @@
 "aMQ" = (
 /obj/effect/auto_roof,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/blackhole/grate/turfpack/muriki,
 /area/muriki/yard)
 "aMR" = (
@@ -17677,7 +17677,7 @@
 /obj/machinery/porta_turret/alien/destroyed{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor,
 /area/muriki/yard)
 "aMS" = (
@@ -17687,12 +17687,12 @@
 /obj/structure/fans/hardlight/colorable/abductor,
 /obj/machinery/door/firedoor/glass,
 /obj/effect/auto_roof,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
 /area/muriki/yard)
 "aMT" = (
 /obj/effect/auto_roof,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
 /area/muriki/yard)
 "aMU" = (
@@ -17713,7 +17713,7 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/trawler)
 "aMX" = (
@@ -17725,7 +17725,7 @@
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/blackhole/grate/turfpack/muriki,
 /area/muriki/yard)
 "aMZ" = (
@@ -17746,8 +17746,8 @@
 "aNd" = (
 /obj/effect/auto_roof,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/gewehrwolf,
 /turf/simulated/floor/blackhole/turfpack/muriki,
 /area/muriki/yard)
@@ -17778,7 +17778,7 @@
 	},
 /area/specialty/stowaway_clubhouse)
 "aNj" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aNk" = (
@@ -17805,7 +17805,7 @@
 /obj/effect/auto_roof,
 /obj/structure/bed/chair/bay/shuttle,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
 /area/muriki/yard)
 "aNp" = (
@@ -17818,7 +17818,7 @@
 "aNq" = (
 /obj/effect/auto_roof,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor/grid/turfpack/muriki,
 /area/muriki/yard)
 "aNr" = (
@@ -17907,7 +17907,7 @@
 /area/muriki/grounds/tramborder)
 "aNF" = (
 /obj/structure/catwalk,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -17999,7 +17999,7 @@
 /area/muriki/yard)
 "aNS" = (
 /obj/effect/auto_roof,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -18015,7 +18015,7 @@
 "aNV" = (
 /obj/effect/auto_roof,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
@@ -18181,7 +18181,7 @@
 "aOx" = (
 /obj/effect/auto_roof,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/liquid_fuel,
 /obj/effect/decal/cleanable/ash,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
@@ -18196,7 +18196,7 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/tramlinewest)
 "aOz" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/yard)
 "aOA" = (
@@ -18204,7 +18204,7 @@
 /turf/simulated/floor/glass,
 /area/security/brig/observation)
 "aOB" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aOC" = (
@@ -18409,7 +18409,7 @@
 /obj/effect/floor_decal/industrial/danger{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "aPf" = (
@@ -18433,7 +18433,7 @@
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "aPh" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/tramborder)
 "aPi" = (
@@ -18508,7 +18508,7 @@
 /area/muriki/tramstation/waste)
 "aPr" = (
 /obj/structure/railing,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/waste)
 "aPs" = (
@@ -18542,7 +18542,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
 "aPx" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/waste)
 "aPy" = (
@@ -18563,7 +18563,7 @@
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/waste)
 "aPC" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/yard)
 "aPD" = (
@@ -18726,7 +18726,7 @@
 /turf/simulated/floor/tiled,
 /area/hallway/security/main)
 "aQc" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aQd" = (
@@ -19019,7 +19019,7 @@
 	dir = 4
 	},
 /obj/effect/catwalk_plated/dark,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/bridge/hallway)
 "aQP" = (
@@ -19044,7 +19044,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/medical/reception)
 "aQS" = (
@@ -19206,7 +19206,7 @@
 /area/quartermaster/office)
 "aRf" = (
 /obj/structure/ladder/top_hatch,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/hallway/secondary/exit)
 "aRg" = (
@@ -19918,7 +19918,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
 "aSV" = (
@@ -20787,7 +20787,7 @@
 /obj/structure/fence/cut/large{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/shutt)
 "aUM" = (
@@ -20863,7 +20863,7 @@
 /turf/simulated/floor/tiled,
 /area/hallway/security/armor)
 "aUY" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/civ)
 "aUZ" = (
@@ -20876,7 +20876,7 @@
 /turf/simulated/floor/tiled,
 /area/quartermaster/mining)
 "aVa" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/yard)
 "aVb" = (
@@ -25272,7 +25272,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel_grid,
 /area/crew_quarters/fitness)
 "bcV" = (
@@ -25282,7 +25282,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-5"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "bcW" = (
@@ -25635,7 +25635,7 @@
 	dir = 6
 	},
 /obj/item/material/barbedwire/start_active,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "bdB" = (
@@ -25693,7 +25693,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bdI" = (
@@ -25717,7 +25717,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "bdL" = (
@@ -26047,7 +26047,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "beu" = (
@@ -26226,7 +26226,7 @@
 /obj/structure/cable/green{
 	icon_state = "6-9"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "beI" = (
@@ -26246,7 +26246,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "beJ" = (
@@ -26409,7 +26409,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "beW" = (
@@ -26463,13 +26463,13 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfa" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfb" = (
@@ -26576,7 +26576,7 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfj" = (
@@ -26623,7 +26623,7 @@
 "bfn" = (
 /obj/machinery/light,
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "bfo" = (
@@ -26834,7 +26834,7 @@
 	pixel_y = -32;
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bfK" = (
@@ -27004,7 +27004,7 @@
 	pixel_x = -23;
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/engineering/eva)
 "bgi" = (
@@ -27100,7 +27100,7 @@
 	},
 /area/mine/unexplored/muriki/mountainnorth)
 "bgx" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/trench,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/yard)
@@ -27137,7 +27137,7 @@
 /turf/simulated/floor/wood/sif/parquet,
 /area/muriki/crew/casino)
 "bgC" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bgD" = (
@@ -27173,7 +27173,7 @@
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/yard)
 "bgJ" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bgK" = (
@@ -27185,7 +27185,7 @@
 	},
 /area/muriki/yard)
 "bgL" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/trench,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/tramborder)
@@ -27205,7 +27205,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/security/security_aid_station)
 "bgO" = (
@@ -27228,7 +27228,7 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bgQ" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bgR" = (
@@ -27301,13 +27301,13 @@
 /area/muriki/grounds/civ)
 "bhb" = (
 /obj/structure/catwalk,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
 /area/muriki/yard)
 "bhc" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/blackhole,
 /area/muriki/yard)
@@ -27391,7 +27391,7 @@
 	},
 /obj/structure/fans/hardlight/colorable/abductor,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
@@ -27399,7 +27399,7 @@
 /area/muriki/yard)
 "bho" = (
 /obj/effect/map_effect/event_explosions/start_explosion/small,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/muriki/yard)
@@ -27409,7 +27409,7 @@
 	},
 /obj/structure/fans/hardlight/colorable/abductor,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/reinforced,
 /area/muriki/yard)
@@ -27446,13 +27446,13 @@
 /obj/machinery/door/window/survival_pod{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/blackhole/grate,
 /area/muriki/yard)
 "bhu" = (
 /obj/effect/map_effect/event_explosions/start_explosion/medium,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/blackhole/spirals,
 /area/muriki/yard)
@@ -27499,7 +27499,7 @@
 /obj/structure/bed/chair/bay/shuttle{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/muriki/yard)
@@ -27507,7 +27507,7 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/salvageable/console{
 	dir = 4
 	},
@@ -27518,7 +27518,7 @@
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/blackhole/grate,
 /area/muriki/yard)
@@ -27532,7 +27532,7 @@
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/trawler)
 "bhE" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/tramborder)
 "bhF" = (
@@ -27573,7 +27573,7 @@
 /area/muriki/yard)
 "bhI" = (
 /obj/structure/bed/chair/bay/shuttle,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/auto_roof,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/muriki/yard)
@@ -27634,7 +27634,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/security/main)
 "bhO" = (
@@ -27688,7 +27688,7 @@
 	},
 /area/quartermaster/storage)
 "bhU" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "bhV" = (
@@ -27752,11 +27752,11 @@
 /area/muriki/grounds/civ)
 "big" = (
 /obj/structure/barricade/sandbag,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bih" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet/purcarpet,
 /area/muriki/crew/casino)
 "bii" = (
@@ -27768,15 +27768,15 @@
 /turf/simulated/floor/carpet/geo,
 /area/muriki/crew/arcade/lasertag)
 "bik" = (
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bil" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "bim" = (
@@ -27790,7 +27790,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "bio" = (
@@ -27844,7 +27844,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
 "biu" = (
@@ -27928,7 +27928,7 @@
 /turf/simulated/floor/plating,
 /area/maintenance/wastedisposal)
 "biD" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
 /area/muriki/grounds/civ)
 "biE" = (
@@ -27937,7 +27937,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "biF" = (
@@ -28002,7 +28002,7 @@
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/exit)
 "biM" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/loot_pile/mecha/durand/blackhole,
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/muriki/grounds/civ)
@@ -28019,7 +28019,7 @@
 /area/hallway/secondary/exit)
 "biP" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark,
 /area/hallway/secondary/exit)
 "biQ" = (
@@ -28049,14 +28049,14 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "biT" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/secondary/exit)
 "biU" = (
@@ -28069,7 +28069,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "biV" = (
@@ -28085,11 +28085,11 @@
 /area/crew_quarters/bar)
 "biX" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "biY" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark,
 /area/hallway/secondary/exit)
 "biZ" = (
@@ -28103,7 +28103,7 @@
 /obj/structure/bed/chair/wood/wings{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "bjb" = (
@@ -28118,7 +28118,7 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "bjc" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "bjd" = (
@@ -28134,7 +28134,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "bje" = (
@@ -28147,7 +28147,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/exit)
 "bjf" = (
@@ -28169,7 +28169,7 @@
 /obj/structure/bed/chair/wood/wings{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "bjj" = (
@@ -28186,14 +28186,14 @@
 /turf/simulated/floor/plating,
 /area/hallway/secondary/exit)
 "bjl" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/glass,
 /area/hallway/primary/central_two)
 "bjm" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet/purcarpet,
 /area/crew_quarters/bar)
 "bjn" = (
@@ -28207,11 +28207,11 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "bjp" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/tramlinewest)
 "bjq" = (
@@ -28234,7 +28234,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
 "bjs" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bjt" = (
@@ -28244,7 +28244,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "bju" = (
@@ -28260,7 +28260,7 @@
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/effect/map_helper/airlock/button/ext_button,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel_grid,
 /area/muriki/tramstation/cargeng)
 "bjv" = (
@@ -28282,7 +28282,7 @@
 "bjx" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/industrial/danger,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "bjy" = (
@@ -28430,7 +28430,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "bjK" = (
@@ -28460,7 +28460,7 @@
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "bjN" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "bjO" = (
@@ -28474,7 +28474,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
 "bjQ" = (
@@ -28541,7 +28541,7 @@
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "bjX" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/neutral,
 /area/crew_quarters/cafeteria)
 "bjY" = (
@@ -28549,7 +28549,7 @@
 	dir = 8
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "bjZ" = (
@@ -28645,7 +28645,7 @@
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/engi)
 "bkm" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/engi)
 "bkn" = (
@@ -28676,7 +28676,7 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bkr" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/engi)
 "bks" = (
@@ -28836,7 +28836,7 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/aft)
 "bkL" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/civ)
 "bkM" = (
@@ -28855,7 +28855,7 @@
 	anchored = 1;
 	deployed = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/engi)
 "bkP" = (
@@ -28865,7 +28865,7 @@
 /obj/structure/sign/department/operational{
 	pixel_y = -32
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
 "bkQ" = (
@@ -28928,7 +28928,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
 "bkX" = (
@@ -28969,7 +28969,7 @@
 "blc" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "bld" = (
@@ -28993,7 +28993,7 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
 "blf" = (
@@ -29073,7 +29073,7 @@
 "blo" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/green/border,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "blp" = (
@@ -29111,7 +29111,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "bls" = (
@@ -29136,7 +29136,7 @@
 /turf/simulated/floor/plating,
 /area/hallway/primary/aft)
 "blu" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/aft)
 "blv" = (
@@ -29146,7 +29146,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/aft)
 "blw" = (
@@ -29162,7 +29162,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "blx" = (
@@ -29199,7 +29199,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "blA" = (
@@ -29216,7 +29216,7 @@
 /obj/effect/floor_decal/corner/pink{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/sleeper)
 "blC" = (
@@ -29241,7 +29241,7 @@
 /obj/effect/floor_decal/corner/blue/border{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "blF" = (
@@ -29279,7 +29279,7 @@
 	name = "Station Intercom (General)";
 	pixel_y = -21
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "blK" = (
@@ -29306,7 +29306,7 @@
 	dir = 1;
 	pixel_y = -26
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "blM" = (
@@ -29334,7 +29334,7 @@
 	dir = 1;
 	pixel_y = -32
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "blO" = (
@@ -29348,7 +29348,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "blQ" = (
@@ -29404,14 +29404,14 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "blY" = (
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "blZ" = (
@@ -29432,7 +29432,7 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/sleeper)
 "bmc" = (
@@ -29754,7 +29754,7 @@
 /area/maintenance/security_port)
 "bnu" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "bnE" = (
@@ -31503,7 +31503,7 @@
 "bUK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "bUO" = (
@@ -31881,7 +31881,7 @@
 	},
 /obj/effect/landmark/redspaceexit,
 /obj/structure/table/woodentable,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "cbO" = (
@@ -32840,7 +32840,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "cuF" = (
@@ -34766,7 +34766,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "dgj" = (
@@ -36166,7 +36166,7 @@
 	dir = 8;
 	pixel_y = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/medical/medbay3)
 "dGp" = (
@@ -36966,7 +36966,7 @@
 /obj/effect/floor_decal/corner/blue/bordercorner{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "dXp" = (
@@ -38108,7 +38108,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals10,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark,
 /area/hallway/secondary/exit)
 "erC" = (
@@ -38284,7 +38284,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "euX" = (
@@ -39789,8 +39789,8 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "eVp" = (
@@ -39839,7 +39839,7 @@
 /obj/machinery/camera/network/outside{
 	c_tag = "EXT - Cargo Yard Access"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/tramborder)
 "eXa" = (
@@ -40113,7 +40113,7 @@
 /area/muriki/crewstairwell)
 "fdp" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "fdw" = (
@@ -40172,7 +40172,7 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/sleeper)
 "fey" = (
@@ -40808,7 +40808,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "fqB" = (
@@ -41653,7 +41653,7 @@
 "fIe" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/security/security_aid_station)
 "fIs" = (
@@ -43197,7 +43197,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "gkC" = (
@@ -44047,7 +44047,7 @@
 /area/hallway/secondary/exit)
 "gBT" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_l,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "gCa" = (
@@ -44347,7 +44347,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "gIc" = (
@@ -45252,7 +45252,7 @@
 	pixel_y = 26
 	},
 /obj/structure/blade_trap/start_active,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet/graycarpet,
 /area/crew_quarters/fitness)
 "gYJ" = (
@@ -45689,7 +45689,7 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "hel" = (
@@ -46508,7 +46508,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "hrS" = (
@@ -46689,7 +46689,7 @@
 	dir = 1
 	},
 /obj/effect/catwalk_plated,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "huL" = (
@@ -47356,7 +47356,7 @@
 /obj/machinery/camera/network/outside{
 	c_tag = "EXT - Engineering East public EVA"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/sidewalk/slab/turfpack/muriki,
 /area/muriki/grounds/tramborder)
 "hFO" = (
@@ -47804,7 +47804,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
 "hNr" = (
@@ -48756,7 +48756,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "iat" = (
@@ -51649,7 +51649,7 @@
 	pixel_y = -32;
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "iZk" = (
@@ -51829,7 +51829,7 @@
 /obj/structure/barricade{
 	material = "steel"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "jaI" = (
@@ -52200,7 +52200,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "jiT" = (
@@ -52833,7 +52833,7 @@
 	dir = 9
 	},
 /obj/structure/ladder/top_hatch,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/security/security_aid_station)
 "jtp" = (
@@ -53034,7 +53034,7 @@
 	icon_state = "4-8"
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals_central7,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "jvL" = (
@@ -54248,7 +54248,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/medical/surgery)
 "jRX" = (
@@ -58298,7 +58298,7 @@
 /obj/effect/floor_decal/corner/brown/border{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "lln" = (
@@ -59034,7 +59034,7 @@
 "lxI" = (
 /obj/effect/floor_decal/spline/plain,
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/neutral,
 /area/crew_quarters/cafeteria)
 "lxM" = (
@@ -60328,7 +60328,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
 "lTC" = (
@@ -60647,7 +60647,7 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/hallway/primary/aft)
 "lZM" = (
@@ -60714,7 +60714,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/hallway/primary/aft)
 "maN" = (
@@ -62355,7 +62355,7 @@
 "mEM" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "mER" = (
@@ -62759,7 +62759,7 @@
 /obj/effect/landmark{
 	name = "blobstart"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "mMJ" = (
@@ -63593,7 +63593,7 @@
 	dir = 5
 	},
 /obj/structure/ladder/top_hatch,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "ndQ" = (
@@ -65304,7 +65304,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "nIL" = (
@@ -66315,7 +66315,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
 "oem" = (
@@ -67021,7 +67021,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "osF" = (
@@ -67470,7 +67470,7 @@
 	icon_state = "4-8"
 	},
 /obj/item/material/barbedwire/start_active,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel_grid,
 /area/crew_quarters/bar)
 "oze" = (
@@ -68386,7 +68386,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "oPk" = (
@@ -68696,7 +68696,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/arrivals/right,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/exit)
 "oUQ" = (
@@ -69682,7 +69682,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
 "pqs" = (
@@ -69907,7 +69907,7 @@
 	pixel_y = -1;
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/medical/surgery)
 "pue" = (
@@ -71072,7 +71072,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/aft)
 "pRL" = (
@@ -72048,7 +72048,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "qiA" = (
@@ -72387,7 +72387,7 @@
 /area/muriki/tramstation/civ)
 "qnX" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet/purcarpet,
 /area/muriki/crew/casino)
 "qog" = (
@@ -72443,7 +72443,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/cargeng)
 "qoP" = (
@@ -72456,7 +72456,7 @@
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/hallway/secondary/exit)
 "qpK" = (
@@ -73912,7 +73912,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "qOo" = (
@@ -74471,7 +74471,7 @@
 "qVJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/maintenance/disposal)
 "qVQ" = (
@@ -74901,7 +74901,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/maintenance/bar)
 "rhj" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/lino,
 /area/crew_quarters/bar)
 "rhp" = (
@@ -75812,7 +75812,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/hallway/secondary/exit)
 "rzp" = (
@@ -76873,7 +76873,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "rTU" = (
@@ -77872,7 +77872,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/sleeper)
 "slO" = (
@@ -77931,7 +77931,7 @@
 	dir = 9
 	},
 /obj/effect/landmark/holiday_event_spawn,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "smO" = (
@@ -78428,7 +78428,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "swt" = (
@@ -79738,7 +79738,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/engineering/eva)
 "sVR" = (
@@ -79757,7 +79757,7 @@
 	dir = 1
 	},
 /obj/item/material/barbedwire/start_active,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "sWy" = (
@@ -82078,7 +82078,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "tMm" = (
@@ -82109,7 +82109,7 @@
 	icon_state = "4-8"
 	},
 /obj/effect/floor_decal/milspec/hatchmarks,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark,
 /area/engineering/eva)
 "tMR" = (
@@ -82923,7 +82923,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "tYj" = (
@@ -83286,7 +83286,7 @@
 	dir = 8
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/medical/reception)
 "ufd" = (
@@ -83340,7 +83340,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/medical/reception)
 "ufG" = (
@@ -83600,7 +83600,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "uiQ" = (
@@ -83871,7 +83871,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "uoN" = (
@@ -84275,7 +84275,7 @@
 	c_tag = "EXT - Western EVA North";
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/engi)
 "uvm" = (
@@ -84325,7 +84325,7 @@
 	dir = 4;
 	pixel_x = 26
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "uvL" = (
@@ -84417,7 +84417,7 @@
 	dir = 4
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_three)
 "uxB" = (
@@ -85010,7 +85010,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/cargeng)
 "uHz" = (
@@ -85324,7 +85324,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
@@ -85537,7 +85537,7 @@
 	name = "Engineering Lockdown"
 	},
 /obj/effect/floor_decal/milspec/hatchmarks,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark,
 /area/hallway/secondary/engineering_hallway)
 "uPO" = (
@@ -85822,7 +85822,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/engineering_hallway)
 "uWQ" = (
@@ -85992,7 +85992,7 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
 "var" = (
@@ -88094,7 +88094,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/security/main)
 "vJQ" = (
@@ -88622,7 +88622,7 @@
 /obj/machinery/atm{
 	pixel_x = 28
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/quartermaster/foyer)
 "vTi" = (
@@ -89554,7 +89554,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "whu" = (
@@ -89867,7 +89867,7 @@
 	pixel_x = -5;
 	pixel_y = 30
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
 "wmx" = (
@@ -90230,7 +90230,7 @@
 	dir = 4
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
 "wtg" = (
@@ -90336,7 +90336,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /obj/effect/catwalk_plated,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/hallway/primary/central_three)
 "wvr" = (
@@ -90368,7 +90368,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "wvT" = (
@@ -90386,7 +90386,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/security/armor)
 "wvZ" = (
@@ -91016,7 +91016,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/engineering/eva)
 "wJa" = (
@@ -91993,7 +91993,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/quartermaster/foyer)
 "wYg" = (
@@ -92549,7 +92549,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/lino,
 /area/crew_quarters/bar)
 "xhS" = (
@@ -92935,7 +92935,7 @@
 /area/mine/unexplored/muriki/valleywest)
 "xop" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "xoB" = (
@@ -92983,7 +92983,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-9"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/muriki/crew/casino)
 "xps" = (
@@ -93165,7 +93165,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/hallway/security/armor)
 "xsK" = (
@@ -95464,7 +95464,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/steel,
 /area/hallway/primary/central_two)
 "ykZ" = (

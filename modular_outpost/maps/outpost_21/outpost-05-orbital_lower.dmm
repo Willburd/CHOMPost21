@@ -11,6 +11,13 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
+"aac" = (
+/obj/machinery/door/firedoor,
+/obj/machinery/door/airlock/glass_engineering{
+	req_one_access = null
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/beam_emitter)
 "aaJ" = (
 /obj/machinery/light{
 	dir = 1
@@ -51,7 +58,7 @@
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
@@ -84,7 +91,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -93,7 +100,8 @@
 	dir = 4
 	},
 /obj/effect/mobblocker{
-	dir = 9
+	dir = 9;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -118,8 +126,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
 "agq" = (
@@ -351,7 +359,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "anT" = (
@@ -380,7 +388,7 @@
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "aoL" = (
@@ -418,7 +426,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
 "arm" = (
@@ -585,7 +593,7 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "axt" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "axN" = (
@@ -622,7 +630,7 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/corner/black,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "ayu" = (
@@ -645,7 +653,7 @@
 /obj/effect/floor_decal/industrial/caution{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "azx" = (
@@ -692,7 +700,7 @@
 /area/submap/event)
 "aBq" = (
 /obj/effect/floorbreak,
-/obj/structure/trash_pile,
+/obj/structure/trash_pile/disable_mouse_spawn,
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/aft)
 "aCj" = (
@@ -813,7 +821,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "aGd" = (
@@ -872,7 +880,7 @@
 	dir = 9
 	},
 /obj/item/geiger/wall/west,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "aGW" = (
@@ -917,7 +925,7 @@
 	icon_state = "5-9"
 	},
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/hmg,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "aIP" = (
@@ -986,8 +994,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/lower_medical_treatment)
 "aMc" = (
@@ -1249,7 +1257,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "aXR" = (
@@ -1266,7 +1274,7 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "aYX" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
@@ -1331,7 +1339,7 @@
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/starboard_solars)
 "bcs" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
 "bcz" = (
@@ -1391,7 +1399,6 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "bex" = (
@@ -1401,7 +1408,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -1432,7 +1440,7 @@
 /obj/effect/floor_decal/corner/purple{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "bft" = (
@@ -1569,7 +1577,6 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "bjg" = (
@@ -1764,7 +1771,6 @@
 	req_one_access = list(19,24,40);
 	name = "Gas Storage"
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "boS" = (
@@ -1790,7 +1796,8 @@
 	dir = 8
 	},
 /obj/effect/mobblocker{
-	dir = 5
+	dir = 5;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -1826,7 +1833,8 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -1866,7 +1874,7 @@
 /obj/structure/sign/warning/nosmoking_2{
 	pixel_y = 32
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "bvn" = (
@@ -1911,7 +1919,7 @@
 /obj/structure/cable/cyan{
 	icon_state = "6-9"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "bwu" = (
@@ -1949,7 +1957,9 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "bxO" = (
@@ -2294,7 +2304,7 @@
 	pixel_y = -21;
 	pixel_x = 3
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/rust_entry)
 "bPn" = (
@@ -2434,7 +2444,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "bVB" = (
@@ -2647,13 +2657,14 @@
 /area/submap/event)
 "ccW" = (
 /obj/effect/mobblocker{
-	dir = 10
+	dir = 10;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
 "cdb" = (
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
 "cde" = (
@@ -2674,7 +2685,7 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/outline/red,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "cdY" = (
@@ -2807,7 +2818,7 @@
 /obj/effect/floor_decal/industrial/danger/corner{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "cjf" = (
@@ -2818,7 +2829,7 @@
 /area/submap/event)
 "ckm" = (
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "ckr" = (
@@ -2875,7 +2886,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/effect/floor_decal/spline/plain,
 /obj/effect/floor_decal/corner/black,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "cma" = (
@@ -3095,7 +3106,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "crI" = (
@@ -3250,7 +3261,7 @@
 	dir = 8
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "cxe" = (
@@ -3310,7 +3321,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "czh" = (
@@ -3352,7 +3363,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "cAc" = (
@@ -3900,7 +3911,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "cUQ" = (
@@ -3938,7 +3951,7 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "cVK" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled/steel,
 /area/offworld/orbital/phoronics)
@@ -4037,7 +4050,8 @@
 	dir = 1
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -4159,7 +4173,7 @@
 	},
 /obj/item/geiger/wall/south,
 /obj/effect/floor_decal/corner/black,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "ddg" = (
@@ -4169,7 +4183,7 @@
 /obj/structure/cable/cyan{
 	icon_state = "5-10"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "ddn" = (
@@ -4337,7 +4351,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/spirals,
 /area/submap/event)
@@ -4458,7 +4473,7 @@
 /area/offworld/orbital/station/rust_core)
 "dnK" = (
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "dox" = (
@@ -4966,7 +4981,7 @@
 /obj/structure/cable/green{
 	icon_state = "6-9"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "dKk" = (
@@ -5277,7 +5292,8 @@
 /obj/machinery/door/airlock/angled_bay/hatch,
 /obj/machinery/door/firedoor/glass,
 /obj/effect/mobblocker{
-	dir = 1
+	dir = 1;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -5482,7 +5498,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -5669,7 +5685,7 @@
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "eda" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
 "edB" = (
@@ -5685,7 +5701,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -5731,7 +5748,7 @@
 	dir = 4
 	},
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "efI" = (
@@ -5797,7 +5814,7 @@
 	dir = 9
 	},
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "eiJ" = (
@@ -5817,7 +5834,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -5831,8 +5849,8 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "enV" = (
@@ -5933,7 +5951,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "eqi" = (
@@ -5942,7 +5962,7 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "eqK" = (
@@ -6000,7 +6020,8 @@
 	},
 /obj/effect/floorbreak,
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -6012,7 +6033,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "esW" = (
@@ -6102,7 +6123,8 @@
 	},
 /obj/machinery/hologram/holopad,
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
@@ -6533,7 +6555,8 @@
 /area/submap/event)
 "eHy" = (
 /obj/effect/mobblocker{
-	dir = 9
+	dir = 9;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -6583,7 +6606,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 6
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "eIT" = (
@@ -6701,7 +6724,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "eMY" = (
@@ -6758,7 +6781,7 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "ePX" = (
@@ -6828,7 +6851,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "eRY" = (
@@ -7070,7 +7093,6 @@
 	name = "Phoronics Break Room";
 	req_one_access = list(1,5,19,24,40)
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "fcj" = (
@@ -7096,7 +7118,7 @@
 /turf/simulated/floor/airless,
 /area/ai_sat/atmos)
 "fdc" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "fdl" = (
@@ -7255,7 +7277,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "fjS" = (
@@ -7632,7 +7656,7 @@
 	pixel_y = -32;
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/kafel_full,
 /area/offworld/orbital/phoronics/pressure_release)
 "fvp" = (
@@ -7750,7 +7774,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "fDy" = (
@@ -7779,7 +7803,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/lower_medical_treatment)
 "fEo" = (
@@ -8129,7 +8153,7 @@
 "fTr" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/black/bordercorner,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "fTx" = (
@@ -8143,7 +8167,7 @@
 /area/offworld/orbital/station/beam_emitter)
 "fTZ" = (
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "fUe" = (
@@ -8207,7 +8231,8 @@
 /area/offworld/orbital/station/halls/lower/fore)
 "fWn" = (
 /obj/effect/mobblocker{
-	dir = 1
+	dir = 1;
+	alpha = 1
 	},
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8297,14 +8322,6 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
-"gbU" = (
-/obj/machinery/door/airlock/angled_bay/external/red,
-/obj/structure/fans/hardlight/colorable/abductor,
-/obj/machinery/door/firedoor/glass,
-/obj/effect/mobblocker,
-/obj/effect/auto_roof,
-/turf/simulated/floor/reinforced,
-/area/submap/event)
 "gcP" = (
 /turf/simulated/floor/reinforced/airmix,
 /area/offworld/orbital/station/atmos_primary)
@@ -8423,7 +8440,7 @@
 	},
 /obj/machinery/light,
 /obj/effect/floor_decal/corner/black,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "gfO" = (
@@ -8487,7 +8504,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "ggx" = (
@@ -8607,7 +8626,7 @@
 /area/offworld/orbital/station/beam_emitter)
 "gln" = (
 /obj/machinery/atmospherics/pipe/simple/visible/purple,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/soldier/ranged/rifle,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
@@ -8630,7 +8649,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "gmn" = (
@@ -8742,7 +8761,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -8767,7 +8787,7 @@
 	icon_state = "pipe-c";
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "goS" = (
@@ -8881,7 +8901,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "gus" = (
@@ -8896,7 +8918,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "gvu" = (
@@ -9314,7 +9336,7 @@
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/aft)
 "gLl" = (
-/obj/structure/trash_pile,
+/obj/structure/trash_pile/disable_mouse_spawn,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/starboard)
 "gLm" = (
@@ -9377,7 +9399,8 @@
 	dir = 4
 	},
 /obj/effect/mobblocker{
-	dir = 1
+	dir = 1;
+	alpha = 1
 	},
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -9501,7 +9524,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "gVe" = (
@@ -9640,7 +9663,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "hdh" = (
@@ -9665,7 +9688,7 @@
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "hdp" = (
@@ -9759,8 +9782,10 @@
 	dir = 4
 	},
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/mobblocker,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "hfs" = (
@@ -9866,7 +9891,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "hhY" = (
@@ -9879,7 +9904,7 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "hir" = (
@@ -9982,7 +10007,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "hmE" = (
@@ -10498,7 +10523,7 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "hEX" = (
-/obj/structure/trash_pile,
+/obj/structure/trash_pile/disable_mouse_spawn,
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/starboard)
 "hFc" = (
@@ -10508,7 +10533,7 @@
 /obj/effect/floor_decal/corner/purple/border{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -10596,7 +10621,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -10606,7 +10632,7 @@
 	pixel_x = -23;
 	pixel_y = -27
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "hHR" = (
@@ -10663,7 +10689,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "hJY" = (
@@ -10696,7 +10722,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "hMG" = (
@@ -10925,7 +10951,7 @@
 "hWC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/kafel_full,
 /area/offworld/orbital/phoronics/pressure_release)
 "hWH" = (
@@ -11026,7 +11052,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "iaR" = (
@@ -11053,7 +11079,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "icc" = (
@@ -11172,7 +11200,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
@@ -11294,7 +11323,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "ijU" = (
@@ -11345,7 +11374,8 @@
 	dir = 4
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -11409,7 +11439,7 @@
 	icon_state = "1-2"
 	},
 /obj/effect/catwalk_plated,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "inj" = (
@@ -11900,7 +11930,8 @@
 	pixel_y = 26
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
@@ -12126,7 +12157,6 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "iTO" = (
@@ -12272,7 +12302,7 @@
 	dir = 1
 	},
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "jap" = (
@@ -12473,7 +12503,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "jfX" = (
@@ -12510,7 +12542,8 @@
 	dir = 4
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -12594,7 +12627,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "jiy" = (
@@ -12629,7 +12662,7 @@
 "jiO" = (
 /obj/machinery/chemical_dispenser/full,
 /obj/structure/table/standard,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/monotile,
 /area/offworld/orbital/xenoarcheology)
 "jiR" = (
@@ -12879,7 +12912,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
@@ -12993,7 +13027,7 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "jsh" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "jsu" = (
@@ -13030,7 +13064,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/brown/border,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "jvi" = (
@@ -13045,7 +13079,8 @@
 	dir = 8
 	},
 /obj/effect/mobblocker{
-	dir = 1
+	dir = 1;
+	alpha = 1
 	},
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -13467,7 +13502,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "jQe" = (
@@ -13550,7 +13585,7 @@
 /obj/effect/floor_decal/corner/purple/bordercorner{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "jSh" = (
@@ -13654,7 +13689,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/junction,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "jWJ" = (
@@ -13736,7 +13771,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
@@ -13841,7 +13877,7 @@
 /area/offworld/orbital/station/beam_emitter)
 "kcA" = (
 /mob/living/simple_mob/vore/blackhole/taur/soldier/melee,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "kdk" = (
@@ -13870,7 +13906,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-5"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/lower_medical_treatment)
 "ken" = (
@@ -13954,7 +13990,8 @@
 	icon_state = "4-8"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
@@ -14112,7 +14149,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/kafel_full,
 /area/offworld/orbital/phoronics/pressure_release)
 "kmz" = (
@@ -14156,11 +14193,6 @@
 /obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
-"kmS" = (
-/mob/living/simple_mob/vore/alienanimals/jil,
-/obj/effect/floorbreak,
-/turf/simulated/floor/wood/alt/broken,
-/area/maintenance/orbital/lower/starboard)
 "knD" = (
 /obj/structure/catwalk,
 /obj/structure/cable/yellow{
@@ -14301,11 +14333,10 @@
 /obj/effect/floor_decal/corner/black/border{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "ksC" = (
-/mob/living/simple_mob/vore/alienanimals/jil,
 /obj/machinery/light/small{
 	dir = 8
 	},
@@ -14502,7 +14533,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
 "kAv" = (
@@ -14565,7 +14596,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "kBT" = (
@@ -14595,7 +14626,7 @@
 /area/submap/event)
 "kCC" = (
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
@@ -14702,7 +14733,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "kGC" = (
@@ -14740,7 +14771,7 @@
 /area/offworld/orbital/station/solar_control)
 "kIf" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/blue,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "kJh" = (
@@ -14944,11 +14975,6 @@
 /obj/effect/auto_roof,
 /turf/simulated/floor/airless,
 /area/submap/event)
-"kRK" = (
-/mob/living/simple_mob/vore/alienanimals/jil,
-/obj/random/junk,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/starboard)
 "kRP" = (
 /turf/simulated/wall,
 /area/offworld/orbital/station/lower_medical_treatment)
@@ -15050,7 +15076,7 @@
 /turf/simulated/wall/r_wall,
 /area/offworld/orbital/station/access_shaft/lower)
 "kVF" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "kVL" = (
@@ -15372,7 +15398,8 @@
 	dir = 5
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/central)
@@ -15410,7 +15437,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/blue{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "lmm" = (
@@ -15443,7 +15470,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "lnf" = (
@@ -15467,7 +15494,7 @@
 /area/offworld/orbital/station/telecomms)
 "lnF" = (
 /obj/machinery/atmospherics/pipe/manifold4w/visible/red,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "lnT" = (
@@ -15536,7 +15563,7 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_tool_storage)
 "lpq" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "lqq" = (
@@ -15588,7 +15615,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
@@ -15674,7 +15702,8 @@
 	name = "Armory"
 	},
 /obj/effect/mobblocker{
-	dir = 1
+	dir = 1;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -16303,7 +16332,7 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "lTf" = (
@@ -16401,7 +16430,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "lWY" = (
@@ -16438,7 +16467,7 @@
 /area/offworld/orbital/station/lower_medical_treatment)
 "lXw" = (
 /mob/living/simple_mob/vore/blackhole/grotesque,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "lYq" = (
@@ -16501,7 +16530,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/spirals,
 /area/submap/event)
@@ -16656,7 +16686,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -16752,7 +16782,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "mkC" = (
@@ -16785,7 +16815,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
@@ -16909,7 +16940,7 @@
 /area/offworld/orbital/station/access_shaft/lower)
 "mqb" = (
 /obj/random/trash,
-/obj/structure/trash_pile,
+/obj/structure/trash_pile/disable_mouse_spawn,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/starboard)
 "mqy" = (
@@ -16968,7 +16999,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
@@ -17053,7 +17085,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "mtW" = (
@@ -17064,7 +17096,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "muF" = (
@@ -17109,7 +17143,7 @@
 	icon_state = "pipe-c"
 	},
 /obj/item/radio/beacon,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/atmos_primary)
 "mvN" = (
@@ -17257,7 +17291,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "mAw" = (
@@ -17385,7 +17421,8 @@
 	dir = 4
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/central)
@@ -17410,7 +17447,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
@@ -17625,7 +17663,6 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "mQJ" = (
@@ -18015,7 +18052,8 @@
 	id = "bhdreadnought_doors"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -18095,7 +18133,7 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 6
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "njZ" = (
@@ -18277,7 +18315,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
@@ -18585,7 +18624,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "nCP" = (
@@ -18825,9 +18866,10 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 6
+	dir = 6;
+	alpha = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "nLB" = (
@@ -18953,7 +18995,7 @@
 /obj/structure/cable/green{
 	icon_state = "5-10"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "nQd" = (
@@ -19131,8 +19173,8 @@
 /turf/space,
 /area/submap/event)
 "nXI" = (
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "nXP" = (
@@ -19472,14 +19514,14 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "oon" = (
 /obj/machinery/atmospherics/binary/passive_gate/on,
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "ooo" = (
@@ -19572,7 +19614,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
@@ -20131,7 +20174,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/purple/border,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "oGP" = (
@@ -20309,7 +20352,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/smg_shield,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
@@ -20470,7 +20513,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/item/geiger/wall/south,
 /obj/effect/landmark/redspaceexit,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "oWK" = (
@@ -20481,7 +20524,6 @@
 /obj/machinery/door/airlock/glass_engineering{
 	req_one_access = null
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "oWY" = (
@@ -20551,7 +20593,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /mob/living/simple_mob/vore/blackhole/taur/soldier/melee,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "paq" = (
@@ -20795,7 +20837,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "pmM" = (
@@ -20914,7 +20956,7 @@
 	dir = 1
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "prH" = (
@@ -20927,7 +20969,7 @@
 /obj/effect/floor_decal/industrial/caution{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "psi" = (
@@ -21132,7 +21174,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-6"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/rust_entry)
 "pBT" = (
@@ -21142,7 +21184,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "pCf" = (
@@ -21221,7 +21263,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "pGc" = (
@@ -21273,7 +21315,7 @@
 	dir = 8
 	},
 /obj/machinery/meter,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "pGR" = (
@@ -21478,7 +21520,7 @@
 /obj/structure/cable/cyan{
 	icon_state = "2-5"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "pPK" = (
@@ -21499,7 +21541,7 @@
 "pQt" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "pRb" = (
@@ -21536,7 +21578,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "pUt" = (
@@ -21772,7 +21816,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "qbl" = (
@@ -21819,7 +21863,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "qdu" = (
@@ -21907,7 +21951,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "qhw" = (
@@ -21974,7 +22018,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "qkC" = (
@@ -21991,7 +22035,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "qkZ" = (
@@ -22078,7 +22122,7 @@
 	dir = 4
 	},
 /mob/living/simple_mob/mechanical/mecha/combat/durand/blackhole,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "qpu" = (
@@ -22089,7 +22133,7 @@
 	dir = 6
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "qqi" = (
@@ -22214,7 +22258,8 @@
 /area/offworld/orbital/station/beam_emitter)
 "qwS" = (
 /obj/effect/mobblocker{
-	dir = 5
+	dir = 5;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -22328,7 +22373,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
@@ -22460,7 +22506,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "qGZ" = (
@@ -22838,7 +22884,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -22921,7 +22967,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/brown/border,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "qWY" = (
@@ -22969,7 +23015,7 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /mob/living/simple_mob/vore/blackhole/grotesque,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "qYR" = (
@@ -23053,7 +23099,6 @@
 "qZA" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/maintenance/engi,
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/starboard)
 "qZN" = (
@@ -23103,7 +23148,7 @@
 /area/offworld/orbital/station/halls/lower/central)
 "rbn" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
 "rbx" = (
@@ -23122,7 +23167,7 @@
 /obj/effect/floor_decal/industrial/warning,
 /obj/item/tool/wrench/pipe,
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "rbY" = (
@@ -23607,7 +23652,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -23633,7 +23679,8 @@
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/structure/barricade/sandbag,
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -23700,7 +23747,9 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -23826,7 +23875,7 @@
 /area/submap/event)
 "rBD" = (
 /mob/living/simple_mob/vore/blackhole/grotesque,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "rCj" = (
@@ -23976,7 +24025,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 9
+	dir = 9;
+	alpha = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
@@ -24115,7 +24165,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
@@ -24204,7 +24255,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
@@ -24456,7 +24508,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "rTS" = (
@@ -24537,7 +24591,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -24803,7 +24858,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/hatch,
 /obj/effect/mobblocker{
-	dir = 1
+	dir = 1;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -24860,7 +24916,6 @@
 	name = "Xenoarcheology";
 	req_one_access = list(1,5,19,48)
 	},
-/obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/xenoarcheology)
 "siN" = (
@@ -25178,7 +25233,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "sut" = (
@@ -25416,7 +25471,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "sAF" = (
@@ -25481,7 +25536,7 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "sCG" = (
@@ -25499,7 +25554,9 @@
 "sCJ" = (
 /obj/structure/fans/hardlight/colorable/abductor,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /obj/machinery/door/airlock/angled_bay/external/red{
 	dir = 4
 	},
@@ -25525,7 +25582,7 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "sEQ" = (
@@ -25735,7 +25792,7 @@
 /obj/structure/sign/secure_eshui_facility{
 	pixel_x = -32
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "sMh" = (
@@ -25809,7 +25866,7 @@
 /obj/structure/sink{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/kafel_full,
 /area/offworld/orbital/phoronics/pressure_release)
 "sOl" = (
@@ -26213,7 +26270,7 @@
 	dir = 4
 	},
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "thJ" = (
@@ -26236,7 +26293,7 @@
 	dir = 1
 	},
 /mob/living/simple_mob/vore/blackhole/grotesque,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "tip" = (
@@ -26291,7 +26348,7 @@
 "tkK" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "tkN" = (
@@ -26381,7 +26438,7 @@
 	dir = 4
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/pistols,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/gas_storage)
@@ -26525,7 +26582,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
 "txA" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/monotile,
 /area/offworld/orbital/xenoarcheology)
 "txH" = (
@@ -26576,7 +26633,7 @@
 	dir = 5
 	},
 /obj/machinery/meter,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/burn_chamber)
 "tza" = (
@@ -26666,7 +26723,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "tBQ" = (
@@ -26774,7 +26831,8 @@
 	},
 /obj/structure/barricade/sandbag,
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -26841,7 +26899,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "tHe" = (
@@ -27201,7 +27259,7 @@
 /area/submap/event)
 "tXg" = (
 /obj/effect/floor_decal/spline/plain,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "tXn" = (
@@ -27469,7 +27527,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "uhw" = (
@@ -27507,7 +27567,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
 "uiZ" = (
@@ -27626,10 +27686,6 @@
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/lightning,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
-"umf" = (
-/mob/living/simple_mob/vore/alienanimals/jil,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/starboard)
 "umJ" = (
 /obj/structure/bed/double/padded,
 /obj/item/bedsheet/purpledouble,
@@ -27678,7 +27734,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -27971,7 +28028,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "uEz" = (
@@ -28010,7 +28067,7 @@
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "uGN" = (
-/obj/structure/trash_pile,
+/obj/structure/trash_pile/disable_mouse_spawn,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "uGR" = (
@@ -28037,7 +28094,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "uJh" = (
@@ -28053,12 +28110,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "uJp" = (
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "uJJ" = (
@@ -28184,7 +28241,7 @@
 /obj/effect/floor_decal/corner/black/border{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "uOB" = (
@@ -28327,7 +28384,8 @@
 /area/offworld/orbital/station/rust_control)
 "uUi" = (
 /obj/effect/mobblocker{
-	dir = 6
+	dir = 6;
+	alpha = 1
 	},
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -28527,7 +28585,7 @@
 	},
 /obj/effect/floor_decal/industrial/outline/blue,
 /obj/structure/disposalpipe/segment,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/monotile,
 /area/offworld/orbital/xenoarcheology)
 "vfm" = (
@@ -28752,7 +28810,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "vqm" = (
@@ -29017,7 +29075,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -29028,7 +29087,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "vCn" = (
@@ -29065,7 +29124,7 @@
 /obj/structure/cable/green{
 	icon_state = "6-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/breakroom)
 "vEo" = (
@@ -29234,7 +29293,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "vMu" = (
@@ -29251,7 +29312,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
@@ -29363,7 +29425,7 @@
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "vSx" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "vSC" = (
@@ -29377,7 +29439,7 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "vTj" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/backup_power)
 "vUk" = (
@@ -29502,7 +29564,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "vXy" = (
@@ -29599,10 +29663,6 @@
 /obj/machinery/floodlight,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
-"wbX" = (
-/mob/living/simple_mob/vore/alienanimals/jil,
-/turf/simulated/floor/wood/alt/broken,
-/area/maintenance/orbital/lower/starboard)
 "wbZ" = (
 /obj/structure/railing/overhang/grey{
 	dir = 1
@@ -29651,7 +29711,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "wep" = (
@@ -29667,7 +29727,9 @@
 /obj/item/material/barbedwire/plastic/active{
 	default_material = "durasteel"
 	},
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "weA" = (
@@ -29704,7 +29766,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
@@ -29753,7 +29815,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "whB" = (
@@ -29782,7 +29844,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "wix" = (
@@ -29814,7 +29876,7 @@
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "wla" = (
-/obj/structure/trash_pile,
+/obj/structure/trash_pile/disable_mouse_spawn,
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/aft)
 "wlf" = (
@@ -29870,7 +29932,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/aux{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
@@ -30106,7 +30168,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "wxR" = (
@@ -30395,7 +30457,7 @@
 	dir = 1
 	},
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "wKu" = (
@@ -30719,7 +30781,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-9"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/grotesque,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
@@ -30763,7 +30825,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "wWF" = (
@@ -30853,8 +30915,8 @@
 /obj/machinery/light/floortube{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "xaF" = (
@@ -31175,7 +31237,7 @@
 /area/submap/event)
 "xlm" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/lower_medical_treatment)
 "xly" = (
@@ -31278,7 +31340,7 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/breakroom)
 "xnI" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "xnM" = (
@@ -31428,7 +31490,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "xsO" = (
@@ -31460,13 +31522,9 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
-"xsU" = (
-/obj/structure/trash_pile,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
 "xtf" = (
 /obj/structure/closet/emcloset,
 /turf/simulated/floor/blackhole,
@@ -31826,7 +31884,7 @@
 /area/offworld/orbital/station/access_shaft/lower)
 "xKk" = (
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "xKq" = (
@@ -31911,7 +31969,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "xMB" = (
@@ -31923,7 +31981,7 @@
 	dir = 8
 	},
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "xMK" = (
@@ -31959,7 +32017,8 @@
 	default_material = "durasteel"
 	},
 /obj/effect/mobblocker{
-	dir = 4
+	dir = 4;
+	alpha = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology)
@@ -32081,7 +32140,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 6
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "xUd" = (
@@ -32162,7 +32221,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "xVW" = (
@@ -32197,7 +32256,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/south_power_airlock)
 "xWv" = (
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /mob/living/simple_mob/vore/blackhole/conscript,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
@@ -32253,7 +32312,8 @@
 	shot_delay = 5
 	},
 /obj/effect/mobblocker{
-	dir = 1
+	dir = 1;
+	alpha = 1
 	},
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -32431,7 +32491,7 @@
 	icon_state = "1-2"
 	},
 /obj/effect/floor_decal/industrial/rad_floor/yellow,
-/obj/effect/decal/cleanable/blood/old,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "ydF" = (
@@ -32562,7 +32622,9 @@
 	dir = 8
 	},
 /obj/structure/barricade/sandbag,
-/obj/effect/mobblocker,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "yiJ" = (
@@ -51858,7 +51920,7 @@ hgG
 hgG
 hgG
 hgG
-xFO
+aac
 lCv
 bjc
 hgG
@@ -53953,8 +54015,8 @@ aNA
 cDT
 aNA
 aNA
-xsU
-xsU
+heH
+heH
 aNA
 aNA
 icc
@@ -54268,8 +54330,8 @@ aNA
 lnT
 lnT
 aNA
-xsU
-xsU
+heH
+heH
 aNA
 aNA
 cDT
@@ -54481,15 +54543,15 @@ lxd
 lxd
 lxd
 gYD
-umf
+hWt
 hWt
 dJT
 gwK
 ufO
 dsZ
-kRK
+dJT
 gwK
-umf
+hWt
 gYD
 dKS
 waX
@@ -54645,9 +54707,9 @@ lxd
 gYD
 ufO
 dsZ
-kmS
+gwK
 mrK
-wbX
+ufO
 ufO
 dsZ
 ufO
@@ -64230,7 +64292,7 @@ vlq
 vlq
 vlq
 vlq
-gbU
+mmn
 tqp
 yiY
 pWk
@@ -64245,7 +64307,7 @@ odJ
 pWk
 yiY
 tqp
-gbU
+mmn
 vlq
 vlq
 vlq
@@ -85199,7 +85261,7 @@ vlq
 vlq
 vlq
 vlq
-gbU
+mmn
 tqp
 yiY
 pWk
@@ -85214,7 +85276,7 @@ odJ
 pWk
 yiY
 tqp
-gbU
+mmn
 vlq
 vlq
 vlq
