@@ -7045,6 +7045,7 @@
 /area/submap/event)
 "btC" = (
 /obj/machinery/hologram/holopad,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "btK" = (
@@ -8475,6 +8476,7 @@
 	dir = 6
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "cHX" = (
@@ -9670,6 +9672,7 @@
 /area/offworld/orbital/station/halls/stairs_upper)
 "dIn" = (
 /obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "dIp" = (
@@ -19033,12 +19036,11 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "mlE" = (
-/obj/machinery/computer/teleporter{
-	dir = 2;
-	pixel_y = 3
-	},
 /obj/effect/floor_decal/corner/white/full{
 	dir = 1
+	},
+/obj/structure/salvageable/console{
+	pixel_y = 3
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
@@ -19263,7 +19265,7 @@
 /area/offworld/orbital/exterior/engine_core_starboard)
 "mxf" = (
 /obj/machinery/teleport/hub,
-/obj/effect/map_effect/event_explosions/start_explosion/small,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/offworld/orbital/station/teleport)
 "myg" = (
@@ -21540,7 +21542,7 @@
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_starboard)
 "oFi" = (
-/obj/machinery/teleport/station,
+/obj/structure/salvageable/server,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/offworld/orbital/station/teleport)
 "oGi" = (
@@ -29930,6 +29932,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-4"
 	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "vTT" = (
@@ -32431,6 +32434,7 @@
 	dir = 8
 	},
 /obj/item/geiger/wall/north,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "ydx" = (
