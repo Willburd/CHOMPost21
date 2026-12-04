@@ -8111,7 +8111,6 @@
 /obj/structure/table/gamblingtable,
 /obj/effect/floor_decal/spline/plain,
 /obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/offworld/orbital/station/bar)
 "csu" = (
@@ -11772,7 +11771,6 @@
 	},
 /obj/structure/barricade/sandbag,
 /obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/offworld/orbital/station/bar)
 "fHG" = (
@@ -12582,11 +12580,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/ai)
-"gAr" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
-/turf/simulated/floor/wood,
-/area/offworld/orbital/station/bar)
 "gAL" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -16385,7 +16378,6 @@
 "keR" = (
 /obj/structure/disposalpipe/segment,
 /obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "kfe" = (
@@ -16440,7 +16432,6 @@
 /obj/effect/floor_decal/corner/brown/bordercorner{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor,
 /area/offworld/orbital/station/dockingarm)
@@ -20999,7 +20990,6 @@
 	},
 /obj/structure/barricade/sandbag,
 /obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor,
 /area/offworld/orbital/station/halls/aft)
 "obM" = (
@@ -22177,7 +22167,6 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "pkQ" = (
@@ -22379,7 +22368,6 @@
 /area/offworld/orbital/exterior)
 "pwN" = (
 /obj/effect/floorbreak,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor,
 /area/offworld/orbital/station/bar)
@@ -24093,7 +24081,6 @@
 "qWG" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
@@ -27074,7 +27061,6 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "tzE" = (
@@ -27827,7 +27813,6 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 9
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/carpet,
 /area/offworld/orbital/station/bar)
@@ -30421,7 +30406,6 @@
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor,
 /area/offworld/orbital/station/bar)
 "wuU" = (
@@ -30827,7 +30811,6 @@
 	req_one_access = list(1,5,10,24,29,40)
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/destroy_airlock/always_breaks,
 /turf/simulated/floor/tiled/milspec,
@@ -50620,7 +50603,7 @@ kSl
 cqW
 abt
 abt
-gAr
+ioV
 ioV
 mNL
 wlo
