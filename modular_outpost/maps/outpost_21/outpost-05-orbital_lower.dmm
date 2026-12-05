@@ -30,7 +30,9 @@
 /turf/simulated/floor/airless,
 /area/submap/event)
 "aaf" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/big,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -43,7 +45,9 @@
 /turf/simulated/floor,
 /area/submap/event)
 "aah" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/small,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
@@ -76,7 +80,9 @@
 /obj/machinery/atmospherics/unary/engine/bigger{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -84,7 +90,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 9
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/small,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
@@ -93,13 +101,17 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/small,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
 "aao" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -107,7 +119,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 10
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/small,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
@@ -116,7 +130,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
@@ -131,12 +147,16 @@
 /turf/simulated/floor/airless,
 /area/submap/event)
 "aat" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
 "aau" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -160,7 +180,9 @@
 /obj/machinery/atmospherics/unary/engine/bigger{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
@@ -169,7 +191,9 @@
 /obj/machinery/atmospherics/unary/engine/bigger{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -183,18 +207,24 @@
 /obj/effect/floor_decal/industrial/warning/color{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "aaB" = (
 /obj/effect/floor_decal/industrial/warning/color/tile/red,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "aaC" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
@@ -280,7 +310,9 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "aaN" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/big,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
@@ -497,17 +529,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
-"abh" = (
-/obj/machinery/door/airlock/angled_bay/external/red,
-/obj/structure/fans/hardlight/colorable/abductor,
-/obj/machinery/door/firedoor/glass,
-/obj/effect/mobblocker{
-	alpha = 1
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/reinforced,
-/area/submap/event)
 "abi" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
@@ -515,14 +536,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/central)
-"abj" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
-	dir = 5
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "abk" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -642,7 +655,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 9
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -699,7 +714,9 @@
 	faction = "blackhole";
 	shot_delay = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -730,6 +747,129 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"abJ" = (
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"abK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 5
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"abL" = (
+/obj/structure/hull_corner,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/turf/space,
+/area/submap/event)
+"abM" = (
+/obj/structure/window/reinforced/survival_pod,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 1
+	},
+/obj/structure/grille/bay,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"abN" = (
+/obj/structure/window/reinforced/survival_pod,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 4
+	},
+/obj/structure/window/reinforced/survival_pod{
+	dir = 1
+	},
+/obj/structure/grille/bay,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"abO" = (
+/obj/machinery/atmospherics/binary/pump/high_power/on{
+	target_pressure = 15000;
+	name = "engine fuel pump";
+	dir = 1
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"abP" = (
+/obj/structure/hull_corner,
+/obj/effect/floor_decal/industrial/warning/color/tile/red,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/turf/simulated/floor/airless,
+/area/submap/event)
+"abQ" = (
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "autosleever"
+	},
+/obj/structure/ship_munition/disperser_charge/explosive,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"abR" = (
+/obj/machinery/conveyor{
+	dir = 8
+	},
+/obj/structure/ship_munition/disperser_charge/explosive,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"abS" = (
+/obj/structure/railing/overhang/grey{
+	dir = 4
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/blackhole,
+/area/submap/event)
+"abT" = (
+/obj/structure/railing/overhang/grey{
+	dir = 8
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/blackhole,
+/area/submap/event)
+"abU" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
 "abV" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 8
@@ -738,6 +878,243 @@
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
+"abW" = (
+/obj/structure/shuttle/engine/heater{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 5
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/wall/plastihull,
+/area/submap/event)
+"abX" = (
+/obj/machinery/atmospherics/unary/engine/biggest{
+	dir = 8
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/airless,
+/area/submap/event)
+"abY" = (
+/obj/machinery/disperser/front{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/warning/color/tile/red,
+/obj/effect/floor_decal/industrial/warning/color{
+	dir = 4
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/turf/simulated/floor/airless,
+/area/submap/event)
+"abZ" = (
+/obj/machinery/disperser/middle{
+	dir = 8
+	},
+/obj/structure/window/reinforced/survival_pod{
+	dir = 8
+	},
+/obj/structure/window/reinforced/survival_pod{
+	dir = 5
+	},
+/obj/structure/window/reinforced/survival_pod{
+	dir = 6
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/airless,
+/area/submap/event)
+"aca" = (
+/obj/machinery/disperser/back{
+	dir = 8
+	},
+/obj/structure/ship_munition/disperser_charge/emp,
+/obj/structure/railing/overhang/grey{
+	dir = 4
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"acb" = (
+/obj/item/modular_computer/console{
+	dir = 4
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event)
+"acc" = (
+/obj/structure/bed/chair/bay/chair/padded/purple{
+	dir = 8
+	},
+/mob/living/simple_mob/vore/blackhole/acolyte/ranged/shotgun,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event)
+"acd" = (
+/obj/structure/railing/overhang/grey{
+	dir = 1
+	},
+/obj/structure/railing/overhang/grey,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event)
+"ace" = (
+/mob/living/simple_mob/vore/blackhole/templar/melee/hammer,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event)
+"acf" = (
+/obj/machinery/door/airlock/angled_bay/standard/glass{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/submap/event)
+"acg" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 6
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"ach" = (
+/obj/structure/shuttle/engine/heater{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/yellow,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/wall/plastihull,
+/area/submap/event)
+"aci" = (
+/obj/structure/hull_corner{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/warning/color/tile/red,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/turf/simulated/floor/airless,
+/area/submap/event)
+"acj" = (
+/obj/machinery/conveyor{
+	dir = 8
+	},
+/obj/structure/ship_munition/disperser_charge/emp,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"ack" = (
+/obj/machinery/conveyor{
+	dir = 8
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/reinforced,
+/area/submap/event)
+"acl" = (
+/obj/structure/shuttle/engine/heater{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
+	dir = 6
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/wall/plastihull,
+/area/submap/event)
+"acm" = (
+/obj/structure/hull_corner{
+	dir = 4
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/turf/space,
+/area/submap/event)
+"acn" = (
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/structure/fuel_port{
+	dir = 4;
+	pixel_x = 26
+	},
+/obj/effect/map_effect/event_explosions/chain_reaction/small,
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"aco" = (
+/mob/living/simple_mob/vore/blackhole/ranged/conscript/shotgun,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"acp" = (
+/obj/machinery/power/port_gen/pacman/super/potato{
+	power_gen = 200000;
+	power_output = 4;
+	sheets = 50;
+	active = 1
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor,
+/area/submap/event)
+"acq" = (
+/obj/machinery/shipsensors{
+	dir = 8
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/turf/simulated/floor/airless,
+/area/submap/event)
 "acE" = (
 /obj/structure/sign/warning/bomb_range,
 /turf/simulated/wall/r_wall,
@@ -879,7 +1256,9 @@
 /turf/simulated/floor/blackhole/spirals,
 /area/submap/event)
 "aiE" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced/phoron,
 /area/submap/event)
@@ -923,7 +1302,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 9
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 4
 	},
@@ -954,7 +1335,9 @@
 /area/offworld/orbital/station/lower_medical_treatment)
 "alr" = (
 /obj/structure/bed/chair/bay/comfy/purple,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/shotgun,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/spirals,
@@ -1187,7 +1570,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -1367,7 +1752,9 @@
 /obj/machinery/light/small{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -1438,7 +1825,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -1449,7 +1838,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -1739,18 +2130,6 @@
 /obj/random/junk,
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/starboard)
-"aOa" = (
-/obj/machinery/disperser/back{
-	dir = 8
-	},
-/obj/structure/ship_munition/disperser_charge/emp,
-/obj/structure/railing/overhang/grey{
-	dir = 4
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/reinforced,
-/area/submap/event)
 "aOC" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 10
@@ -1779,7 +2158,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 6
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -1853,7 +2234,9 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -1882,7 +2265,9 @@
 /obj/machinery/door/window/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -1922,7 +2307,9 @@
 	icon_state = "pipe-c"
 	},
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -1992,16 +2379,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_tool_storage)
-"bbZ" = (
-/obj/effect/auto_roof,
-/obj/structure/fuel_port{
-	dir = 4;
-	pixel_x = 26
-	},
-/obj/effect/map_effect/event_explosions/chain_reaction/small,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "bcj" = (
 /obj/structure/bed/chair/bay/shuttle{
 	dir = 4
@@ -2139,7 +2516,9 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/yellow,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -2537,7 +2916,9 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -2692,7 +3073,9 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -2922,7 +3305,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -2942,7 +3327,9 @@
 /obj/effect/floor_decal/industrial/warning/color{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/airless,
 /area/submap/event)
 "bMY" = (
@@ -3059,7 +3446,9 @@
 /obj/structure/window/maintenance_panel{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -3138,7 +3527,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -3155,7 +3546,9 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -3231,7 +3624,9 @@
 	dir = 2;
 	icon_state = "pipe-c"
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -3329,7 +3724,9 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -3379,7 +3776,9 @@
 	dir = 4
 	},
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -3784,7 +4183,9 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -4026,16 +4427,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
-"czy" = (
-/obj/structure/window/reinforced/survival_pod,
-/obj/structure/window/reinforced/survival_pod{
-	dir = 1
-	},
-/obj/structure/grille/bay,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "czR" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -4286,7 +4677,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -4379,7 +4772,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -4460,7 +4855,9 @@
 /area/submap/event)
 "cSf" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/rifle,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -4773,7 +5170,9 @@
 	pixel_x = 26
 	},
 /obj/machinery/power/port_gen/pacman/super/potato,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -4788,14 +5187,6 @@
 /obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
-"dbh" = (
-/obj/structure/railing/overhang/grey{
-	dir = 8
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/blackhole,
-/area/submap/event)
 "dbk" = (
 /obj/effect/floor_decal/industrial/warning/color{
 	color = "#A663FF"
@@ -5107,7 +5498,9 @@
 	},
 /obj/structure/ship_munition/disperser_charge/emp,
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -5315,7 +5708,9 @@
 	dir = 8
 	},
 /obj/structure/window/reinforced/survival_pod,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -5361,7 +5756,9 @@
 /obj/machinery/atmospherics/unary/engine/biggest{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/airless,
 /area/submap/event)
 "dyE" = (
@@ -5380,7 +5777,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -5782,7 +6181,9 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -5893,7 +6294,9 @@
 /obj/effect/floor_decal/industrial/warning/color{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -6054,7 +6457,9 @@
 	dir = 4
 	},
 /obj/machinery/light,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -6160,7 +6565,9 @@
 /obj/effect/floor_decal/stairs/dark_stairs{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -6188,7 +6595,9 @@
 	dir = 2;
 	icon_state = "pipe-c"
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -6228,7 +6637,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -6303,7 +6714,9 @@
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -6343,7 +6756,9 @@
 /area/offworld/orbital/phoronics/burn_chamber)
 "ecV" = (
 /obj/structure/closet/emcloset,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -6451,7 +6866,9 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -6526,15 +6943,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
-"eoe" = (
-/obj/structure/shuttle/engine/heater{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/manifold4w/hidden/yellow,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/wall/plastihull,
-/area/submap/event)
 "eop" = (
 /obj/random/flashlight,
 /turf/simulated/floor/plating,
@@ -6648,7 +7056,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -6697,7 +7107,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 10
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -7187,17 +7599,6 @@
 /obj/machinery/shield_diffuser,
 /turf/simulated/floor/airless,
 /area/offworld/orbital/phoronics/airlock)
-"eHm" = (
-/obj/machinery/atmospherics/binary/pump/high_power/on{
-	target_pressure = 15000;
-	name = "engine fuel pump";
-	dir = 1
-	},
-/obj/effect/auto_roof,
-/obj/effect/map_effect/event_explosions/chain_reaction/small,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "eHy" = (
 /obj/effect/mobblocker{
 	dir = 9;
@@ -7235,7 +7636,9 @@
 /area/offworld/orbital/station/beam_emitter)
 "eIv" = (
 /obj/structure/table/steel_reinforced,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
@@ -7327,7 +7730,9 @@
 	dir = 8
 	},
 /obj/item/modular_computer/console,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -7415,7 +7820,9 @@
 	pixel_y = -28;
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -7533,7 +7940,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 10
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 4
 	},
@@ -7609,13 +8018,17 @@
 "eUZ" = (
 /obj/machinery/door/airlock/angled_bay/standard/glass,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
 "eVp" = (
 /obj/structure/table/steel_reinforced,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 1
 	},
@@ -7632,7 +8045,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -7711,12 +8126,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled/kafel_full,
 /area/offworld/orbital/phoronics/pressure_release)
-"fbj" = (
-/mob/living/simple_mob/vore/blackhole/templar/melee/hammer,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/blackhole/grate,
-/area/submap/event)
 "fbk" = (
 /obj/structure/disposalpipe/segment{
 	icon_state = "pipe-c";
@@ -7762,7 +8171,9 @@
 	dir = 4
 	},
 /obj/structure/ship_munition/disperser_charge/emp,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8036,7 +8447,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -8124,7 +8537,9 @@
 /obj/effect/floor_decal/stairs/dark_stairs{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8145,7 +8560,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -8286,7 +8703,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -8388,7 +8807,9 @@
 	dir = 4
 	},
 /obj/structure/ship_munition/disperser_charge/explosive,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8399,7 +8820,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 10
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -8504,7 +8927,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8532,23 +8957,6 @@
 	},
 /turf/simulated/floor/reinforced/airless,
 /area/offworld/orbital/phoronics/burn_chamber)
-"fIX" = (
-/obj/machinery/disperser/middle{
-	dir = 8
-	},
-/obj/structure/window/reinforced/survival_pod{
-	dir = 8
-	},
-/obj/structure/window/reinforced/survival_pod{
-	dir = 5
-	},
-/obj/structure/window/reinforced/survival_pod{
-	dir = 6
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/airless,
-/area/submap/event)
 "fIZ" = (
 /obj/machinery/door/airlock/maintenance/engi,
 /obj/machinery/door/firedoor,
@@ -8624,7 +9032,9 @@
 /obj/effect/floor_decal/stairs/dark_stairs{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8706,17 +9116,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
-"fOQ" = (
-/obj/machinery/disperser/front{
-	dir = 8
-	},
-/obj/effect/floor_decal/industrial/warning/color/tile/red,
-/obj/effect/floor_decal/industrial/warning/color{
-	dir = 4
-	},
-/obj/effect/auto_roof,
-/turf/simulated/floor/airless,
-/area/submap/event)
 "fPq" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -8748,7 +9147,9 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8810,7 +9211,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8945,7 +9348,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -8967,7 +9372,9 @@
 	dir = 8
 	},
 /obj/structure/ship_munition/disperser_charge/explosive,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -9219,7 +9626,9 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -9264,7 +9673,9 @@
 /area/offworld/orbital/station/halls/lower/port)
 "gja" = (
 /obj/machinery/light,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -9444,7 +9855,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -9466,7 +9879,9 @@
 /obj/machinery/conveyor{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -9592,7 +10007,9 @@
 "gvu" = (
 /obj/machinery/door/airlock/angled_bay/hatch,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -9604,7 +10021,9 @@
 	dir = 1
 	},
 /obj/structure/ship_munition/disperser_charge/explosive,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -9636,7 +10055,9 @@
 	dir = 4
 	},
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -9896,7 +10317,9 @@
 	dir = 1
 	},
 /obj/structure/closet/emcloset,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -9929,7 +10352,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -9972,7 +10397,9 @@
 /obj/effect/floor_decal/stairs/dark_stairs{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -10221,7 +10648,9 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -10247,12 +10676,6 @@
 /obj/random/trash,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
-"gXb" = (
-/obj/structure/hull_corner,
-/obj/effect/floor_decal/industrial/warning/color/tile/red,
-/obj/effect/auto_roof,
-/turf/simulated/floor/airless,
-/area/submap/event)
 "gXd" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
@@ -10422,7 +10845,9 @@
 	dir = 1
 	},
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -10509,7 +10934,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -10777,7 +11204,9 @@
 /area/submap/event)
 "hqo" = (
 /obj/structure/table/rack/gun_rack/steel,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -11315,7 +11744,9 @@
 /obj/structure/window/phoronreinforced{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -11388,7 +11819,9 @@
 "hJR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow,
 /obj/item/modular_computer/console,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/structure/fuel_port{
 	dir = 4;
 	pixel_x = 26
@@ -11506,12 +11939,6 @@
 /obj/effect/floor_decal/corner/black,
 /turf/simulated/floor/tiled/steel,
 /area/offworld/orbital/phoronics/bomb_test_range)
-"hRN" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/yellow,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "hRY" = (
 /mob/living/simple_mob/mechanical/blackhole,
 /turf/simulated/floor/wood/alt,
@@ -11523,7 +11950,9 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -11683,7 +12112,9 @@
 /obj/machinery/shipsensors{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/airless,
 /area/submap/event)
 "hXW" = (
@@ -11764,7 +12195,9 @@
 /area/offworld/orbital/station/beam_emitter)
 "iaR" = (
 /obj/item/modular_computer/console,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -11845,7 +12278,9 @@
 	dir = 4
 	},
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -12002,7 +12437,9 @@
 /turf/simulated/floor,
 /area/submap/event)
 "iiT" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -12026,14 +12463,18 @@
 	dir = 4
 	},
 /obj/structure/closet/firecloset/full,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
 "ike" = (
 /obj/machinery/conveyor,
 /obj/structure/ship_munition/disperser_charge/emp,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -12143,14 +12584,6 @@
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
-"inj" = (
-/obj/item/modular_computer/console{
-	dir = 4
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/blackhole/grate,
-/area/submap/event)
 "iny" = (
 /obj/machinery/door/airlock/maintenance/int,
 /obj/effect/landmark/electrify_door/ten,
@@ -12212,14 +12645,6 @@
 	},
 /turf/space,
 /area/submap/event)
-"irQ" = (
-/obj/machinery/atmospherics/unary/engine/biggest{
-	dir = 8
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/airless,
-/area/submap/event)
 "isb" = (
 /obj/machinery/light/small{
 	dir = 1
@@ -12272,7 +12697,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -12407,7 +12834,9 @@
 /area/offworld/orbital/station/rust_core)
 "izM" = (
 /mob/living/simple_mob/vore/blackhole_obelisk,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -12466,7 +12895,9 @@
 	faction = "blackhole";
 	shot_delay = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/airless,
 /area/submap/event)
 "iCo" = (
@@ -12485,7 +12916,9 @@
 /obj/item/clothing/head/helmet/space/void/merc/blackhole,
 /obj/item/clothing/head/helmet/space/void/merc/blackhole,
 /obj/item/clothing/head/helmet/space/void/merc/blackhole,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -12545,7 +12978,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -13008,7 +13443,9 @@
 /obj/machinery/conveyor{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -13135,7 +13572,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -13210,7 +13649,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -13364,12 +13805,14 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/aux_equipment)
 "jjd" = (
-/obj/structure/railing/overhang/grey{
-	dir = 4
+/obj/machinery/atmospherics/pipe/tank/phoron/full{
+	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/blackhole,
+/turf/simulated/floor,
 /area/submap/event)
 "jjq" = (
 /obj/machinery/door/airlock/maintenance/int,
@@ -13778,7 +14221,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -13829,7 +14274,9 @@
 "jya" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/hatch,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -14022,7 +14469,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -14068,7 +14517,9 @@
 	dir = 8
 	},
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -14153,14 +14604,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
-"jKR" = (
-/obj/machinery/conveyor{
-	dir = 8
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/reinforced,
-/area/submap/event)
 "jLl" = (
 /obj/structure/hull_corner/long_horiz{
 	dir = 10
@@ -14224,7 +14667,9 @@
 /obj/structure/window/maintenance_panel{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -14334,7 +14779,9 @@
 "jTy" = (
 /obj/structure/railing/overhang/grey,
 /mob/living/simple_mob/vore/blackhole/ranged/conscript/smg,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -14501,7 +14948,9 @@
 /turf/simulated/floor/tiled/kafel_full,
 /area/offworld/orbital/xenoarcheology/blackhole)
 "jYV" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -14524,19 +14973,6 @@
 	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
-/area/submap/event)
-"kaI" = (
-/obj/structure/window/reinforced/survival_pod,
-/obj/structure/window/reinforced/survival_pod{
-	dir = 4
-	},
-/obj/structure/window/reinforced/survival_pod{
-	dir = 1
-	},
-/obj/structure/grille/bay,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
 /area/submap/event)
 "kaJ" = (
 /obj/effect/floor_decal/corner/brown{
@@ -14806,7 +15242,9 @@
 /obj/item/modular_computer/console{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/structure/fuel_port{
 	dir = 4;
 	pixel_x = 26
@@ -15335,7 +15773,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -15344,7 +15784,9 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -15603,7 +16045,9 @@
 	dir = 8
 	},
 /obj/structure/window/reinforced/survival_pod,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -15667,7 +16111,9 @@
 /obj/structure/extinguisher_cabinet{
 	pixel_y = 28
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -15706,7 +16152,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -15723,7 +16171,9 @@
 /obj/structure/extinguisher_cabinet{
 	pixel_y = 28
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/purple,
 /area/submap/event)
@@ -15738,7 +16188,9 @@
 /area/maintenance/orbital/lower/fore)
 "kTa" = (
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/lightning,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -15822,7 +16274,9 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -15929,7 +16383,9 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -16043,7 +16499,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -16080,7 +16538,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -16096,12 +16556,16 @@
 /obj/machinery/atmospherics/pipe/tank/phoron/full{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
 "lid" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/spirals,
 /area/submap/event)
@@ -16226,7 +16690,9 @@
 /obj/item/modular_computer/console{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -16279,11 +16745,6 @@
 	ignore_cavegen = 1
 	},
 /area/offworld/orbital/station/halls/stairs_lower)
-"low" = (
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/reinforced,
-/area/submap/event)
 "loE" = (
 /obj/machinery/atmospherics/binary/pump{
 	dir = 8;
@@ -16424,7 +16885,9 @@
 	dir = 8
 	},
 /obj/structure/ship_munition/disperser_charge/emp,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -16522,7 +16985,9 @@
 /obj/structure/prop/machine/bsb_on{
 	name = "stealth drive"
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -16597,7 +17062,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -16687,7 +17154,9 @@
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
 "lDI" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 4
 	},
@@ -16696,7 +17165,9 @@
 /area/submap/event)
 "lDP" = (
 /obj/machinery/light/floortube,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -16904,7 +17375,9 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -17020,7 +17493,9 @@
 /obj/item/modular_computer/console{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -17292,7 +17767,9 @@
 /area/submap/event)
 "mbh" = (
 /obj/structure/closet/firecloset/full,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -17570,17 +18047,6 @@
 /obj/machinery/hologram/holopad,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
-"mlU" = (
-/obj/structure/shuttle/engine/heater{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
-	dir = 6
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/wall/plastihull,
-/area/submap/event)
 "mmn" = (
 /obj/machinery/door/airlock/angled_bay/external/red,
 /obj/structure/fans/hardlight/colorable/abductor,
@@ -17588,7 +18054,9 @@
 /obj/effect/mobblocker{
 	alpha = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "mmK" = (
@@ -17631,7 +18099,9 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/stairs/dark_stairs,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -17761,7 +18231,9 @@
 	dir = 4
 	},
 /obj/structure/ship_munition/disperser_charge/explosive,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -17790,7 +18262,9 @@
 	icon_state = "pipe-c";
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -18064,7 +18538,9 @@
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole/ranged/conscript/smg,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -18179,7 +18655,9 @@
 /obj/machinery/disperser/middle{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -18214,7 +18692,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/plasma,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
@@ -18284,7 +18764,9 @@
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -18391,7 +18873,9 @@
 	dir = 8
 	},
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -18407,7 +18891,9 @@
 /area/submap/event)
 "mSk" = (
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -18532,7 +19018,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced/phoron,
 /area/submap/event)
@@ -18569,7 +19057,9 @@
 /area/offworld/orbital/station/telecomms)
 "mZX" = (
 /obj/structure/shuttle/engine/heater,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -18777,7 +19267,9 @@
 	name = "engine fuel pump";
 	dir = 2
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -18911,7 +19403,9 @@
 "nlU" = (
 /obj/structure/ship_munition/disperser_charge/emp,
 /obj/machinery/conveyor,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -18964,7 +19458,9 @@
 "nnM" = (
 /obj/structure/bed/double/padded,
 /obj/item/bedsheet/purpledouble,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
@@ -19147,7 +19643,9 @@
 	},
 /obj/structure/window/reinforced/survival_pod,
 /obj/machinery/door/window/survival_pod,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -19186,7 +19684,9 @@
 /area/offworld/orbital/phoronics/burn_chamber)
 "nwI" = (
 /obj/structure/closet/firecloset/full,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -19223,7 +19723,9 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 10
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -19333,7 +19835,9 @@
 	},
 /obj/structure/fans/hardlight/colorable/abductor,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -19452,7 +19956,9 @@
 	pixel_y = -28;
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/purple,
 /area/submap/event)
@@ -19570,7 +20076,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/map_effect/event_explosions/chain_reaction/small,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
@@ -19658,7 +20166,9 @@
 /area/offworld/orbital/station/halls/rust_entry)
 "nPf" = (
 /obj/machinery/light/small,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -19705,7 +20215,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/structure/fuel_port{
 	dir = 4;
 	pixel_x = 26
@@ -19751,13 +20263,19 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "nSq" = (
-/obj/structure/bed/chair/bay/chair/padded/purple{
+/obj/structure/window/reinforced/survival_pod,
+/obj/structure/window/reinforced/survival_pod{
+	dir = 1
+	},
+/obj/structure/grille/bay,
+/obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/mob/living/simple_mob/vore/blackhole/acolyte/ranged/shotgun,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/blackhole/grate,
+/turf/simulated/floor,
 /area/submap/event)
 "nTf" = (
 /obj/machinery/light/small,
@@ -19869,13 +20387,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
-"nXP" = (
-/obj/machinery/shipsensors{
-	dir = 8
-	},
-/obj/effect/auto_roof,
-/turf/simulated/floor/airless,
-/area/submap/event)
 "nZh" = (
 /obj/structure/sign/explosive,
 /turf/simulated/wall/r_wall,
@@ -19941,12 +20452,16 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
 "odJ" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 8
 	},
@@ -19963,7 +20478,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -19990,7 +20507,9 @@
 /obj/machinery/light/floortube{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -20277,13 +20796,15 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_gas_storage)
 "opa" = (
-/obj/machinery/conveyor{
+/obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 8
 	},
-/obj/structure/ship_munition/disperser_charge/emp,
-/obj/effect/auto_roof,
+/mob/living/simple_mob/vore/blackhole/ranged/conscript/shield,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/reinforced,
+/turf/simulated/floor/blackhole,
 /area/submap/event)
 "opY" = (
 /obj/structure/disposalpipe/segment{
@@ -20418,15 +20939,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/ai_sat/atmos)
-"orz" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
-	dir = 6
-	},
-/obj/effect/auto_roof,
-/obj/effect/map_effect/event_explosions/chain_reaction/small,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "orA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -20669,7 +21181,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -20818,7 +21332,9 @@
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/plasma,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -20867,12 +21383,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/central)
-"oGz" = (
-/mob/living/simple_mob/vore/blackhole/ranged/conscript/shotgun,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "oGD" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -20930,16 +21440,11 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
-/area/submap/event)
-"oJV" = (
-/obj/structure/hull_corner{
-	dir = 4
-	},
-/obj/effect/auto_roof,
-/turf/space,
 /area/submap/event)
 "oKe" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
@@ -20948,7 +21453,9 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -21061,7 +21568,9 @@
 	dir = 4
 	},
 /obj/structure/ship_munition/disperser_charge/explosive,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -21882,7 +22391,9 @@
 /area/offworld/orbital/station/beam_emitter)
 "pCf" = (
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/pistols,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -21915,7 +22426,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 9
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/lightning,
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
@@ -21939,7 +22452,9 @@
 /obj/machinery/light{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -21984,7 +22499,9 @@
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole/trooper/ranged,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -22038,7 +22555,9 @@
 /area/submap/event)
 "pHj" = (
 /obj/structure/table/steel_reinforced,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -22069,7 +22588,9 @@
 	},
 /obj/structure/ship_munition/disperser_charge/explosive,
 /obj/machinery/light,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -22134,7 +22655,9 @@
 	sheets = 50;
 	active = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -22160,7 +22683,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 6
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 8
 	},
@@ -22296,7 +22821,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -22358,7 +22885,9 @@
 	faction = "blackhole";
 	shot_delay = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -22812,7 +23341,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -22859,17 +23390,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
-"qqD" = (
-/obj/structure/shuttle/engine/heater{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/yellow{
-	dir = 5
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/wall/plastihull,
-/area/submap/event)
 "qrG" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -23007,7 +23527,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -23107,7 +23629,9 @@
 /area/offworld/orbital/station/halls/lower/fore)
 "qDL" = (
 /mob/living/simple_mob/vore/blackhole_obelisk,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -23123,7 +23647,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 8
 	},
@@ -23262,14 +23788,6 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
-"qHM" = (
-/obj/machinery/atmospherics/pipe/tank/phoron/full{
-	dir = 8
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "qHS" = (
 /obj/structure/window/reinforced/survival_pod,
 /obj/structure/grille/bay,
@@ -23315,7 +23833,9 @@
 	dir = 4
 	},
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -23379,7 +23899,9 @@
 	dir = 8
 	},
 /obj/structure/closet/firecloset/full,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -23518,7 +24040,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced/phoron,
 /area/submap/event)
@@ -23853,7 +24377,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -23909,7 +24435,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -24151,7 +24679,9 @@
 	dir = 4
 	},
 /obj/structure/ship_munition/disperser_charge/emp,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -24262,7 +24792,9 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -24473,7 +25005,9 @@
 	name = "engine fuel pump";
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -24559,7 +25093,9 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "rAO" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -24712,7 +25248,9 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 2
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -24978,7 +25516,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 10
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -25209,7 +25749,9 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "rTS" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/purple,
 /area/submap/event)
@@ -25271,7 +25813,9 @@
 	dir = 4
 	},
 /obj/structure/closet/emcloset,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -25375,15 +25919,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
-"rZn" = (
-/obj/machinery/conveyor{
-	dir = 8
-	},
-/obj/structure/ship_munition/disperser_charge/explosive,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/reinforced,
-/area/submap/event)
 "rZs" = (
 /obj/machinery/door/airlock/maintenance/int,
 /obj/item/assembly/mousetrap/armed,
@@ -25414,7 +25949,9 @@
 /area/submap/event)
 "sas" = (
 /obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -25473,7 +26010,9 @@
 /obj/structure/prop/machine/tgmc_console2/starts_on{
 	name = "sensor scrambler"
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -25507,7 +26046,9 @@
 /obj/structure/extinguisher_cabinet{
 	pixel_y = 28
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -25633,7 +26174,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/yellow{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -25710,7 +26253,9 @@
 	dir = 8
 	},
 /mob/living/simple_mob/vore/blackhole/acolyte/ranged/flagbearer,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -25777,7 +26322,9 @@
 	dir = 8;
 	pixel_x = 28
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -26123,7 +26670,9 @@
 /obj/item/ammo_magazine/pmx{
 	pixel_x = 7
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -26132,7 +26681,9 @@
 	dir = 6
 	},
 /obj/machinery/power/shield_generator,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -26313,7 +26864,9 @@
 /obj/effect/floor_decal/stairs/dark_stairs{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -26737,7 +27290,9 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -26791,7 +27346,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -26862,7 +27419,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -26893,7 +27452,9 @@
 /obj/structure/extinguisher_cabinet{
 	pixel_y = 28
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -27184,13 +27745,17 @@
 	dir = 4
 	},
 /obj/structure/ship_munition/disperser_charge/emp,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
 "tpc" = (
 /mob/living/simple_mob/vore/blackhole/trooper/melee,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -27222,12 +27787,16 @@
 /obj/structure/window/phoronreinforced{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
 "tqp" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light/small{
 	dir = 4
 	},
@@ -27243,7 +27812,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -27268,7 +27839,9 @@
 /obj/machinery/atmospherics/unary/engine/bigger{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/airless,
 /area/submap/event)
 "ttL" = (
@@ -27345,7 +27918,9 @@
 /area/offworld/orbital/station/halls/lower/port)
 "tyn" = (
 /obj/structure/railing/overhang/hazard,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -27409,7 +27984,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 6
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -27600,9 +28177,17 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_lower)
 "tES" = (
-/obj/structure/hull_corner,
-/obj/effect/auto_roof,
-/turf/space,
+/obj/machinery/door/airlock/angled_bay/external/red,
+/obj/structure/fans/hardlight/colorable/abductor,
+/obj/machinery/door/firedoor/glass,
+/obj/effect/mobblocker{
+	alpha = 1
+	},
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/turf/simulated/floor/reinforced,
 /area/submap/event)
 "tFI" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -27737,7 +28322,9 @@
 	dir = 4
 	},
 /obj/structure/closet/emcloset,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -27831,7 +28418,9 @@
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -27953,7 +28542,9 @@
 /area/maintenance/orbital/lower/starboard)
 "tVI" = (
 /obj/structure/table/steel_reinforced,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -28002,7 +28593,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 9
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -28023,7 +28616,9 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -28223,16 +28818,6 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
-"ueC" = (
-/obj/machinery/conveyor{
-	dir = 1;
-	id = "autosleever"
-	},
-/obj/structure/ship_munition/disperser_charge/explosive,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/reinforced,
-/area/submap/event)
 "ueO" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 8
@@ -28374,7 +28959,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -28407,15 +28994,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
-"ulk" = (
-/obj/structure/bed/chair/bay/chair/padded/purple{
-	dir = 8
-	},
-/mob/living/simple_mob/vore/blackhole/ranged/conscript/shield,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/blackhole,
-/area/submap/event)
 "ulA" = (
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 5
@@ -28447,7 +29025,9 @@
 "umJ" = (
 /obj/structure/bed/double/padded,
 /obj/item/bedsheet/purpledouble,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -28475,7 +29055,9 @@
 	dir = 4
 	},
 /obj/structure/window/reinforced/survival_pod,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -28504,7 +29086,9 @@
 	faction = "blackhole";
 	shot_delay = 5
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -28558,17 +29142,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
-"uso" = (
-/obj/machinery/power/port_gen/pacman/super/potato{
-	power_gen = 200000;
-	power_output = 4;
-	sheets = 50;
-	active = 1
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "usx" = (
 /obj/structure/cable/green{
 	icon_state = "4-9"
@@ -28614,7 +29187,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 9
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -28671,7 +29246,9 @@
 /area/offworld/orbital/station/beam_emitter)
 "uxW" = (
 /obj/machinery/light/small,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -28825,7 +29402,9 @@
 /obj/machinery/light{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -28984,7 +29563,9 @@
 /area/submap/event)
 "uOd" = (
 /obj/structure/closet/emcloset,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -29070,7 +29651,9 @@
 	name = "engine fuel pump";
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -29079,7 +29662,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -29453,15 +30038,6 @@
 "viD" = (
 /turf/space,
 /area/submap/event)
-"viK" = (
-/obj/machinery/door/airlock/angled_bay/standard/glass{
-	dir = 4
-	},
-/obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
 "viO" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 2
@@ -29529,7 +30105,9 @@
 	dir = 1
 	},
 /mob/living/simple_mob/vore/blackhole/trooper/ranged,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -29609,7 +30187,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -29692,7 +30272,9 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "vuP" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/airless,
 /area/submap/event)
 "vuV" = (
@@ -29700,7 +30282,9 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -29776,7 +30360,9 @@
 /area/offworld/orbital/phoronics/overflow_storage)
 "vzR" = (
 /obj/effect/floor_decal/industrial/warning/color/tile/red,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/floor/airless,
 /area/submap/event)
 "vzZ" = (
@@ -30229,7 +30815,9 @@
 /obj/machinery/light{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -30392,7 +30980,9 @@
 /obj/structure/railing/overhang/grey{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -30401,7 +30991,9 @@
 	dir = 8;
 	pixel_x = 28
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -30504,17 +31096,10 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
-"wgS" = (
-/obj/structure/railing/overhang/grey{
-	dir = 1
-	},
-/obj/structure/railing/overhang/grey,
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor/blackhole/grate,
-/area/submap/event)
 "wgW" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 8
 	},
@@ -30545,7 +31130,9 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -30627,19 +31214,6 @@
 	},
 /turf/simulated/floor/tiled/steel,
 /area/offworld/orbital/phoronics/bomb_test_range)
-"wlE" = (
-/obj/structure/window/reinforced/survival_pod,
-/obj/structure/window/reinforced/survival_pod{
-	dir = 1
-	},
-/obj/structure/grille/bay,
-/obj/structure/window/reinforced/survival_pod{
-	dir = 8
-	},
-/obj/effect/auto_roof,
-/obj/effect/step_trigger/dephase_shadekin,
-/turf/simulated/floor,
-/area/submap/event)
 "wlI" = (
 /obj/structure/sign/warning/deathsposal,
 /turf/simulated/wall/r_wall,
@@ -30803,7 +31377,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -30901,7 +31477,9 @@
 /obj/machinery/conveyor{
 	dir = 4
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -31016,7 +31594,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -31263,7 +31843,9 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "wLD" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -31741,7 +32323,9 @@
 	dir = 8
 	},
 /obj/structure/window/phoronreinforced,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -31803,7 +32387,9 @@
 	dir = 8
 	},
 /obj/structure/closet/emcloset,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -31974,7 +32560,9 @@
 	dir = 8;
 	pixel_x = 28
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor,
 /area/submap/event)
@@ -32017,7 +32605,9 @@
 /obj/machinery/atmospherics/unary/engine/biggest{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event)
@@ -32400,7 +32990,9 @@
 	dir = 4
 	},
 /mob/living/simple_mob/vore/blackhole/ranged/conscript,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -32435,7 +33027,9 @@
 /obj/machinery/light/small{
 	dir = 1
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -32566,7 +33160,9 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/central)
 "xFs" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/machinery/light{
 	dir = 8
 	},
@@ -32925,7 +33521,9 @@
 	icon_state = "pipe-c"
 	},
 /mob/living/simple_mob/vore/blackhole/trooper/ranged/plasma,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -32955,14 +33553,6 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology/tank_storage)
-"xVd" = (
-/obj/structure/hull_corner{
-	dir = 4
-	},
-/obj/effect/floor_decal/industrial/warning/color/tile/red,
-/obj/effect/auto_roof,
-/turf/simulated/floor/airless,
-/area/submap/event)
 "xVh" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 6
@@ -32999,7 +33589,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/wall/plastihull,
 /area/submap/event)
@@ -33053,7 +33645,9 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "xWT" = (
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /turf/simulated/wall/plastihull,
 /area/submap/event)
 "xXz" = (
@@ -33064,7 +33658,9 @@
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -33072,7 +33668,9 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 6
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -33397,7 +33995,9 @@
 	icon_state = "pipe-c";
 	dir = 8
 	},
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
@@ -33416,7 +34016,9 @@
 /obj/machinery/door/airlock/angled_bay/external/red,
 /obj/structure/fans/hardlight/colorable/abductor,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/auto_roof,
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/reinforced,
 /area/submap/event)
@@ -60756,7 +61358,7 @@ rcH
 aat
 aat
 aat
-fIX
+abZ
 aat
 aat
 aat
@@ -60918,7 +61520,7 @@ viD
 aat
 ike
 aua
-aOa
+aca
 fTl
 gvW
 aat
@@ -61242,7 +61844,7 @@ xWT
 aat
 dkS
 tRz
-low
+abJ
 tRz
 lCl
 aat
@@ -62694,7 +63296,7 @@ vlq
 vlq
 vlq
 vlq
-nXP
+acq
 vlq
 aat
 umJ
@@ -62706,7 +63308,7 @@ aat
 umJ
 aat
 vlq
-nXP
+acq
 vlq
 vlq
 vlq
@@ -64968,7 +65570,7 @@ wsd
 uPl
 nQC
 jFw
-uso
+acp
 kBV
 lbQ
 uPl
@@ -65127,13 +65729,13 @@ aat
 rFq
 yiJ
 xVW
-qHM
+jjd
 aat
 siN
 goJ
 kVL
 aat
-qHM
+jjd
 xVW
 cbc
 hSx
@@ -65286,19 +65888,19 @@ vlq
 vlq
 tYq
 aat
-mlU
+acl
 iEF
-eoe
-qqD
+ach
+abW
 aat
 odo
 odo
 kRt
 aat
-mlU
-eoe
+acl
+ach
 iEF
-qqD
+abW
 aat
 irv
 vlq
@@ -65815,13 +66417,13 @@ vlq
 vlq
 vlq
 vlq
+iCh
 vlq
 vlq
 vlq
 vlq
 vlq
-vlq
-vlq
+iCh
 vlq
 vlq
 vlq
@@ -65977,13 +66579,13 @@ vlq
 vlq
 vlq
 vlq
+xWT
+acm
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
+abL
+xWT
 vlq
 vlq
 vlq
@@ -66139,13 +66741,13 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+jLl
+xWT
+aci
+abY
+abP
+xWT
+fPw
 vlq
 vlq
 vlq
@@ -66301,13 +66903,13 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+viD
+aat
+aat
+abZ
+aat
+aat
+viD
 vlq
 vlq
 vlq
@@ -66462,15 +67064,15 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+acq
+viD
+aat
+ike
+aca
+abQ
+aat
+viD
+tYq
 vlq
 vlq
 vlq
@@ -66624,15 +67226,15 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+xWT
+irv
+aat
+acj
+acb
+abR
+aat
+tYq
+xWT
 vlq
 vlq
 vlq
@@ -66785,17 +67387,17 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+iCh
+xWT
+xWT
+aat
+acj
+acc
+abR
+aat
+xWT
+xWT
+iCh
 vlq
 vlq
 vlq
@@ -66948,15 +67550,15 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+viD
+oXa
+aat
+acj
+iiT
+abR
+aat
+viD
+tJK
 vlq
 vlq
 vlq
@@ -67111,13 +67713,13 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+rcH
+aat
+acj
+iiT
+abR
+aat
+jFt
 vlq
 vlq
 vlq
@@ -67273,13 +67875,13 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+viD
+aat
+ack
+iiT
+abR
+aat
+viD
 vlq
 vlq
 vlq
@@ -67434,15 +68036,15 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+tyd
+aat
+aat
+aat
+aVr
+aat
+aat
+aat
+jFt
 vlq
 vlq
 vlq
@@ -67596,15 +68198,15 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
-vlq
+viD
+aat
+uOd
+abS
+iiT
+abS
+nwI
+aat
+viD
 vlq
 vlq
 vlq
@@ -67758,16 +68360,16 @@ vlq
 vlq
 vlq
 vlq
+aat
+aat
+aat
+pWk
+acd
+pWk
+aat
+aat
+aat
 vlq
-vlq
-vlq
-iCh
-vlq
-vlq
-vlq
-vlq
-vlq
-iCh
 vlq
 vlq
 vlq
@@ -67920,16 +68522,16 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-xWT
-oJV
-vlq
-vlq
-vlq
 tES
-xWT
+abJ
+yiY
+abT
+iiT
+abT
+yiY
+abJ
+tES
+vlq
 vlq
 vlq
 vlq
@@ -68081,17 +68683,17 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-jLl
-xWT
-xVd
-fOQ
-gXb
-xWT
-fPw
+tYq
+aat
+aat
+aat
+jYV
+ace
+jYV
+aat
+aat
+aat
+irv
 vlq
 vlq
 vlq
@@ -68243,17 +68845,17 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-viD
+xWT
+aat
+jYV
 aat
 aat
-fIX
+aVr
 aat
 aat
-viD
+jYV
+aat
+xWT
 vlq
 vlq
 vlq
@@ -68405,18 +69007,18 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-nXP
-viD
+vXA
 aat
-ike
-aOa
-ueC
+jYV
+jya
+jYV
+pWk
+jYV
+jya
+jYV
 aat
-viD
-tYq
+oGe
+vlq
 vlq
 vlq
 vlq
@@ -68567,18 +69169,18 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-xWT
-irv
-aat
-opa
-inj
-rZn
-aat
 tYq
-xWT
+aat
+jYV
+aat
+aat
+acf
+aat
+aat
+jYV
+aat
+irv
+vlq
 vlq
 vlq
 vlq
@@ -68728,20 +69330,20 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
 iCh
 xWT
-xWT
 aat
-opa
+jYV
 nSq
-rZn
+lNB
+iiT
+lNB
+nSq
+jYV
 aat
 xWT
-xWT
 iCh
+vlq
 vlq
 vlq
 vlq
@@ -68891,18 +69493,18 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-viD
-oXa
+vXA
 aat
+jYV
+abM
 opa
 iiT
-rZn
+opa
+abM
+jYV
 aat
-viD
-tJK
+oGe
+vlq
 vlq
 vlq
 vlq
@@ -69053,17 +69655,17 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-rcH
+tYq
 aat
-opa
+jYV
+abN
+lnf
 iiT
-rZn
+lnf
+abN
+jYV
 aat
-jFt
+irv
 vlq
 vlq
 vlq
@@ -69215,17 +69817,17 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
-vlq
-viD
+xWT
 aat
-jKR
-iiT
-rZn
 aat
-viD
+aat
+aat
+aVr
+aat
+aat
+aat
+aat
+xWT
 vlq
 vlq
 vlq
@@ -69377,18 +69979,18 @@ vlq
 vlq
 vlq
 vlq
+vXA
+aat
+aco
+acn
+rAO
+acg
+abU
+abO
+abK
+aat
+oGe
 vlq
-vlq
-vlq
-tyd
-aat
-aat
-aat
-aVr
-aat
-aat
-aat
-jFt
 vlq
 vlq
 vlq
@@ -69539,18 +70141,18 @@ vlq
 vlq
 vlq
 vlq
-vlq
-vlq
-vlq
 viD
 aat
-uOd
-jjd
-iiT
-jjd
-nwI
+acp
 aat
-viD
+acl
+ach
+abW
+aat
+jjd
+aat
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -69701,18 +70303,18 @@ vlq
 vlq
 vlq
 vlq
+iCh
+aat
+aat
+aat
+aau
+aau
+abX
+aat
+aat
+aat
+iCh
 vlq
-vlq
-vlq
-aat
-aat
-aat
-pWk
-wgS
-pWk
-aat
-aat
-aat
 vlq
 vlq
 vlq
@@ -69864,17 +70466,17 @@ vlq
 vlq
 vlq
 vlq
+jLl
+xWT
+xWT
+vuP
+vuP
+vuP
+xWT
+xWT
+fPw
 vlq
 vlq
-abh
-low
-yiY
-dbh
-iiT
-dbh
-yiY
-low
-abh
 vlq
 vlq
 vlq
@@ -70026,18 +70628,18 @@ vlq
 vlq
 vlq
 vlq
+viD
+xWT
+ifU
+hEM
+aas
+hEM
+aWD
+xWT
+viD
 vlq
-tYq
-aat
-aat
-aat
-jYV
-fbj
-jYV
-aat
-aat
-aat
-irv
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -70189,17 +70791,17 @@ vlq
 vlq
 vlq
 vlq
-xWT
-aat
-jYV
-aat
-aat
-aVr
-aat
-aat
-jYV
-aat
-xWT
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -70351,17 +70953,17 @@ vlq
 vlq
 vlq
 vlq
-vXA
-aat
-jYV
-jya
-jYV
-pWk
-jYV
-jya
-jYV
-aat
-oGe
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -70513,17 +71115,17 @@ vlq
 vlq
 vlq
 vlq
-tYq
-aat
-jYV
-aat
-aat
-viK
-aat
-aat
-jYV
-aat
-irv
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -70674,19 +71276,19 @@ vlq
 vlq
 vlq
 vlq
-iCh
-xWT
-aat
-jYV
-wlE
-lNB
-iiT
-lNB
-wlE
-jYV
-aat
-xWT
-iCh
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -70837,17 +71439,17 @@ vlq
 vlq
 vlq
 vlq
-vXA
-aat
-jYV
-czy
-ulk
-iiT
-ulk
-czy
-jYV
-aat
-oGe
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -70999,17 +71601,17 @@ vlq
 vlq
 vlq
 vlq
-tYq
-aat
-jYV
-kaI
-lnf
-iiT
-lnf
-kaI
-jYV
-aat
-irv
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -71161,17 +71763,17 @@ vlq
 vlq
 vlq
 vlq
-xWT
-aat
-aat
-aat
-aat
-aVr
-aat
-aat
-aat
-aat
-xWT
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -71323,17 +71925,17 @@ vlq
 vlq
 vlq
 vlq
-vXA
-aat
-oGz
-bbZ
-rAO
-orz
-hRN
-eHm
-abj
-aat
-oGe
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -71485,16 +72087,16 @@ vlq
 vlq
 vlq
 vlq
-viD
-aat
-uso
-aat
-mlU
-eoe
-qqD
-aat
-qHM
-aat
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -71647,17 +72249,17 @@ vlq
 vlq
 vlq
 vlq
-iCh
-aat
-aat
-aat
-aau
-aau
-irQ
-aat
-aat
-aat
-iCh
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -71810,15 +72412,15 @@ vlq
 vlq
 vlq
 vlq
-jLl
-xWT
-xWT
-vuP
-vuP
-vuP
-xWT
-xWT
-fPw
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -71972,15 +72574,15 @@ vlq
 vlq
 vlq
 vlq
-viD
-xWT
-ifU
-hEM
-aas
-hEM
-aWD
-xWT
-viD
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
+vlq
 vlq
 vlq
 vlq
@@ -85067,7 +85669,7 @@ vlq
 viD
 aat
 bWj
-low
+abJ
 crm
 aat
 nnM
@@ -85076,7 +85678,7 @@ iiT
 nnM
 aat
 bWj
-low
+abJ
 crm
 aat
 viD
