@@ -1504,7 +1504,7 @@
 	icon_living = "soldier-lmg"
 	icon_state = "soldier-lmg"
 
-	loot_list = null
+	//loot_list = null // Outpost 21 edit(port) - Fix blackhole mobs
 	projectiletype = /obj/item/projectile/bullet/rifle/a545/bh1
 	projectilesound = 'sound/weapons/serdy/strela.ogg'
 	projectile_dispersion = 7
@@ -1534,7 +1534,7 @@
 	icon_living = "soldier-hmg"
 	icon_state = "soldier-hmg"
 
-	loot_list = null
+	//loot_list = null // Outpost 21 edit(port) - Fix blackhole mobs
 	projectiletype = /obj/item/projectile/bullet/rifle/a545/bh2
 	projectilesound = 'sound/weapons/serdy/strela.ogg'
 	projectile_dispersion = 7
@@ -2717,7 +2717,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 
 
 /obj/item/projectile/energy/homing_bolt/microrocket/on_hit(atom/movable/target, blocked = 0)
-	if(istype(target))
+	if(istype(target) && (ismecha(target) || !target.anchored)) // Outpost 21 edit(port) - Don't knock back anchored objects
 		var/throwdir = get_dir(firer,target)
 		target.throw_at(get_edge_target_turf(target, throwdir),1,1)
 		new /obj/effect/explosion(target)
