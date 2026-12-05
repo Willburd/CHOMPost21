@@ -2717,7 +2717,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 
 
 /obj/item/projectile/energy/homing_bolt/microrocket/on_hit(atom/movable/target, blocked = 0)
-	if(istype(target))
+	if(istype(target) && (ismecha(target) || !target.anchored)) // Outpost 21 edit(port) - Don't knock back anchored objects
 		var/throwdir = get_dir(firer,target)
 		target.throw_at(get_edge_target_turf(target, throwdir),1,1)
 		new /obj/effect/explosion(target)
