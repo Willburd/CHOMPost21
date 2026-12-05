@@ -30308,6 +30308,15 @@
 	},
 /area/maintenance/spine/eng)
 "bic" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/obj/structure/cable/orange{
+	icon_state = "4-8"
+	},
+/obj/machinery/deployable/barrier,
+/turf/simulated/floor/tiled/dark,
+/area/maintenance/cave)
+"bid" = (
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 10
 	},
@@ -30320,27 +30329,20 @@
 	outdoors = 1
 	},
 /area/crew_quarters/recreation_area_hallway)
-"bid" = (
+"bie" = (
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 1
 	},
 /area/maintenance/cave)
-"bie" = (
-/obj/effect/decal/cleanable/blood,
-/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
-	outdoors = 0
-	},
-/area/maintenance/cave)
 "bif" = (
-/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole,
+/obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 0
 	},
 /area/maintenance/cave)
 "big" = (
-/obj/item/material/barbedwire/start_active,
-/obj/effect/decal/cleanable/blood,
+/obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole,
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 0
 	},
@@ -30492,21 +30494,18 @@
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/sec)
 "biu" = (
+/obj/item/material/barbedwire/start_active,
+/obj/effect/decal/cleanable/blood,
+/turf/simulated/floor/plating/snow/plating/turfpack/muriki{
+	outdoors = 0
+	},
+/area/maintenance/cave)
+"biv" = (
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/dark/turfpack/muriki,
-/area/maintenance/cave)
-"biv" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/simulated/floor/tiled/dark,
 /area/maintenance/cave)
 "biw" = (
 /obj/structure/foamedmetal,
@@ -30516,6 +30515,16 @@
 /turf/simulated/wall,
 /area/crew_quarters/locker)
 "biy" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/simulated/floor/tiled/dark,
+/area/maintenance/cave)
+"biz" = (
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 1
 	},
@@ -30524,19 +30533,6 @@
 /turf/simulated/floor/plating/snow/plating/turfpack/muriki{
 	outdoors = 0
 	},
-/area/maintenance/cave)
-"biz" = (
-/obj/machinery/light{
-	dir = 1
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/blue/border{
-	dir = 1
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/simulated/floor/tiled/dark,
 /area/maintenance/cave)
 "biA" = (
 /obj/structure/disposalpipe/segment,
@@ -30613,6 +30609,19 @@
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "biI" = (
+/obj/machinery/light{
+	dir = 1
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/blue/border{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/simulated/floor/tiled/dark,
+/area/maintenance/cave)
+"biJ" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
 	},
@@ -30622,7 +30631,7 @@
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
-"biJ" = (
+"biK" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -30632,7 +30641,11 @@
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
-"biK" = (
+"biL" = (
+/obj/effect/landmark/event_spawn/maintpred,
+/turf/simulated/floor/plating/external/turfpack/muriki,
+/area/maintenance/civ/east)
+"biM" = (
 /obj/machinery/door/blast/gate/thin/open{
 	dir = 2;
 	icon_state = "shutter2_0";
@@ -30645,17 +30658,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/medical/medbay2)
-"biL" = (
-/obj/effect/landmark/event_spawn/maintpred,
-/turf/simulated/floor/plating/external/turfpack/muriki,
-/area/maintenance/civ/east)
-"biM" = (
-/obj/effect/floor_decal/corner/orange{
-	dir = 9
-	},
-/obj/structure/barricade/sandbag,
-/turf/simulated/floor/tiled,
-/area/engineering/atmoshall)
 "biN" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/glass,
@@ -30706,6 +30708,13 @@
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/civ/east)
 "biS" = (
+/obj/effect/floor_decal/corner/orange{
+	dir = 9
+	},
+/obj/structure/barricade/sandbag,
+/turf/simulated/floor/tiled,
+/area/engineering/atmoshall)
+"biT" = (
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 8
 	},
@@ -30721,7 +30730,7 @@
 /obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
-"biT" = (
+"biU" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -30731,21 +30740,11 @@
 /obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
-"biU" = (
+"biV" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable/orange{
 	icon_state = "1-2"
-	},
-/obj/structure/barricade/sandbag,
-/turf/simulated/floor/tiled/steel,
-/area/crew_quarters/recreation_area_hallway)
-"biV" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
 	},
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/steel,
@@ -30760,12 +30759,13 @@
 /turf/simulated/floor/tiled/steel,
 /area/hallway/muriki/dorm)
 "biX" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/cable/orange{
-	icon_state = "1-2"
+/obj/effect/floor_decal/borderfloor{
+	dir = 4
 	},
-/obj/item/material/barbedwire/start_active,
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 4
+	},
+/obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/recreation_area_hallway)
 "biY" = (
@@ -31020,39 +31020,48 @@
 /turf/simulated/floor/plating/external/turfpack/muriki,
 /area/maintenance/civ/east)
 "bju" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/cable/orange{
+	icon_state = "1-2"
+	},
+/obj/item/material/barbedwire/start_active,
+/turf/simulated/floor/tiled/steel,
+/area/crew_quarters/recreation_area_hallway)
+"bjv" = (
 /obj/effect/mine/claymore/flechette{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/pool)
-"bjv" = (
+"bjw" = (
 /obj/structure/blade_trap/start_active,
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/pool)
-"bjw" = (
+"bjx" = (
 /obj/machinery/atmospherics/pipe/simple/visible/cyan,
 /obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/plating,
 /area/engineering/atmos)
-"bjx" = (
+"bjy" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red,
 /obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/plating,
 /area/engineering/atmos)
-"bjy" = (
+"bjz" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
 	},
 /obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/tiled/techfloor,
 /area/engineering/atmos)
-"bjz" = (
+"bjA" = (
 /obj/effect/mine/claymore/flechette{
 	dir = 8
 	},
 /turf/simulated/floor/plating,
 /area/rnd/hallway/lowmain)
-"bjA" = (
+"bjB" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/purple{
 	dir = 4
 	},
@@ -31060,7 +31069,7 @@
 /obj/machinery/portable_atmospherics/powered/pump/filled,
 /turf/simulated/floor/plating,
 /area/engineering/atmos)
-"bjB" = (
+"bjC" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
@@ -31070,7 +31079,7 @@
 /obj/structure/blade_trap/start_active,
 /turf/simulated/floor/plating,
 /area/maintenance/scielevbasement)
-"bjC" = (
+"bjD" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -31081,7 +31090,7 @@
 /obj/item/ammo_magazine/ammo_box/b12g/flechette,
 /turf/simulated/floor/tiled/milspec,
 /area/rnd/xenobiology/xenobioh)
-"bjD" = (
+"bjE" = (
 /obj/item/gun/projectile/automatic/serdy/type901/carbine,
 /obj/item/ammo_magazine/type901/ap{
 	pixel_x = 6
@@ -31103,7 +31112,7 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/rnd/xenobiology/xenobioh)
-"bjE" = (
+"bjF" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -31116,7 +31125,7 @@
 /obj/item/ammo_magazine/m16/ap,
 /turf/simulated/floor/tiled/milspec,
 /area/rnd/xenobiology/xenobioh)
-"bjF" = (
+"bjG" = (
 /obj/item/gun/projectile/automatic/serdy/m4a1,
 /obj/item/ammo_magazine/m16/ap,
 /obj/item/ammo_magazine/m16/ap,
@@ -31126,15 +31135,6 @@
 /obj/item/ammo_magazine/m16/ap,
 /turf/simulated/floor/tiled/milspec,
 /area/rnd/xenobiology/xenobioh)
-"bjG" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/structure/cable/orange{
-	icon_state = "4-8"
-	},
-/obj/machinery/deployable/barrier,
-/turf/simulated/floor/tiled/dark,
-/area/maintenance/cave)
 "bjI" = (
 /obj/machinery/power/apc{
 	name = "south bump";
@@ -108348,8 +108348,8 @@ aBv
 aCC
 aDL
 acT
-bjy
-bjy
+bjz
+bjz
 gWL
 aIn
 aJl
@@ -108999,7 +108999,7 @@ aCG
 azt
 azt
 aoi
-bjw
+bjx
 aJn
 mBK
 aLl
@@ -109161,7 +109161,7 @@ aER
 aFH
 aFH
 aol
-bjw
+bjx
 aJn
 aKp
 aLm
@@ -109323,7 +109323,7 @@ aES
 aop
 ank
 aon
-bjx
+bjy
 aJn
 aKo
 aLn
@@ -110800,7 +110800,7 @@ mRo
 tZn
 afX
 raS
-biM
+biS
 aTi
 ygu
 atJ
@@ -110931,7 +110931,7 @@ ads
 auv
 alR
 awI
-bjA
+bjB
 ayx
 azw
 ads
@@ -125870,7 +125870,7 @@ aYq
 gTT
 gTT
 bhd
-bid
+bie
 bTz
 alY
 czb
@@ -126032,7 +126032,7 @@ dmL
 hjS
 bFw
 csz
-bie
+bif
 kqO
 alY
 czb
@@ -126355,8 +126355,8 @@ aSe
 icW
 lBJ
 aoz
-biy
-bie
+biz
+bif
 kqO
 alY
 czb
@@ -126518,7 +126518,7 @@ aYp
 gTT
 gTT
 bAg
-bif
+big
 kqO
 alY
 czb
@@ -126680,7 +126680,7 @@ aWR
 gTT
 gTT
 coC
-big
+biu
 bYB
 alY
 czb
@@ -126842,7 +126842,7 @@ xuo
 gTT
 gTT
 xpK
-bie
+bif
 czT
 alY
 czb
@@ -127004,7 +127004,7 @@ aUr
 gTT
 gTT
 ecn
-biu
+biv
 ecn
 bTy
 cqD
@@ -128139,7 +128139,7 @@ aMW
 bAU
 aXR
 saQ
-bjG
+bic
 alY
 cjn
 bHf
@@ -128298,9 +128298,9 @@ rki
 gEv
 aWc
 iIa
-biK
+biM
 rZd
-biv
+biy
 phL
 alY
 bQX
@@ -129109,7 +129109,7 @@ aSt
 aWh
 aWU
 aVN
-biz
+biI
 bgJ
 bgJ
 crL
@@ -137328,7 +137328,7 @@ lGO
 jNz
 aaU
 bEW
-bjB
+bjC
 anY
 aAT
 aAT
@@ -137826,7 +137826,7 @@ ald
 bEW
 apy
 auX
-bjz
+bjA
 apu
 aCl
 ahC
@@ -137859,7 +137859,7 @@ cPZ
 cuv
 cuL
 cuI
-bic
+bid
 bdH
 aou
 bME
@@ -139959,11 +139959,11 @@ uMW
 xgN
 aUD
 aVg
-biS
-biI
+biT
+biJ
 aPR
 aRS
-biI
+biJ
 bFt
 aTt
 uXX
@@ -140113,19 +140113,19 @@ clH
 bGV
 bGW
 crc
-biX
-biU
+bju
+biV
 eHc
 mlz
 aQY
 aZw
 aUE
 aRT
-biT
-biJ
+biU
+biK
 cXt
 cXt
-biJ
+biK
 bFu
 cXt
 cXt
@@ -140276,7 +140276,7 @@ amq
 aPW
 aIe
 pga
-biV
+biX
 aQZ
 aQZ
 jdM
@@ -141406,7 +141406,7 @@ aJc
 fCx
 beA
 aOA
-bju
+bjv
 bgB
 bgB
 bgB
@@ -141892,7 +141892,7 @@ adC
 adC
 beA
 moF
-bjv
+bjw
 aQe
 aZE
 bff
@@ -142985,9 +142985,9 @@ aax
 aaH
 abd
 abC
-bjE
+bjF
 acF
-bjC
+bjD
 adG
 abd
 afg
@@ -143147,9 +143147,9 @@ aay
 aaI
 abe
 abe
-bjF
+bjG
 acG
-bjD
+bjE
 abe
 abe
 afh
