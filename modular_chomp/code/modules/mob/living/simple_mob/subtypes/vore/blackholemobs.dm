@@ -1504,7 +1504,7 @@
 	icon_living = "soldier-lmg"
 	icon_state = "soldier-lmg"
 
-	loot_list = null
+	//loot_list = null // Outpost 21 edit(port) - Fix blackhole mobs
 	projectiletype = /obj/item/projectile/bullet/rifle/a545/bh1
 	projectilesound = 'sound/weapons/serdy/strela.ogg'
 	projectile_dispersion = 7
@@ -1534,7 +1534,7 @@
 	icon_living = "soldier-hmg"
 	icon_state = "soldier-hmg"
 
-	loot_list = null
+	//loot_list = null // Outpost 21 edit(port) - Fix blackhole mobs
 	projectiletype = /obj/item/projectile/bullet/rifle/a545/bh2
 	projectilesound = 'sound/weapons/serdy/strela.ogg'
 	projectile_dispersion = 7
