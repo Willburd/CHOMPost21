@@ -24,6 +24,19 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/airless,
 /area/submap/event/has_open_space)
+"aad" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/brown/border{
+	dir = 1
+	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 2;
+	c_tag = "REX - Mining Airlock"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/starboard_airlock)
 "aae" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/brown/border,
@@ -40,6 +53,15 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
+"aag" = (
+/obj/effect/floorbreak,
+/mob/living/simple_mob/vore/blackhole/acolyte/ranged/shotgun,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/observation)
+"aah" = (
+/mob/living/simple_mob/vore/blackhole/acolyte/ranged/lightning,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/observation)
 "aai" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -56,6 +78,18 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor,
 /area/offworld/orbital/station/access_shaft/upper)
+"aaj" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 4
+	},
+/mob/living/simple_mob/vore/blackhole/acolyte/ranged/plasma{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/observation)
 "aan" = (
 /obj/machinery/porta_turret/poi{
 	installation = /obj/item/gun/projectile/automatic/serdy/barka;
@@ -7876,30 +7910,6 @@
 /obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
-"aHl" = (
-/obj/structure/table/rack/gun_rack/steel,
-/obj/item/gun/energy/plasma/x16b{
-	pixel_y = 9;
-	pixel_x = -16
-	},
-/obj/item/gun/energy/plasma/x16b{
-	pixel_y = 9;
-	pixel_x = -16
-	},
-/obj/item/gun/energy/plasma/x16b{
-	pixel_y = 9;
-	pixel_x = -16
-	},
-/obj/item/gun/projectile/serdy_pistols/pmx,
-/obj/item/gun/projectile/serdy_pistols/pmx,
-/obj/item/gun/projectile/serdy_pistols/pmx,
-/obj/item/gun/projectile/automatic/serdy/zvir{
-	pixel_x = -11;
-	pixel_y = -10
-	},
-/obj/effect/map_effect/event_explosions/chain_reaction/medium,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
 "aHC" = (
 /obj/structure/boulder,
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
@@ -9535,30 +9545,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/orbital_pod_one)
-"ccQ" = (
-/obj/structure/table/rack/gun_rack/steel,
-/obj/item/gun/projectile/automatic/serdy/valik{
-	pixel_y = 6;
-	pixel_x = -14
-	},
-/obj/item/gun/projectile/automatic/serdy/valik{
-	pixel_y = 6;
-	pixel_x = -14
-	},
-/obj/item/gun/projectile/automatic/serdy/valik{
-	pixel_y = 6;
-	pixel_x = -14
-	},
-/obj/item/gun/projectile/automatic/serdy/viper,
-/obj/item/gun/projectile/automatic/serdy/viper,
-/obj/item/gun/projectile/automatic/serdy/viper,
-/obj/item/gun/projectile/automatic/serdy/lynx{
-	pixel_y = -7;
-	pixel_x = -11
-	},
-/obj/effect/map_effect/event_explosions/chain_reaction/medium,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
 "cdF" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -12410,6 +12396,10 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 8;
+	c_tag = "REX - Aft Escape Pod"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "eQV" = (
@@ -12953,8 +12943,9 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/medical_treatment)
 "fvv" = (
-/obj/structure/window/reinforced{
-	dir = 4
+/obj/structure/fans/hardlight/colorable{
+	color = "#A663FF";
+	light_color = "#A663FF"
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/observation)
@@ -13598,6 +13589,10 @@
 	},
 /obj/effect/floor_decal/corner/orange/border{
 	dir = 8
+	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 4;
+	c_tag = "REX - Ferry Dock"
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
@@ -15355,6 +15350,10 @@
 	frequency = 1381
 	},
 /obj/effect/floorbreak,
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 4;
+	c_tag = "REX - Upper Trawler Dock"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/dockingarm)
 "hPG" = (
@@ -15663,9 +15662,6 @@
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "ifz" = (
 /obj/structure/table/rack/gun_rack/steel,
-/obj/item/ammo_magazine/barka,
-/obj/item/ammo_magazine/barka,
-/obj/item/ammo_magazine/barka,
 /obj/item/ammo_casing/a80mm{
 	pixel_y = -10
 	},
@@ -17698,6 +17694,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 4;
+	c_tag = "REX - Mining Observation"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "koW" = (
@@ -19067,6 +19067,10 @@
 	},
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
+	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 1;
+	c_tag = "REX - Upper Stairwell"
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
@@ -25569,9 +25573,6 @@
 /obj/structure/bed/chair/bay/chair/padded/purple{
 	dir = 4
 	},
-/mob/living/simple_mob/vore/blackhole/acolyte/ranged/flagbearer{
-	dir = 4
-	},
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
 "rIr" = (
@@ -26194,6 +26195,10 @@
 	},
 /obj/item/geiger/wall/east,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 8;
+	c_tag = "REX - Fore Escape Pods"
+	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/halls/central)
 "siY" = (
@@ -27508,15 +27513,6 @@
 	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/halls/starboard)
-"tms" = (
-/obj/structure/bed/chair/bay/chair/padded/purple{
-	dir = 4
-	},
-/mob/living/simple_mob/vore/blackhole/acolyte/ranged/plasma{
-	dir = 4
-	},
-/turf/simulated/floor/blackhole/grate,
-/area/submap/event)
 "tmv" = (
 /obj/machinery/light{
 	light_color = "#FF3A3A";
@@ -28953,6 +28949,10 @@
 	dir = 4
 	},
 /obj/effect/floorbreak,
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 1;
+	c_tag = "REX - AI Access Tunnel"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "uAC" = (
@@ -30053,77 +30053,6 @@
 /area/offworld/orbital/station/medical_treatment)
 "vwp" = (
 /obj/structure/table/rack/gun_rack/steel,
-/obj/item/cell/x16b{
-	pixel_x = -7
-	},
-/obj/item/cell/x16b{
-	pixel_x = -7
-	},
-/obj/item/cell/x16b{
-	pixel_x = -7
-	},
-/obj/item/cell/x16b{
-	pixel_x = -7
-	},
-/obj/item/ammo_magazine/viper,
-/obj/item/ammo_magazine/viper,
-/obj/item/ammo_magazine/viper,
-/obj/item/ammo_magazine/viper,
-/obj/item/ammo_magazine/lynx{
-	pixel_x = 7;
-	pixel_y = -7
-	},
-/obj/item/ammo_magazine/lynx{
-	pixel_x = 7;
-	pixel_y = -7
-	},
-/obj/item/ammo_magazine/lynx{
-	pixel_x = 7;
-	pixel_y = -7
-	},
-/obj/item/ammo_magazine/lynx{
-	pixel_x = 7;
-	pixel_y = -7
-	},
-/obj/item/ammo_magazine/pmx{
-	pixel_x = 4
-	},
-/obj/item/ammo_magazine/pmx{
-	pixel_x = 4
-	},
-/obj/item/ammo_magazine/pmx{
-	pixel_x = 4
-	},
-/obj/item/ammo_magazine/pmx{
-	pixel_x = 4
-	},
-/obj/item/ammo_magazine/pmx{
-	pixel_x = 4
-	},
-/obj/item/ammo_magazine/zvir{
-	pixel_x = -7;
-	pixel_y = -8
-	},
-/obj/item/ammo_magazine/zvir{
-	pixel_x = -7;
-	pixel_y = -8
-	},
-/obj/item/ammo_magazine/zvir{
-	pixel_x = -7;
-	pixel_y = -8
-	},
-/obj/item/ammo_magazine/zvir{
-	pixel_x = -7;
-	pixel_y = -8
-	},
-/obj/item/ammo_magazine/zvir{
-	pixel_x = -7;
-	pixel_y = -8
-	},
-/obj/item/ammo_magazine/zvir{
-	pixel_x = -7;
-	pixel_y = -8
-	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
 "vyC" = (
@@ -30874,12 +30803,6 @@
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor,
 /area/offworld/orbital/station/medical_treatment)
-"wkt" = (
-/obj/structure/table/rack/gun_rack/steel,
-/obj/item/gun/projectile/automatic/serdy/voroh,
-/obj/effect/map_effect/event_explosions/chain_reaction/medium,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/submap/event)
 "wkz" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4;
@@ -31792,7 +31715,6 @@
 /area/offworld/orbital/station/ai_transit_hub)
 "wTm" = (
 /obj/structure/table/rack/gun_rack/steel,
-/obj/item/gun/projectile/automatic/serdy/barka,
 /obj/effect/map_effect/event_explosions/chain_reaction/medium,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/event)
@@ -54799,7 +54721,7 @@ iaC
 aHC
 cDt
 kdz
-miS
+aad
 xev
 qea
 hCS
@@ -55411,9 +55333,9 @@ twG
 dZD
 skg
 vAV
-ceC
+aah
 dZD
-dZD
+aag
 aGk
 gTI
 kXx
@@ -55573,7 +55495,7 @@ cEi
 lDB
 lDB
 lDB
-lDB
+aaj
 lDB
 lDB
 lDB
@@ -56706,7 +56628,7 @@ ovt
 ovt
 aap
 arr
-ccQ
+wTm
 aaK
 aru
 aaK
@@ -56868,11 +56790,11 @@ ovt
 ovt
 aap
 aap
-aHl
+wTm
 aaK
 aaK
 aaK
-wkt
+wTm
 aap
 aap
 ovt
@@ -57355,7 +57277,7 @@ ovt
 ovt
 ovt
 aap
-tms
+rHT
 arw
 rHT
 aap

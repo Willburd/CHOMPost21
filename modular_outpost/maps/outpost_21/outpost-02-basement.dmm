@@ -26156,6 +26156,7 @@
 /obj/effect/floor_decal/corner/blue/border{
 	dir = 1
 	},
+/obj/machinery/deployable/barrier,
 /turf/simulated/floor/tiled/dark,
 /area/maintenance/cave)
 "aXS" = (
@@ -31125,6 +31126,15 @@
 /obj/item/ammo_magazine/m16/ap,
 /turf/simulated/floor/tiled/milspec,
 /area/rnd/xenobiology/xenobioh)
+"bjG" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/obj/structure/cable/orange{
+	icon_state = "4-8"
+	},
+/obj/machinery/deployable/barrier,
+/turf/simulated/floor/tiled/dark,
+/area/maintenance/cave)
 "bjI" = (
 /obj/machinery/power/apc{
 	name = "south bump";
@@ -80427,9 +80437,6 @@
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/barricade{
-	material = "steel"
-	},
 /turf/simulated/floor/tiled/dark,
 /area/medical/medbay2)
 "nEo" = (
@@ -82189,7 +82196,6 @@
 /obj/effect/floor_decal/corner/blue/border{
 	dir = 1
 	},
-/obj/item/material/barbedwire/start_active,
 /turf/simulated/floor/tiled/dark,
 /area/maintenance/cave)
 "pQR" = (
@@ -83138,7 +83144,6 @@
 	pixel_x = -8;
 	pixel_y = 30
 	},
-/obj/structure/barricade/sandbag,
 /turf/simulated/floor/tiled/dark,
 /area/maintenance/cave)
 "qYe" = (
@@ -84056,6 +84061,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/machinery/deployable/barrier,
 /turf/simulated/floor/tiled/dark,
 /area/maintenance/cave)
 "sbq" = (
@@ -86651,9 +86657,6 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals10,
-/obj/structure/barricade{
-	material = "steel"
-	},
 /turf/simulated/floor/tiled/dark,
 /area/maintenance/cave)
 "vJP" = (
@@ -128136,7 +128139,7 @@ aMW
 bAU
 aXR
 saQ
-iAF
+bjG
 alY
 cjn
 bHf
@@ -128783,7 +128786,7 @@ aWf
 aVN
 bAV
 pQH
-bhY
+lOX
 mbI
 jRN
 lmO

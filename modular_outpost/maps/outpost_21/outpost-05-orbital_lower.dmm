@@ -529,6 +529,14 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
+"abh" = (
+/obj/effect/auto_roof{
+	roof_type = /turf/simulated/floor/reinforced/airless
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/mob/living/simple_mob/vore/blackhole/acolyte/ranged/shotgun,
+/turf/simulated/floor/blackhole/grate,
+/area/submap/event)
 "abi" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
@@ -2589,13 +2597,6 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole/grate,
 /area/submap/event)
-"bim" = (
-/obj/machinery/light/small{
-	dir = 1
-	},
-/mob/living/simple_mob/mechanical/blackhole,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/starboard)
 "biB" = (
 /obj/structure/table/woodentable,
 /obj/random/maintenance/foodstuff,
@@ -2694,6 +2695,10 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/industrial/danger,
 /obj/item/geiger/wall/south,
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 1;
+	c_tag = "REX - Port Dock Cargo Bay"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "bkH" = (
@@ -6857,6 +6862,10 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 2;
+	c_tag = "REX - Solar Control"
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/solar_control)
 "egV" = (
@@ -10658,6 +10667,10 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/structure/barricade/sandbag,
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 1;
+	c_tag = "REX - Lower Stairwell"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "gWi" = (
@@ -15875,6 +15888,10 @@
 	dir = 4
 	},
 /obj/item/geiger/wall/east,
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 8;
+	c_tag = "REX - Lower Elevator"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "kFy" = (
@@ -19533,6 +19550,10 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
 	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 1;
+	c_tag = "REX - Port Dock Lower"
+	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/access_shaft/lower)
 "nsW" = (
@@ -21264,6 +21285,10 @@
 "oCB" = (
 /obj/effect/floor_decal/corner/blue{
 	dir = 6
+	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 8;
+	c_tag = "REX - Lower Medbay"
 	},
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
@@ -23921,6 +23946,10 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 8;
+	c_tag = "REX - PTL East"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "qLV" = (
@@ -26538,6 +26567,10 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 1;
+	c_tag = "REX - RUST South"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_core)
 "sxI" = (
@@ -27727,7 +27760,6 @@
 	},
 /obj/machinery/hologram/holopad,
 /obj/effect/decal/cleanable/blood,
-/mob/living/simple_mob/vore/blackhole/trooper/ranged/pistols,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/gas_storage)
 "tov" = (
@@ -28123,7 +28155,6 @@
 /area/submap/event)
 "tEa" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/cyan,
-/mob/living/simple_mob/vore/blackhole/grotesque,
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
@@ -29771,6 +29802,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 2;
+	c_tag = "REX - PTL North"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "uWX" = (
@@ -30450,13 +30485,6 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/blackhole,
 /area/submap/event)
-"vDB" = (
-/obj/machinery/light/small{
-	dir = 4
-	},
-/mob/living/simple_mob/mechanical/blackhole,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/starboard)
 "vDR" = (
 /obj/structure/cable/green{
 	icon_state = "6-8"
@@ -51704,7 +51732,7 @@ rHD
 tEN
 hlz
 ybo
-fhh
+hWt
 hWt
 hWt
 hWt
@@ -51870,7 +51898,7 @@ hWt
 hWt
 hWt
 hWt
-fhh
+hWt
 cpF
 erP
 jga
@@ -52192,7 +52220,7 @@ jpM
 knT
 mrr
 oNe
-bim
+pAh
 hWt
 vKv
 xmG
@@ -52677,7 +52705,7 @@ oNe
 hWt
 hxe
 kyc
-fhh
+hWt
 tnJ
 hWt
 gYD
@@ -53645,7 +53673,7 @@ sFS
 vqQ
 sFS
 hWt
-fhh
+hWt
 gYD
 aGG
 oNe
@@ -53958,7 +53986,7 @@ lxd
 lxd
 oNe
 oNe
-fhh
+hWt
 hWt
 oNe
 oNe
@@ -53966,7 +53994,7 @@ iBo
 hWt
 kyc
 bVB
-fhh
+hWt
 iDH
 hWt
 dJT
@@ -54286,7 +54314,7 @@ oNe
 oNe
 hWt
 nsW
-vDB
+tnJ
 hWt
 oNe
 hWt
@@ -54747,7 +54775,7 @@ lnT
 lnT
 lnT
 aNA
-isb
+djD
 cDT
 oUJ
 rkO
@@ -55575,7 +55603,7 @@ eoM
 bmg
 lxd
 gYD
-fhh
+hWt
 oNe
 oNe
 oNe
@@ -65514,8 +65542,8 @@ aVr
 aat
 aat
 jYV
-iiT
-iiT
+abh
+abh
 jYV
 aat
 aat
