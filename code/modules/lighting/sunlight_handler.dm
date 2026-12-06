@@ -14,9 +14,6 @@
 			var/turf/T = GetAbove(src)
 			if(T && !isopenturf(T) && (SSplanets.z_to_planet.len >= T.z && SSplanets.z_to_planet[T.z]))
 				make_indoors()
-		var/area/A = loc
-		if(A.isAlwaysIndoors())
-			make_indoors()
 		if(!shandler_noinit)
 			shandler = new(src)
 			shandler.manualInit()
