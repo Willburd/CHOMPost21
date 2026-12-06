@@ -29319,6 +29319,16 @@
 /mob/living/simple_mob/vore/horse/kelpie,
 /turf/simulated/floor/water/turfpack/muriki,
 /area/mine/unexplored/muriki/cave/sci)
+"bfS" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/machinery/vending/loadout/overwear,
+/turf/simulated/floor/tiled/steel,
+/area/crew_quarters/locker)
 "bfW" = (
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 8
@@ -70808,6 +70818,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
+/obj/machinery/vending/loadout/clothing,
 /turf/simulated/floor/tiled/steel,
 /area/crew_quarters/locker)
 "cXj" = (
@@ -137780,7 +137791,7 @@ bix
 biO
 blo
 cXi
-blo
+bfS
 blZ
 bna
 bof

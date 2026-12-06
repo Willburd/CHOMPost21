@@ -7599,13 +7599,13 @@
 	dir = 4;
 	pixel_x = -32
 	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 8
-	},
-/obj/effect/floor_decal/spline/fancy/wood{
+/obj/structure/bed/chair/sofa/corner{
 	dir = 4
 	},
-/turf/simulated/floor/wood,
+/obj/effect/floor_decal/spline/plain{
+	dir = 9
+	},
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "ami" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -15319,6 +15319,9 @@
 	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/unexplored/muriki/mountainnorth)
+"aEY" = (
+/turf/simulated/floor/wood/hardwood,
+/area/hallway/secondary/entry/docking_lounge)
 "aEZ" = (
 /obj/structure/prop/rock/small/alt,
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
@@ -15333,6 +15336,19 @@
 "aFc" = (
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/mine/explored/muriki/mountaineast)
+"aFd" = (
+/obj/structure/bed/chair/sofa/left,
+/obj/effect/floor_decal/spline/plain{
+	dir = 1
+	},
+/turf/simulated/floor/carpet/bcarpet,
+/area/hallway/secondary/entry/docking_lounge)
+"aFe" = (
+/obj/effect/floor_decal/spline/plain{
+	dir = 1
+	},
+/turf/simulated/floor/carpet/bcarpet,
+/area/hallway/secondary/entry/docking_lounge)
 "aFf" = (
 /obj/structure/prop/rock/sharp,
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
@@ -15344,6 +15360,26 @@
 "aFh" = (
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/mine/unexplored/muriki/valleyeast)
+"aFi" = (
+/obj/structure/table/hardwoodtable,
+/obj/machinery/recharger{
+	pixel_x = -5
+	},
+/obj/machinery/recharger{
+	pixel_x = 6
+	},
+/obj/effect/floor_decal/spline/plain,
+/turf/simulated/floor/carpet/bcarpet,
+/area/hallway/secondary/entry/docking_lounge)
+"aFj" = (
+/obj/structure/bed/chair/bay/comfy/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/spline/plain{
+	dir = 6
+	},
+/turf/simulated/floor/carpet/bcarpet,
+/area/hallway/secondary/entry/docking_lounge)
 "aFk" = (
 /obj/structure/prop/rock/flat,
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
@@ -20286,13 +20322,6 @@
 	},
 /turf/simulated/floor/wood/turfpack/muriki,
 /area/specialty/stowaway_clubhouse)
-"aWn" = (
-/obj/structure/table/woodentable,
-/obj/machinery/computer/security/telescreen/entertainment{
-	pixel_x = 9
-	},
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "aWo" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
@@ -20951,14 +20980,6 @@
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
 /area/bridge/meeting_room)
-"aXs" = (
-/obj/structure/bed/chair/sofa/right/teal,
-/obj/effect/floor_decal/spline/plain{
-	dir = 1
-	},
-/obj/effect/landmark/redspaceexit,
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "aXt" = (
 /turf/simulated/floor/carpet/tealcarpet,
 /area/crew_quarters/heads/hop)
@@ -26903,10 +26924,10 @@
 /area/muriki/crew/casino)
 "bxx" = (
 /obj/structure/disposalpipe/segment{
-	dir = 4
+	icon_state = "pipe-c";
+	dir = 2
 	},
-/obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/carpet/turcarpet,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "bxF" = (
 /obj/effect/floor_decal/milspec/color/red/half{
@@ -28715,15 +28736,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
-"cfX" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 8
-	},
-/turf/simulated/floor/wood,
-/area/hallway/secondary/entry/docking_lounge)
 "cgc" = (
 /obj/machinery/camera/network/security{
 	dir = 1;
@@ -34464,8 +34476,8 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 10
 	},
-/obj/machinery/vending/loadout/accessory,
-/turf/simulated/floor/wood,
+/obj/machinery/vending/foodmeat,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "emJ" = (
 /obj/item/stack/rods,
@@ -36903,8 +36915,7 @@
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 8
 	},
-/obj/effect/floor_decal/spline/fancy/wood/corner,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "fhs" = (
 /turf/simulated/mineral/floor/turfpack/muriki{
@@ -38775,10 +38786,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 1
-	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "fSy" = (
 /obj/effect/floor_decal/borderfloor/corner{
@@ -39597,18 +39605,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/engineering/corepower)
-"ghT" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/structure/bed/chair/sofa/left/teal{
-	dir = 1
-	},
-/obj/effect/floor_decal/spline/plain{
-	dir = 6
-	},
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "gie" = (
 /turf/simulated/wall/fancy_shuttle/window{
 	fancy_shuttle_tag = "eng"
@@ -39619,14 +39615,11 @@
 /turf/simulated/floor/plating,
 /area/engineering/drone_fabrication)
 "gio" = (
-/obj/machinery/disposal/mail_reciever{
-	name = "disposal mail destination(Arrivals)"
+/obj/structure/bed/chair/sofa/corner,
+/obj/effect/floor_decal/spline/plain{
+	dir = 5
 	},
-/obj/structure/disposalpipe/trunk,
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 4
-	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "gis" = (
 /turf/simulated/floor/tiled,
@@ -42319,13 +42312,21 @@
 /turf/simulated/floor/tiled/kafel_full,
 /area/crew_quarters/kitchen)
 "heM" = (
-/obj/machinery/vending/loadout/clothing,
 /obj/machinery/alarm{
 	dir = 1;
 	pixel_y = -26
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/simulated/floor/wood,
+/obj/machinery/disposal/mail_reciever{
+	name = "disposal mail destination(Arrivals)"
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "hfl" = (
 /obj/effect/floor_decal/spline/plain,
@@ -42529,28 +42530,21 @@
 /turf/simulated/floor/tiled/freezer,
 /area/security/detectives_office)
 "hjh" = (
-/obj/structure/disposalpipe/segment{
-	dir = 8;
-	icon_state = "pipe-c"
-	},
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/obj/item/juke_remote{
-	autolinkareajuke_onspawn = /area/djstation
-	},
-/obj/structure/table/glass,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "hju" = (
 /obj/machinery/atmospherics/unary/vent_pump/on,
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 8
-	},
-/obj/effect/floor_decal/spline/fancy/wood{
+/obj/structure/bed/chair/sofa/right{
 	dir = 4
 	},
-/turf/simulated/floor/wood,
+/obj/effect/floor_decal/spline/plain{
+	dir = 10
+	},
+/obj/effect/landmark/start/command_officer,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "hjJ" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -42561,7 +42555,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 4
 	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "hjK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -43007,16 +43001,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/maintenance/disposal)
-"hqJ" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/structure/bed/chair/sofa/left/teal{
-	dir = 1
-	},
-/obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "hqY" = (
 /obj/structure/cable/orange{
 	icon_state = "2-8"
@@ -43508,7 +43492,6 @@
 /turf/simulated/floor/plating,
 /area/maintenance/medicelev)
 "hAl" = (
-/obj/machinery/vending/cigarette,
 /obj/machinery/light{
 	dir = 1
 	},
@@ -43521,7 +43504,8 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 5
 	},
-/turf/simulated/floor/wood,
+/obj/machinery/vending/bepis,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "hAu" = (
 /obj/structure/window/reinforced/holiday,
@@ -44068,8 +44052,9 @@
 /turf/simulated/floor/plating,
 /area/medical/medbay)
 "hHZ" = (
-/obj/structure/table/woodentable,
-/turf/simulated/floor/carpet/turcarpet,
+/obj/structure/table/hardwoodtable,
+/obj/effect/floor_decal/spline/plain,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "hIf" = (
 /obj/structure/extinguisher_cabinet{
@@ -44478,10 +44463,7 @@
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 4
 	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 4
-	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "hPu" = (
 /obj/machinery/door/airlock/vault/bolted{
@@ -44733,21 +44715,16 @@
 /turf/simulated/floor/wood,
 /area/crew_quarters/courtroom)
 "hTt" = (
-/obj/structure/disposalpipe/segment,
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 4
-	},
-/obj/structure/table/glass,
-/obj/machinery/recharger{
-	pixel_x = -5
-	},
-/obj/machinery/recharger{
-	pixel_x = 6
-	},
 /obj/machinery/light{
 	dir = 4
 	},
-/turf/simulated/floor/wood,
+/obj/structure/bed/chair/sofa/left{
+	dir = 8
+	},
+/obj/effect/floor_decal/spline/plain{
+	dir = 6
+	},
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "hTw" = (
 /obj/structure/sink{
@@ -47863,7 +47840,6 @@
 /turf/simulated/floor/tiled/old_cargo/white,
 /area/medical/medbay_primary_storage)
 "iSz" = (
-/obj/machinery/vending/fitness,
 /obj/machinery/status_display{
 	pixel_y = 32
 	},
@@ -47878,7 +47854,8 @@
 	pixel_x = -30;
 	pixel_y = 9
 	},
-/turf/simulated/floor/wood,
+/obj/machinery/vending/coffee,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "iSS" = (
 /obj/structure/cliff{
@@ -48541,10 +48518,7 @@
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 8
 	},
-/obj/effect/floor_decal/spline/fancy/wood/corner{
-	dir = 1
-	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "jek" = (
 /obj/machinery/door/firedoor/multi_tile/glass{
@@ -50236,7 +50210,13 @@
 /turf/simulated/floor/tiled/kafel_full/white,
 /area/muriki/bridge/showers)
 "jIn" = (
-/turf/simulated/floor/wood,
+/obj/structure/bed/chair/bay/comfy/red{
+	dir = 4
+	},
+/obj/effect/floor_decal/spline/plain{
+	dir = 10
+	},
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "jIs" = (
 /obj/structure/table/steel,
@@ -51441,8 +51421,8 @@
 	},
 /obj/structure/cable/green,
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/machinery/vending/loadout/overwear,
-/turf/simulated/floor/wood,
+/obj/machinery/vending/snack,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "kcH" = (
 /obj/structure/bed/chair/backed_grey{
@@ -52375,7 +52355,7 @@
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 4
 	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "kqV" = (
 /obj/effect/floor_decal/milspec/color/red/half{
@@ -52823,10 +52803,8 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/sleeper)
 "kzV" = (
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 1
-	},
-/turf/simulated/floor/wood,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "kAr" = (
 /obj/machinery/door/airlock{
@@ -54270,12 +54248,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/security/checkpoint2)
-"laP" = (
-/obj/effect/floor_decal/spline/fancy/wood/corner{
-	dir = 8
-	},
-/turf/simulated/floor/wood,
-/area/hallway/secondary/entry/docking_lounge)
 "laQ" = (
 /obj/effect/landmark/event_spawn/dronepod_landing,
 /turf/simulated/floor/tiled,
@@ -54877,11 +54849,8 @@
 	},
 /area/maintenance/wastedisposal)
 "lmI" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 1
-	},
 /obj/effect/landmark/event_spawn/dronepod_landing,
-/turf/simulated/floor/carpet/turcarpet,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "lmU" = (
 /turf/simulated/floor/water/acidic/shoreline/shoreline_flesh/indoor/turfpack/muriki{
@@ -56712,11 +56681,11 @@
 /turf/simulated/floor/tiled/old_tile/white,
 /area/security/security_equiptment_storage)
 "lSx" = (
-/obj/machinery/vending/food,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/simulated/floor/wood,
+/obj/machinery/vending/cigarette,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "lSC" = (
 /obj/structure/table/standard,
@@ -59620,17 +59589,6 @@
 /obj/item/circuitboard/rdservercontrol,
 /turf/simulated/floor/tiled/milspec,
 /area/storage/tech)
-"mVa" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/structure/bed/chair/sofa/right/teal{
-	dir = 1
-	},
-/obj/effect/floor_decal/spline/plain,
-/obj/effect/landmark/start/command_officer,
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "mVf" = (
 /obj/machinery/camera/network/outside{
 	c_tag = "EXT - Bridge East";
@@ -60942,13 +60900,6 @@
 	outdoors = 1
 	},
 /area/muriki/grounds/civ)
-"nsr" = (
-/obj/structure/bed/chair/sofa/right/teal,
-/obj/effect/floor_decal/spline/plain{
-	dir = 9
-	},
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "nsK" = (
 /obj/effect/floor_decal/corner/blue/full,
 /obj/structure/sign/painting/public{
@@ -61158,12 +61109,10 @@
 /turf/simulated/floor/wood,
 /area/bridge/meeting_room)
 "nvx" = (
-/obj/structure/railing,
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/effect/floor_decal/spline/fancy/wood/corner{
-	dir = 4
-	},
-/turf/simulated/floor/wood,
+/obj/structure/bed/pillowpile/black,
+/obj/structure/railing/grey,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "nvz" = (
 /turf/simulated/wall/r_wall,
@@ -61474,10 +61423,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 1
-	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "nBt" = (
 /obj/structure/table/standard,
@@ -63840,14 +63786,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/structure/bed/chair/sofa/right/teal{
-	dir = 1
-	},
-/obj/effect/floor_decal/spline/plain{
-	dir = 10
-	},
-/obj/effect/landmark/start/command_officer,
-/turf/simulated/floor/carpet/turcarpet,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "ovT" = (
 /obj/effect/floor_decal/corner/brown{
@@ -64114,11 +64053,14 @@
 /turf/simulated/floor/tiled,
 /area/quartermaster/mining)
 "oBP" = (
-/obj/machinery/vending/bepis,
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 1
+/obj/structure/bed/chair/bay/comfy/red{
+	dir = 8
 	},
-/turf/simulated/floor/wood,
+/obj/effect/floor_decal/spline/plain{
+	dir = 5
+	},
+/obj/effect/landmark/redspaceexit,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "oBV" = (
 /obj/structure/filingcabinet/security{
@@ -64651,11 +64593,11 @@
 /turf/simulated/floor/tiled,
 /area/quartermaster/mining/processing)
 "oLu" = (
-/obj/machinery/vending/foodfast,
-/obj/effect/floor_decal/spline/fancy/wood{
+/obj/structure/table/hardwoodtable,
+/obj/effect/floor_decal/spline/plain{
 	dir = 1
 	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "oLw" = (
 /obj/effect/floor_decal/borderfloor,
@@ -68687,11 +68629,12 @@
 /turf/simulated/floor/tiled/dark,
 /area/security/kennels)
 "qjK" = (
+/obj/structure/bed/chair/sofa,
 /obj/effect/floor_decal/spline/plain{
-	dir = 8
+	dir = 1
 	},
-/obj/structure/table/woodentable,
-/turf/simulated/floor/carpet/turcarpet,
+/obj/effect/landmark/start/command_officer,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "qjX" = (
 /obj/structure/sign/department/prison{
@@ -69037,9 +68980,7 @@
 	pixel_y = -32
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
-/mob/living/simple_mob/animal/passive/cat/runtime,
-/obj/structure/dogbed,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "qqU" = (
 /obj/machinery/door/firedoor/glass,
@@ -69688,12 +69629,10 @@
 /turf/simulated/mineral/alt/turfpack/muriki,
 /area/mine/unexplored/muriki/valleyeast)
 "qBG" = (
-/obj/structure/table/woodentable,
-/obj/item/material/ashtray/plastic,
-/obj/effect/floor_decal/spline/plain{
-	dir = 8
-	},
-/turf/simulated/floor/carpet/turcarpet,
+/obj/structure/table/hardwoodtable,
+/obj/item/material/ashtray/glass,
+/obj/effect/floor_decal/spline/plain,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "qBK" = (
 /obj/effect/floor_decal/borderfloor{
@@ -69837,12 +69776,16 @@
 /turf/simulated/floor/tiled/freezer,
 /area/security/detectives_office)
 "qEk" = (
-/obj/structure/table/woodentable,
-/obj/effect/floor_decal/spline/plain{
-	dir = 4
+/obj/structure/table/hardwoodtable,
+/obj/machinery/computer/security/telescreen/entertainment{
+	pixel_x = 9;
+	pixel_y = -2
 	},
-/obj/item/expi_pamphlet,
-/turf/simulated/floor/carpet/turcarpet,
+/obj/item/material/ashtray/glass{
+	pixel_x = -11
+	},
+/obj/effect/floor_decal/spline/plain,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "qEC" = (
 /obj/structure/sign/directions/security/interrogation{
@@ -72877,12 +72820,11 @@
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "rKU" = (
+/obj/structure/bed/chair/sofa/right,
 /obj/effect/floor_decal/spline/plain{
-	dir = 4
+	dir = 1
 	},
-/obj/structure/table/woodentable,
-/obj/item/material/ashtray/plastic,
-/turf/simulated/floor/carpet/turcarpet,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "rLi" = (
 /obj/effect/landmark/start{
@@ -73385,11 +73327,13 @@
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
 /area/mine/unexplored/muriki/valleyeast)
 "rTX" = (
-/obj/machinery/vending/foodmeat,
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 1
+/obj/structure/bed/chair/bay/comfy/red{
+	dir = 4
 	},
-/turf/simulated/floor/wood,
+/obj/effect/floor_decal/spline/plain{
+	dir = 9
+	},
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "rTY" = (
 /obj/structure/grille,
@@ -75700,14 +75644,6 @@
 /obj/structure/ladder,
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/cargomid)
-"sLE" = (
-/obj/structure/bed/chair/sofa/left/teal,
-/obj/effect/floor_decal/spline/plain{
-	dir = 1
-	},
-/obj/effect/landmark/start/command_officer,
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "sLR" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/dispenser,
@@ -75867,13 +75803,6 @@
 	outdoors = 1
 	},
 /area/engineering/engine_room)
-"sOY" = (
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 4
-	},
-/obj/machinery/elevator_warning/inverted,
-/turf/simulated/floor/wood,
-/area/hallway/secondary/entry/docking_lounge)
 "sPo" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
@@ -76228,10 +76157,6 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
-"sVJ" = (
-/obj/effect/floor_decal/spline/fancy/wood,
-/turf/simulated/floor/wood,
-/area/hallway/secondary/entry/docking_lounge)
 "sVN" = (
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list(10)
@@ -78235,13 +78160,6 @@
 /obj/structure/closet/crate/solar,
 /turf/simulated/floor/tiled/techfloor,
 /area/engineering/auxstore)
-"tEZ" = (
-/obj/machinery/vending/snack,
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 1
-	},
-/turf/simulated/floor/wood,
-/area/hallway/secondary/entry/docking_lounge)
 "tFF" = (
 /obj/structure/bed/chair/bay/comfy/captain{
 	dir = 8;
@@ -79037,7 +78955,8 @@
 /turf/simulated/floor/tiled,
 /area/muriki/tramstation/civ)
 "tSX" = (
-/turf/simulated/floor/carpet/turcarpet,
+/obj/effect/floor_decal/spline/plain,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "tTe" = (
 /obj/structure/window/reinforced/holiday{
@@ -79763,12 +79682,6 @@
 	},
 /turf/simulated/floor/outdoors/snow/newdirt_under/turfpack/muriki,
 /area/muriki/grounds/engi)
-"ueG" = (
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 4
-	},
-/turf/simulated/floor/wood,
-/area/hallway/secondary/entry/docking_lounge)
 "ueL" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4;
@@ -80340,10 +80253,8 @@
 /area/muriki/bathroom/security)
 "uom" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner,
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 1
-	},
-/turf/simulated/floor/wood,
+/obj/structure/bed/pillowpile/black,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "uoy" = (
 /obj/effect/floor_decal/corner/blue{
@@ -80784,14 +80695,15 @@
 /turf/simulated/floor/tiled/dark,
 /area/security/kennels)
 "uvy" = (
-/obj/machinery/vending/coffee,
 /obj/machinery/camera/network/civilian{
 	c_tag = "CIV - Departure Waiting Lobby Northeast"
 	},
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/simulated/floor/wood,
+/obj/structure/dogbed,
+/mob/living/simple_mob/animal/passive/cat/runtime,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "uvI" = (
 /obj/effect/floor_decal/borderfloor{
@@ -84886,13 +84798,6 @@
 /obj/structure/window/reinforced/full/holiday,
 /turf/simulated/floor/plating,
 /area/quartermaster/warehouse)
-"vPp" = (
-/obj/structure/bed/chair/sofa/left/teal,
-/obj/effect/floor_decal/spline/plain{
-	dir = 5
-	},
-/turf/simulated/floor/carpet/turcarpet,
-/area/hallway/secondary/entry/docking_lounge)
 "vPB" = (
 /obj/machinery/disposal/wall{
 	dir = 4;
@@ -86114,8 +86019,7 @@
 /area/security/security_aid_station)
 "wjp" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/floor_decal/spline/fancy/wood,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "wjr" = (
 /obj/effect/floor_decal/borderfloor{
@@ -87356,10 +87260,10 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
 "wHr" = (
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 8
-	},
-/turf/simulated/floor/wood,
+/obj/structure/table/hardwoodtable,
+/obj/item/expi_pamphlet,
+/obj/effect/floor_decal/spline/plain,
+/turf/simulated/floor/carpet/bcarpet,
 /area/hallway/secondary/entry/docking_lounge)
 "wHz" = (
 /obj/effect/floor_decal/corner/orange{
@@ -87841,10 +87745,10 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 4
+/obj/machinery/elevator_warning/inverted{
+	pixel_x = -8
 	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "wPt" = (
 /obj/structure/disposalpipe/segment{
@@ -89637,11 +89541,12 @@
 /area/medical/exam_room)
 "xts" = (
 /obj/machinery/elevator_warning,
-/obj/structure/railing,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
 	},
-/turf/simulated/floor/wood,
+/obj/structure/bed/pillowpile/black,
+/obj/structure/railing/grey,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "xtt" = (
 /obj/structure/sign/warning{
@@ -90238,9 +90143,10 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/obj/structure/table/glass,
-/obj/item/walkpod,
-/turf/simulated/floor/wood,
+/obj/machinery/elevator_warning{
+	pixel_x = 8
+	},
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "xEF" = (
 /obj/structure/cable/green{
@@ -90438,14 +90344,14 @@
 /turf/simulated/floor/tiled/dark,
 /area/security/tactical)
 "xJL" = (
-/obj/machinery/vending/loadout/uniform,
 /obj/item/geiger/wall{
 	dir = 1;
 	pixel_y = -30
 	},
 /obj/machinery/light,
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/simulated/floor/wood,
+/obj/machinery/vending/foodfast,
+/turf/simulated/floor/wood/hardwood,
 /area/hallway/secondary/entry/docking_lounge)
 "xJQ" = (
 /obj/structure/cable/green{
@@ -138238,9 +138144,9 @@ wAv
 omg
 kWA
 lSx
-jIn
-sVJ
-nsr
+aEY
+aEY
+aEY
 qjK
 qBG
 ovS
@@ -138401,11 +138307,11 @@ isk
 seC
 rTX
 jIn
-sVJ
-sLE
+aEY
+aEY
+aFd
 hHZ
-hHZ
-hqJ
+ovS
 nBo
 kcq
 ybW
@@ -138562,10 +138468,10 @@ wAv
 tSA
 seC
 oLu
-jIn
+aFi
 wjp
 lmI
-tSX
+aFe
 tSX
 bxx
 kzV
@@ -138723,14 +138629,14 @@ uqQ
 wAv
 tSA
 seC
-tEZ
-jIn
-sVJ
-aXs
+oLu
 hHZ
-aWn
-mVa
-kzV
+aEY
+aEY
+aFe
+tSX
+aEY
+aEY
 qqI
 bYO
 lLo
@@ -138886,12 +138792,12 @@ wAv
 tSA
 seC
 oBP
-jIn
-sVJ
-vPp
+aFj
+aEY
+aEY
 rKU
 qEk
-ghT
+aEY
 uom
 hjJ
 bYO
@@ -139048,12 +138954,12 @@ hEb
 tSA
 seC
 uvy
-jIn
-laP
+aEY
+aEY
+aEY
+qjK
 wHr
-wHr
-wHr
-cfX
+aEY
 nvx
 rBG
 bYO
@@ -139210,8 +139116,8 @@ wAv
 tSA
 kWA
 hAl
-ueG
-sOY
+hjh
+hjh
 xEx
 gio
 hTt
