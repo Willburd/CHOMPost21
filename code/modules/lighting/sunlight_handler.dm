@@ -1,10 +1,11 @@
 /turf/simulated
 	var/datum/sunlight_handler/shandler
-	var/shandler_noinit = FALSE
+	var/shandler_noinit = TRUE
 
 /turf/simulated/Initialize(mapload)
 	. = ..()
 	if(mapload)
+		shandler_noinit = FALSE
 		return INITIALIZE_HINT_LATELOAD
 
 /turf/simulated/LateInitialize()
@@ -19,8 +20,39 @@
 
 /turf/simulated/lighting_build_overlay()
 	..()
-	if(shandler)
-		shandler.only_sun_object = lighting_object
+
+	if(!shandler)
+		return
+
+	shandler.only_sun_object = lighting_object
+
+	var/only_count = 0
+	var/shade_count = 0
+
+	if(lighting_corner_NE.sunlight == SUNLIGHT_ONLY)
+		only_count++
+	else if(lighting_corner_NE.sunlight == SUNLIGHT_ONLY_SHADE)
+		shade_count++
+
+	if(lighting_corner_NW.sunlight == SUNLIGHT_ONLY)
+		only_count++
+	else if(lighting_corner_NW.sunlight == SUNLIGHT_ONLY_SHADE)
+		shade_count++
+
+	if(lighting_corner_SE.sunlight == SUNLIGHT_ONLY)
+		only_count++
+	else if(lighting_corner_SE.sunlight == SUNLIGHT_ONLY_SHADE)
+		shade_count++
+
+	if(lighting_corner_SW.sunlight == SUNLIGHT_ONLY)
+		only_count++
+	else if(lighting_corner_SW.sunlight == SUNLIGHT_ONLY_SHADE)
+		shade_count++
+
+	if(only_count == 4)
+		lighting_object.set_sunonly(SUNLIGHT_ONLY, shandler.pshandler)
+	else if(shade_count == 4)
+		lighting_object.set_sunonly(SUNLIGHT_ONLY_SHADE, shandler.pshandler)
 
 /datum/sunlight_handler
 	var/datum/simple_sun/sun
