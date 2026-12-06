@@ -145,6 +145,7 @@
 
 	var/is_open = isopenturf(W)
 
+
 	var/turf/simulated/cur_turf = src
 	if(istype(cur_turf))
 		var/area/A = cur_turf.loc
