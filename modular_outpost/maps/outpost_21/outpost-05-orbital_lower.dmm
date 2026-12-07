@@ -649,6 +649,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-8"
 	},
+/obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "bk" = (
@@ -6322,6 +6323,9 @@
 	desc = "An adorable stuffed toy of a familiar robot!"
 	},
 /obj/structure/table/reinforced,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "mx" = (
@@ -6340,6 +6344,9 @@
 /obj/structure/table/reinforced,
 /obj/item/binoculars{
 	pixel_y = 6
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
@@ -11514,6 +11521,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-4"
 	},
+/obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "wm" = (
@@ -44473,7 +44481,7 @@ qq
 qc
 kR
 rH
-rH
+Pi
 rH
 rH
 OK
