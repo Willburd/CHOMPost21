@@ -61,20 +61,32 @@
 /datum/gear/fluff/ESHUI_commanderpin //A good goal for an antag to steal
 	display_name = "ESHUI Captaincy Medal"
 	path = /obj/item/clothing/accessory/medal/gold/captain/eshui
-	ckeywhitelist = list("seagha","remthebold")
-	character_name = list("Khrutch Yizhnera","Trashfire")
+	ckeywhitelist = list("seagha","remthebold","niilomarvy")
+	character_name = list("Khrutch Yizhnera","Trashfire","Iskgarl")
 
 /datum/gear/fluff/ESHUI_whiteheart
 	display_name = "ESHUI Medical Action Award"
 	path = /obj/item/clothing/accessory/medal/solgov/heart/eshui
-	ckeywhitelist = list("seagha","darklord92","lumithefox","cameron653","pirakahunter788","razgrizmazur")
-	character_name = list("Schale","Qdel","Nach Uligo","Tenepu","Calza Colfax","Midnight")
+	ckeywhitelist = list("seagha","darklord92","lumithefox","cameron653","pirakahunter788","razgrizmazur","atcman","natesaruli","remthebold","sabreknight","itsselis","caramelion")
+	character_name = list("Schale","Qdel","Nach Uligo","Tenepu","Calza Colfax","Midnight","Sydvan","Nebula-38","Cecil Colfax","Mochi","Inis","Chester Koifuuan","Lienshei","Ira Torr","Jeannot","Rowan")
 
 /datum/gear/fluff/ESHUI_servemed
 	display_name = "ESHUI Service Medal"
 	path = /obj/item/clothing/accessory/medal/solgov/gold/sun/eshui
 	ckeywhitelist = list("seagha")
 	character_name = list("Aiektaaknell")
+
+/datum/gear/fluff/ESHUI_Medhero_BHevent
+	display_name = "ESHUI Medal Of Heroism"
+	path = /obj/item/clothing/accessory/medal/solgov/gold/star/eshui
+	ckeywhitelist = list("ajects","astraether","atcman","cameron653","caramelion","chaosneo","darklord92","gigglingraven","ikidarsha","itsselis","th3l3gend27","niilomarvy","ozydev","pirakahunter788","razgrizmazur","remthebold","reoiteavali","sabreknight","seagha","silencedmp5a5","spectralriot","springskipper","synxplushy","thewatcherxacol","tinyterror597","yippeekiyote","valinari")
+	character_name = null
+
+/datum/gear/fluff/ESHUI_excephero
+	display_name = "ESHUI Medal of Exceptional Heroism"
+	path = /obj/item/clothing/accessory/medal/gold/heroism/eshui
+	ckeywhitelist = list("thewatcherxacol")
+	character_name = list("Vaklmer Peklxikarkeklvin")
 
 /datum/gear/fluff/ESHUI_goldhonormelt //Awarded for being the first to retrive it from the dragon's lair
 	display_name = "ESHUI Half-Melted Medal of Heroism"
