@@ -68,7 +68,7 @@
 	display_name = "ESHUI Medical Action Award"
 	path = /obj/item/clothing/accessory/medal/solgov/heart/eshui
 	ckeywhitelist = list("seagha","darklord92","lumithefox","cameron653","pirakahunter788","razgrizmazur","atcman","natesaruli","remthebold","sabreknight","itsselis","caramelion")
-	character_name = list("Schale","Qdel","Nach Uligo","Tenepu","Calza Colfax","Midnight","Sydvan","Nebula-38","Cecil Colfax","Mochi","Inis","Chester Koifuuan","Lienshei","Ira Torr", "Jeannot")
+	character_name = list("Schale","Qdel","Nach Uligo","Tenepu","Calza Colfax","Midnight","Sydvan","Nebula-38","Cecil Colfax","Mochi","Inis","Chester Koifuuan","Lienshei","Ira Torr","Jeannot","Rowan")
 
 /datum/gear/fluff/ESHUI_servemed
 	display_name = "ESHUI Service Medal"
