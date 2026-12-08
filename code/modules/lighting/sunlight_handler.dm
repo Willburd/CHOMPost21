@@ -29,25 +29,29 @@
 	var/only_count = 0
 	var/shade_count = 0
 
-	if(lighting_corner_NE.sunlight == SUNLIGHT_ONLY)
-		only_count++
-	else if(lighting_corner_NE.sunlight == SUNLIGHT_ONLY_SHADE)
-		shade_count++
+	switch(lighting_corner_NE.sunlight)
+		if(SUNLIGHT_ONLY)
+			only_count++
+		if(SUNLIGHT_ONLY_SHADE)
+			shade_count++
 
-	if(lighting_corner_NW.sunlight == SUNLIGHT_ONLY)
-		only_count++
-	else if(lighting_corner_NW.sunlight == SUNLIGHT_ONLY_SHADE)
-		shade_count++
+	switch(lighting_corner_NW.sunlight)
+		if(SUNLIGHT_ONLY)
+			only_count++
+		if(SUNLIGHT_ONLY_SHADE)
+			shade_count++
 
-	if(lighting_corner_SE.sunlight == SUNLIGHT_ONLY)
-		only_count++
-	else if(lighting_corner_SE.sunlight == SUNLIGHT_ONLY_SHADE)
-		shade_count++
+	switch(lighting_corner_SE.sunlight)
+		if(SUNLIGHT_ONLY)
+			only_count++
+		if(SUNLIGHT_ONLY_SHADE)
+			shade_count++
 
-	if(lighting_corner_SW.sunlight == SUNLIGHT_ONLY)
-		only_count++
-	else if(lighting_corner_SW.sunlight == SUNLIGHT_ONLY_SHADE)
-		shade_count++
+	switch(lighting_corner_SW.sunlight)
+		if(SUNLIGHT_ONLY)
+			only_count++
+		if(SUNLIGHT_ONLY_SHADE)
+			shade_count++
 
 	if(only_count == 4)
 		lighting_object.set_sunonly(SUNLIGHT_ONLY, shandler.pshandler)
@@ -91,9 +95,7 @@
 	sunlight_check()
 
 /datum/sunlight_handler/proc/holder_change()
-	GENERATE_MISSING_CORNERS(holder) //Somehow corners are self destructing under specific circumstances. Likely race conditions. This is slightly unoptimal but may be necessary.
-	sunlight_check() //Also not optimal but made necessary by race conditions
-	sunlight_update()
+	sunlight_disown()
 	for(var/dir in (GLOB.cardinal + GLOB.cornerdirs))
 		var/turf/simulated/T = get_step(holder, dir)
 		if(istype(T) && T.shandler)
@@ -190,7 +192,6 @@
 		sunlight_update()
 
 /datum/sunlight_handler/proc/sunlight_check()
-	GENERATE_MISSING_CORNERS(holder) //Somehow corners are self destructing under specific circumstances. Likely race conditions. This is slightly unoptimal but may be necessary.
 	set_sleeping(FALSE) //We set sleeping to false just incase. If the conditions are correct, we'll end up going back to sleeping soon enough anyways.
 	var/cur_sunlight = sunlight
 	if(holder.is_outdoors())
@@ -239,7 +240,7 @@
 		if(!sunlight)
 			SSlighting.sunlight_queue -= src
 		else
-			SSlighting.sunlight_queue += src
+			SSlighting.sunlight_queue |= src
 
 /datum/sunlight_handler/proc/sunlight_update()
 	var/list/corners = list(holder.lighting_corner_NE,holder.lighting_corner_NW,holder.lighting_corner_SE,holder.lighting_corner_SW)
@@ -265,7 +266,6 @@
 			if(SUNLIGHT_CURRENT)
 				if(!sunlight && (corner in affected))
 					remove_from_affected(corner)
-					affected -= corner
 					removed_corners += corner
 					corner.sunlight = SUNLIGHT_POSSIBLE
 			if(SUNLIGHT_ONLY)
@@ -305,7 +305,6 @@
 		for(var/datum/lighting_corner/corner in affected)
 			if(!LAZYLEN(corner.affecting))
 				remove_from_affected(corner)
-				affected -= corner
 				removed_corners += corner
 				add_to_only_sun(corner)
 				corner.sunlight = sunonly_val
@@ -366,7 +365,6 @@
 	for(var/datum/lighting_corner/corner in new_corners)
 		corner.update_lumcount(red,green,blue,from_sholder=TRUE)
 		add_to_affected(corner)
-		affected += corner
 
 	for(var/datum/lighting_corner/corner in removed_corners)
 		corner.update_lumcount(-effect_str_r,-effect_str_g,-effect_str_b,from_sholder=TRUE)
@@ -397,6 +395,88 @@
 	sender.update_lumcount(effect_str_r,effect_str_g,effect_str_b,from_sholder=TRUE)
 	remove_from_only_sun(sender)
 	add_to_affected(sender)
+
+/datum/sunlight_handler/proc/sunlight_disown()
+	if(!try_get_sun())
+		return
+	var/list/corners = list(holder.lighting_corner_NE,holder.lighting_corner_NW,holder.lighting_corner_SE,holder.lighting_corner_SW)
+	var/list/new_corners = list()
+	var/list/removed_corners = list()
+	var/list/affected = get_affected_list()
+	var/list/only_sun = get_only_sun_list()
+	var/sunlightonly_corners = 0
+	var/sunlightonly_shade_corners = 0
+	for(var/datum/lighting_corner/corner in corners)
+		switch(corner.sunlight)
+			if(SUNLIGHT_NONE)
+				corner.sunlight = SUNLIGHT_POSSIBLE
+			if(SUNLIGHT_CURRENT)
+				if(!sunlight && (corner in affected))
+					remove_from_affected(corner)
+					removed_corners += corner
+					corner.sunlight = SUNLIGHT_POSSIBLE
+			if(SUNLIGHT_ONLY)
+				sunlightonly_corners++
+				if(!(sunlight == SUNLIGHT_OVERHEAD) && (corner in only_sun))
+					remove_from_only_sun(corner)
+					sunlightonly_corners--
+					if(sunlight)
+						new_corners += corner
+						corner.sunlight = SUNLIGHT_CURRENT
+						continue
+					corner.lum_r = 0
+					corner.lum_g = 0
+					corner.lum_b = 0
+					continue
+			if(SUNLIGHT_ONLY_SHADE)
+				sunlightonly_shade_corners++
+				if(!(sunlight == TRUE) && (corner in only_sun))
+					remove_from_only_sun(corner)
+					sunlightonly_shade_corners--
+					if(sunlight)
+						new_corners += corner
+						corner.sunlight = SUNLIGHT_CURRENT
+						continue
+					corner.lum_r = 0
+					corner.lum_g = 0
+					corner.lum_b = 0
+					continue
+
+	var/sunonly_val = (sunlight == SUNLIGHT_OVERHEAD) ? SUNLIGHT_ONLY : SUNLIGHT_ONLY_SHADE
+
+	if(sunlight)
+		for(var/datum/lighting_corner/corner in affected)
+			if(!LAZYLEN(corner.affecting))
+				remove_from_affected(corner)
+				removed_corners += corner
+				add_to_only_sun(corner)
+				corner.sunlight = sunonly_val
+		for(var/datum/lighting_corner/corner in new_corners)
+			if(!LAZYLEN(corner.affecting))
+				new_corners -= corner
+				add_to_only_sun(corner)
+				corner.sunlight = sunonly_val
+
+	if((sunlightonly_corners == 4 || sunlightonly_shade_corners == 4) && !only_sun_object)
+		var/datum/lighting_object/holder_object = holder.lighting_object
+		if(holder_object && !holder_object.sunlight_only)
+			only_sun_object = holder_object
+			only_sun_object.set_sunonly(sunonly_val, pshandler)
+
+	if(sunlightonly_corners < 4 && sunlightonly_shade_corners < 4 && only_sun_object)
+		only_sun_object.set_sunonly(FALSE, pshandler)
+		only_sun_object = null
+
+	if(only_sun_object)
+		//Edge cases but needed to make sure that the correct overlay is used in the case that all corners switch from shade to overhead or vice versa between updates
+		if(only_sun_object.sunlight_only == SUNLIGHT_ONLY_SHADE && sunlight == SUNLIGHT_OVERHEAD)
+			only_sun_object.set_sunonly(SUNLIGHT_ONLY, pshandler)
+		else if(only_sun_object.sunlight_only == SUNLIGHT_ONLY && sunlight == SUNLIGHT_CURRENT)
+			only_sun_object.set_sunonly(SUNLIGHT_ONLY_SHADE, pshandler)
+		only_sun_object.update_sun()
+
+	for(var/datum/lighting_corner/corner in only_sun)
+		corner.update_sun(pshandler)
 
 /datum/sunlight_handler/proc/set_sleeping(val)
 	if(sleeping == val)
