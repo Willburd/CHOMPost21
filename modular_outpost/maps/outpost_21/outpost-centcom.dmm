@@ -877,6 +877,10 @@
 	pixel_y = 16;
 	pixel_x = -7
 	},
+/obj/item/toy/plushie/jil{
+	pixel_y = 18;
+	pixel_x = 5
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/centcom/living)
 "acg" = (
@@ -1189,7 +1193,7 @@
 /turf/unsimulated/wall/fakeglass,
 /area/centcom/specops)
 "acI" = (
-/turf/simulated/wall/wood,
+/turf/unsimulated/wall/wood,
 /area/centcom/living)
 "acJ" = (
 /obj/effect/step_trigger/dephase_shadekin,
@@ -5704,7 +5708,7 @@
 /area/centcom/specops)
 "amr" = (
 /obj/structure/sign/painting/public,
-/turf/simulated/wall/wood,
+/turf/unsimulated/wall/wood,
 /area/centcom/living)
 "ams" = (
 /obj/item/radio/intercom/omni{
@@ -7996,6 +8000,10 @@
 	icon_state = "milspec"
 	},
 /area/centcom/specops)
+"ars" = (
+/obj/effect/landmark/holiday_event_spawn,
+/turf/simulated/floor/wood/alt,
+/area/centcom/living)
 "arv" = (
 /turf/simulated/shuttle/wall/dark,
 /area/vehicle_interior/heavyarmor_tank_C)
@@ -56430,7 +56438,7 @@ tJx
 aas
 adF
 anG
-anA
+ars
 aaw
 ant
 anc
