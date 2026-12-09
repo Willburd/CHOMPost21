@@ -296,8 +296,12 @@ emp_act
 			switch(hit_zone)
 				if(BP_HEAD)//Harder to score a stun but if you do it lasts a bit longer
 					if(prob(effective_force))
-						apply_effect(20, PARALYZE, blocked)
-						visible_message(span_danger("\The [src] has been knocked unconscious!"))
+						// Outpost 21 edit begin - Rebalanced melee hit effects
+						Confuse(5)
+						visible_message(span_danger("\The [src] has been dazed!"))
+						//apply_effect(20, PARALYZE, blocked)
+						//visible_message(span_danger("\The [src] has been knocked unconscious!"))
+						// Outpost 21 edit end
 					if(bloody)//Apply blood
 						if(wear_mask)
 							wear_mask.add_blood(src)
