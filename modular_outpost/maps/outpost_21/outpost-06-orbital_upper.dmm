@@ -15728,6 +15728,14 @@
 	pixel_x = 26;
 	pixel_y = 5
 	},
+/obj/item/book/manual/tesla_engine{
+	pixel_x = -5
+	},
+/obj/item/book/manual/engineering_singularity_safety{
+	pixel_y = 5;
+	pixel_x = 5
+	},
+/obj/structure/table/steel_reinforced,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "Cl" = (
@@ -18413,6 +18421,7 @@
 /area/offworld/orbital/exterior/engine_core_port)
 "Hs" = (
 /obj/machinery/hologram/holopad,
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec/airless,
 /area/offworld/orbital/exterior/engine_core_port)
 "Ht" = (
@@ -23122,6 +23131,16 @@
 /obj/machinery/power/tesla_coil/collector,
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
+"Qr" = (
+/obj/effect/floor_decal/corner/orange{
+	dir = 5
+	},
+/obj/structure/cable/yellow{
+	icon_state = "4-8"
+	},
+/obj/effect/floorbreak,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/engine_core_port)
 "Qs" = (
 /obj/structure/railing/grey,
 /obj/structure/cable/yellow{
@@ -23132,6 +23151,10 @@
 	},
 /turf/simulated/floor/airless,
 /area/ai_sat/power_control)
+"Qt" = (
+/obj/effect/floorbreak,
+/turf/simulated/floor/tiled/milspec/airless,
+/area/offworld/orbital/exterior/engine_core_port)
 "Qu" = (
 /turf/simulated/wall/r_wall,
 /area/ai_sat/access_shaft)
@@ -40537,7 +40560,7 @@ tP
 tP
 zL
 SM
-ii
+Qt
 jY
 lp
 aO
@@ -40699,8 +40722,8 @@ pF
 pF
 pF
 SM
-ii
-jY
+Qt
+Qr
 lp
 aO
 aO
@@ -40862,7 +40885,7 @@ as
 NQ
 LF
 ii
-jY
+Qr
 lp
 aO
 aO
@@ -41024,7 +41047,7 @@ wM
 tf
 LF
 ii
-jY
+Qr
 lp
 aO
 aO
@@ -41186,7 +41209,7 @@ wM
 ag
 LF
 Hs
-jY
+Qr
 nm
 hx
 aO
@@ -41347,7 +41370,7 @@ SW
 hE
 pF
 AG
-ii
+Qt
 jY
 lp
 aO
@@ -41509,7 +41532,7 @@ Xa
 Ny
 pF
 oO
-ii
+Qt
 jY
 lp
 aO
@@ -41671,8 +41694,8 @@ SW
 lO
 NQ
 LF
-ii
-jY
+Qt
+Qr
 lp
 hx
 aO
@@ -41834,7 +41857,7 @@ AV
 tf
 LF
 ii
-jY
+Qr
 lp
 aO
 aO
@@ -43609,7 +43632,7 @@ CH
 zF
 Mf
 Mf
-CH
+Mf
 oR
 oQ
 dW
