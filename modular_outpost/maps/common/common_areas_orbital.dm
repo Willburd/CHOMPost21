@@ -385,6 +385,24 @@ EXTERIOR_AREA_BEHAVIOR(/area/offworld/orbital/exterior/emitter_cooling)
 
 //
 //-----------------------------------------------------------------------
+// Orbital : Gravgen
+
+/area/offworld/orbital/station/grav_gen_entry
+	name = "\improper Orbital gravity generator access"
+	icon_state = "LP"
+	sound_env = SMALL_ENCLOSED
+	ambience = AMBIENCE_ENGINEERING
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
+/area/offworld/orbital/station/grav_gen
+	name = "\improper Orbital gravity generator"
+	icon_state = "toxtest"
+	sound_env = LARGE_ENCLOSED
+	ambience = AMBIENCE_ENGINEERING
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
+//
+//-----------------------------------------------------------------------
 // Orbital : Atmos
 
 /area/offworld/orbital/station/atmos_primary

@@ -102,7 +102,7 @@
 			user.balloon_alert_visible("\the [user] starts bandaging [M]'s [affecting.name].", \
 											"bandaging [M]'s [affecting.name]." )
 			var/used = 0
-			for (var/datum/wound/W in affecting.wounds)
+			for (var/datum/wound/W in get_wounds_in_priority_order(affecting.wounds))
 				if(W.internal)
 					continue
 				if(W.bandaged)
@@ -169,7 +169,7 @@
 			user.balloon_alert_visible("\the [user] starts treating [M]'s [affecting.name].", \
 										"treating [M]'s [affecting.name]." )
 			var/used = 0
-			for (var/datum/wound/W in affecting.wounds)
+			for (var/datum/wound/W in get_wounds_in_priority_order(affecting.wounds))
 				if (W.internal)
 					continue
 				if(W.bandaged)
@@ -288,7 +288,7 @@
 			user.balloon_alert_visible("\the [user] starts treating [M]'s [affecting.name].", \
 										"treating [M]'s [affecting.name]." )
 			var/used = 0
-			for (var/datum/wound/W in affecting.wounds)
+			for (var/datum/wound/W in get_wounds_in_priority_order(affecting.wounds))
 				if (W.internal)
 					continue
 				if (W.bandaged && W.disinfected)

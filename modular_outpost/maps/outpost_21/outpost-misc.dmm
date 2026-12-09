@@ -204,6 +204,7 @@
 	},
 /obj/effect/floor_decal/milspec/hatchmarks,
 /obj/machinery/portable_atmospherics/canister,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/tram)
 "aG" = (
@@ -212,6 +213,7 @@
 /obj/machinery/atmospherics/portables_connector{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/tram)
 "aH" = (
@@ -255,6 +257,9 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/loading,
+/obj/structure/sign/christmas/wreath{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "aL" = (
@@ -262,6 +267,9 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/loading,
+/obj/structure/sign/christmas/wreath{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "aM" = (
@@ -288,6 +296,7 @@
 	padding_color = "#99AAFF"
 	},
 /obj/random/forgotten_tram,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "aP" = (
@@ -298,6 +307,7 @@
 	c_tag = "CIV - Tram Starboard";
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "aQ" = (
@@ -305,6 +315,7 @@
 	dir = 1;
 	padding_color = "#99AAFF"
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "aR" = (
@@ -327,6 +338,9 @@
 /obj/effect/floor_decal/industrial/loading,
 /obj/effect/shuttle_landmark/premade/tram/shed{
 	docking_controller = "tram_shed"
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
@@ -353,6 +367,7 @@
 	dir = 1;
 	padding_color = "#99AAFF"
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "aV" = (
@@ -371,6 +386,7 @@
 	},
 /obj/effect/floor_decal/milspec/color/black/half,
 /obj/random/forgotten_tram,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "aX" = (
@@ -487,6 +503,9 @@
 /obj/item/storage/firstaid/toxin,
 /obj/item/storage/firstaid/fire,
 /obj/item/storage/firstaid/regular,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "bi" = (
@@ -552,6 +571,9 @@
 /obj/effect/floor_decal/milspec/color/black/half{
 	dir = 4
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "bq" = (
@@ -581,6 +603,9 @@
 /area/ninja_dojo/dojo)
 "bv" = (
 /obj/effect/floor_decal/industrial/warning{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
@@ -718,6 +743,9 @@
 	id_tag = "Tram";
 	pixel_x = 25
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "bK" = (
@@ -778,6 +806,7 @@
 /obj/structure/window/reinforced{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "bQ" = (
@@ -794,6 +823,7 @@
 /obj/structure/bed/chair/shuttle{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "bT" = (
@@ -810,11 +840,18 @@
 /obj/structure/window/reinforced{
 	dir = 4
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "bV" = (
 /obj/effect/floor_decal/milspec/color/black/half{
 	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
@@ -834,6 +871,9 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/eshui/emblem/eshui_l,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "bZ" = (
@@ -866,6 +906,12 @@
 	c_tag = "CIV - Tram Fore";
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cg" = (
@@ -889,16 +935,25 @@
 /obj/structure/window/reinforced{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cj" = (
 /obj/structure/bed/chair/shuttle,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "ck" = (
 /obj/structure/bed/chair/shuttle,
 /obj/structure/window/reinforced{
 	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
@@ -970,6 +1025,9 @@
 /obj/item/storage/firstaid/toxin,
 /obj/item/storage/firstaid/fire,
 /obj/item/storage/firstaid/regular,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cs" = (
@@ -1045,6 +1103,7 @@
 /obj/effect/floor_decal/industrial/loading{
 	dir = 1
 	},
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cA" = (
@@ -1054,6 +1113,7 @@
 /obj/effect/floor_decal/industrial/loading{
 	dir = 1
 	},
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cB" = (
@@ -1071,6 +1131,9 @@
 /area/shuttle/tram)
 "cC" = (
 /obj/structure/bed/chair/sofa/bench/right,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cD" = (
@@ -1078,10 +1141,16 @@
 /obj/machinery/camera/network/civilian{
 	c_tag = "CIV - Tram Port"
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cE" = (
 /obj/structure/bed/chair/sofa/bench/left,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cF" = (
@@ -1142,11 +1211,17 @@
 /obj/effect/floor_decal/milspec/color/black/half{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/tram)
 "cL" = (
 /obj/machinery/vending/cigarette,
 /obj/effect/floor_decal/milspec/color/black/half{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
@@ -5940,6 +6015,12 @@
 	},
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_sat)
+"lr" = (
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/shuttle/tram)
 "ls" = (
 /turf/unsimulated/wall/fakeglass,
 /area/centcom/simulated/cent_sat)
@@ -10893,6 +10974,12 @@
 	icon_state = "milspec_outerhull"
 	},
 /area/shuttle/specialops_overmap)
+"uY" = (
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/shuttle/tram)
 "uZ" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 10
@@ -11114,6 +11201,15 @@
 	icon_state = "milspec_outerhull"
 	},
 /area/shuttle/specialops_overmap)
+"vt" = (
+/obj/effect/floor_decal/industrial/warning{
+	dir = 8
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/shuttle/tram)
 "vu" = (
 /obj/structure/ship_munition/disperser_charge/fire,
 /turf/unsimulated/floor/steel{
@@ -11208,6 +11304,22 @@
 	icon_state = "milspec_outerhull"
 	},
 /area/shuttle/specialops_overmap)
+"vC" = (
+/obj/effect/floor_decal/eshui/emblem/eshui_c,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/shuttle/tram)
+"vD" = (
+/obj/effect/floor_decal/milspec/color/black/half{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/shuttle/tram)
 "vE" = (
 /obj/mecha/combat/fighter/pinnace/loaded{
 	dir = 1
@@ -11237,6 +11349,13 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
+"vH" = (
+/obj/effect/floor_decal/milspec/cargo,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/shuttle/tram)
 "vI" = (
 /obj/mecha/combat/fighter/pinnace/loaded{
 	dir = 1
@@ -21287,7 +21406,7 @@ ag
 ai
 ai
 as
-bs
+vH
 bX
 bs
 bs
@@ -21449,7 +21568,7 @@ ag
 ai
 ai
 as
-bs
+vH
 bX
 bs
 bs
@@ -21776,9 +21895,9 @@ ap
 ap
 cr
 bv
-bv
+vt
 bY
-bv
+vt
 bv
 bh
 ap
@@ -23556,13 +23675,13 @@ an
 an
 cO
 cA
-bi
-bi
-bi
-cb
-bi
-bi
-bi
+lr
+uY
+uY
+vC
+uY
+uY
+lr
 aS
 aw
 an
@@ -24367,7 +24486,7 @@ ai
 ap
 cM
 bp
-bV
+vD
 bV
 cf
 bV

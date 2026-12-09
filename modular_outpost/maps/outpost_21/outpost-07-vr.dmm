@@ -6817,10 +6817,6 @@
 /obj/structure/grille/broken,
 /turf/space,
 /area/vr/spacesim)
-"bBu" = (
-/obj/machinery/drone_fabricator,
-/turf/simulated/floor/plating,
-/area/vr/bloodstar)
 "bBA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 10
@@ -63750,7 +63746,9 @@
 /turf/simulated/floor/tiled/dark,
 /area/vr/bloodstar)
 "tqf" = (
-/obj/machinery/drone_fabricator/derelict,
+/obj/machinery/drone_fabricator{
+	produce_drones = 0
+	},
 /turf/simulated/floor/plating,
 /area/vr/bloodstar)
 "tqw" = (
@@ -71205,7 +71203,7 @@
 /turf/simulated/floor,
 /area/vr/bloodstar)
 "vDJ" = (
-/obj/machinery/drone_fabricator,
+/obj/structure/prop/machine/tube,
 /turf/simulated/floor/tiled/techfloor,
 /area/vr/bloodstar)
 "vDK" = (
@@ -118505,7 +118503,7 @@ lnv
 nLX
 hdw
 qTj
-bBu
+tqf
 eMw
 tqf
 iPv
