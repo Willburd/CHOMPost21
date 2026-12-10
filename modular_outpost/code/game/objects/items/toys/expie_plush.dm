@@ -98,7 +98,8 @@
 
 /obj/item/toy/plushie/expie/zillibar/Initialize(mapload)
 	. = ..()
-	addtimer(CALLBACK(src, PROC_REF(spawn_gift)), 1 HOUR, TIMER_DELETE_ME)
+	if(mapload)
+		addtimer(CALLBACK(src, PROC_REF(spawn_gift)), 1 HOUR, TIMER_DELETE_ME)
 
 /obj/item/toy/plushie/expie/zillibar/proc/spawn_gift()
 	update_the_abyss()
