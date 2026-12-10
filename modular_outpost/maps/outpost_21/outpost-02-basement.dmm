@@ -33186,6 +33186,13 @@
 /obj/structure/sign/christmas/lights,
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/xenobioh)
+"bmg" = (
+/obj/structure/disposalpipe/segment,
+/obj/effect/auto_crayon{
+	icon_state = "x"
+	},
+/turf/simulated/floor/plating/turfpack/muriki,
+/area/maintenance/spine/eng)
 "bmh" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -55032,6 +55039,7 @@
 	dir = 4
 	},
 /obj/effect/landmark/step_trap,
+/obj/random/junk,
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/spine/eng)
 "cfm" = (
@@ -108198,7 +108206,7 @@ gWL
 cPJ
 gWL
 bzF
-caJ
+bmg
 bcn
 gWL
 aNL
@@ -108685,7 +108693,7 @@ aXP
 caM
 caL
 gWL
-bHD
+bNb
 cIe
 cis
 aQg
@@ -109171,7 +109179,7 @@ bOT
 csM
 bOH
 gWL
-bHD
+bWi
 gWL
 aQg
 biq
