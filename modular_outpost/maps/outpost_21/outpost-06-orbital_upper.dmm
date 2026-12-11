@@ -21199,6 +21199,19 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_upper)
+"Nb" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/brown/border,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/item/geiger/wall/south,
+/obj/machinery/camera/network/engineering_outpost{
+	dir = 1;
+	c_tag = "REX - Mining Gear Locker"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Nc" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -23602,10 +23615,6 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 8
 	},
-/obj/machinery/camera/network/engineering_outpost{
-	dir = 1;
-	c_tag = "REX - Mining Gear Locker"
-	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/orbital_gear_lockers)
 "Rh" = (
@@ -24525,10 +24534,6 @@
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 4
-	},
-/obj/machinery/camera/network/engineering_outpost{
-	dir = 4;
-	c_tag = "REX - Mining Gear Locker"
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/orbital_gear_lockers)
@@ -46345,7 +46350,7 @@ SS
 Ss
 RS
 RA
-Rd
+Nb
 QK
 El
 kG
