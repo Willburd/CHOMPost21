@@ -287,6 +287,7 @@
 		/area/offworld/orbital/station/security/lockup,
 		/area/offworld/orbital/station/security/armory,
 		/area/offworld/orbital/station/halls/rust_tool_storage,
+		/area/offworld/orbital/station/orbital_gear_lockers,
 		/area/muriki/crew/bunker_deep/eng,
 		/area/muriki/crew/bunker_deep/main,
 		/area/muriki/crew/bunker_deep/comm,
