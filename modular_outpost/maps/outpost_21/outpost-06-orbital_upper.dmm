@@ -21199,6 +21199,9 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/stairs_upper)
+"Nb" = (
+/turf/simulated/wall/r_wall,
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Nc" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -23338,8 +23341,9 @@
 	icon_state = "1-2"
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/machinery/door/firedoor,
 /turf/simulated/floor/tiled/techfloor,
-/area/offworld/orbital/station/starboard_airlock)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "QM" = (
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -23454,7 +23458,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "QV" = (
 /obj/machinery/light,
 /obj/effect/floor_decal/industrial/warning{
@@ -23506,7 +23510,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "QZ" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/borderfloor/corner{
@@ -23531,7 +23535,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Ra" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/brown/border,
@@ -23543,7 +23547,7 @@
 	pixel_y = -21
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Rb" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 4
@@ -23577,7 +23581,7 @@
 	},
 /obj/item/geiger/wall/south,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Re" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/blue{
 	dir = 5
@@ -23606,7 +23610,7 @@
 	c_tag = "REX Mining Gear Locker"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Rh" = (
 /obj/machinery/body_scanconsole,
 /turf/simulated/floor/plating,
@@ -23636,7 +23640,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Rj" = (
 /obj/machinery/blackbox_recorder,
 /turf/simulated/floor/greengrid,
@@ -23705,7 +23709,7 @@
 	pixel_x = -28
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Rq" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 4
@@ -23742,7 +23746,7 @@
 /obj/item/storage/pouch/flares/full_glow,
 /obj/item/storage/pouch/flares/full_glow,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Rt" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 5
@@ -23791,7 +23795,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Rx" = (
 /obj/machinery/door/window{
 	dir = 8;
@@ -23812,7 +23816,7 @@
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/head/helmet/space/void/mining,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Ry" = (
 /obj/machinery/light{
 	dir = 1
@@ -23841,10 +23845,10 @@
 /obj/random/powercell,
 /obj/random/powercell,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RA" = (
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RB" = (
 /obj/effect/floor_decal/corner/orange,
 /turf/simulated/floor/airless,
@@ -23887,7 +23891,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RE" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/border_only,
@@ -23901,7 +23905,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RF" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
@@ -23983,7 +23987,7 @@
 	icon_state = "0-4"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RM" = (
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
@@ -24009,7 +24013,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RO" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 1
@@ -24047,11 +24051,11 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RQ" = (
 /obj/structure/dispenser/oxygen,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RR" = (
 /obj/machinery/firealarm{
 	dir = 1;
@@ -24064,7 +24068,7 @@
 "RS" = (
 /obj/machinery/hologram/holopad,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RT" = (
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -24100,7 +24104,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RV" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/border_only,
@@ -24111,7 +24115,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "RW" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 5
@@ -24253,7 +24257,7 @@
 	pixel_y = -7
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Sk" = (
 /obj/structure/cable/yellow{
 	icon_state = "6-8"
@@ -24292,7 +24296,7 @@
 	pixel_y = 6
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Sn" = (
 /turf/simulated/wall/r_wall,
 /area/offworld/orbital/station/starboard_airlock)
@@ -24310,7 +24314,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Sq" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
@@ -24323,7 +24327,7 @@
 /obj/item/cell/hyper,
 /obj/item/cell/hyper,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Sr" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -24350,7 +24354,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "St" = (
 /obj/structure/sink{
 	pixel_y = 16
@@ -24440,7 +24444,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SA" = (
 /obj/structure/cable/yellow{
 	icon_state = "1-4"
@@ -24463,7 +24467,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SC" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4;
@@ -24501,7 +24505,7 @@
 /area/ai_upload)
 "SF" = (
 /turf/simulated/wall,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SG" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
@@ -24517,7 +24521,7 @@
 	c_tag = "REX Mining Gear Locker"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SH" = (
 /obj/item/weldingtool,
 /turf/simulated/floor/airless,
@@ -24533,7 +24537,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 10
@@ -24542,7 +24546,7 @@
 	dir = 6
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SL" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -24579,7 +24583,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SP" = (
 /obj/structure/particle_accelerator/particle_emitter/center,
 /turf/simulated/floor/airless,
@@ -24602,7 +24606,7 @@
 	dir = 10
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SS" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
@@ -24614,7 +24618,7 @@
 	pixel_y = 24
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "ST" = (
 /obj/machinery/suit_cycler/mining,
 /obj/effect/floor_decal/borderfloor{
@@ -24624,7 +24628,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SU" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 5
@@ -24637,7 +24641,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SV" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 9
@@ -24650,7 +24654,7 @@
 	},
 /obj/machinery/autolathe,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "SW" = (
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
@@ -24679,7 +24683,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Ta" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
@@ -24692,7 +24696,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Tb" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
@@ -24708,7 +24712,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Tc" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 5
@@ -24721,7 +24725,7 @@
 /obj/item/clothing/suit/storage/teshari/cloak/jobs/mining,
 /obj/item/clothing/under/teshari/undercoat/jobs/mining,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Td" = (
 /obj/machinery/status_display,
 /turf/simulated/wall/r_wall,
@@ -24745,7 +24749,7 @@
 	health = 1e+006
 	},
 /turf/simulated/floor/plating,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Tg" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
@@ -24796,7 +24800,7 @@
 	health = 1e+006
 	},
 /turf/simulated/floor/plating,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Tk" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/border_only,
@@ -24810,7 +24814,7 @@
 	health = 1e+006
 	},
 /turf/simulated/floor/plating,
-/area/offworld/orbital/exterior)
+/area/offworld/orbital/station/orbital_gear_lockers)
 "Tl" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_c,
 /turf/simulated/floor/wood,
@@ -45525,7 +45529,7 @@ tP
 tP
 tP
 EF
-fv
+Nb
 SF
 SF
 pY
@@ -45687,7 +45691,7 @@ tP
 tP
 tP
 EI
-fv
+Nb
 SV
 SG
 Sj
@@ -46335,7 +46339,7 @@ tP
 tP
 tP
 EI
-fv
+Nb
 Tc
 SR
 Sq
@@ -46497,8 +46501,8 @@ tP
 tP
 tP
 EI
-fv
-fv
+Nb
+Nb
 SS
 Ss
 RS
@@ -46660,7 +46664,7 @@ tP
 tP
 EF
 OQ
-fv
+Nb
 ST
 RA
 RA
@@ -46822,7 +46826,7 @@ tP
 tP
 EI
 OQ
-fv
+Nb
 SU
 Sz
 RU
@@ -46984,12 +46988,12 @@ tP
 tP
 EI
 OQ
-fv
-fv
+Nb
+Nb
 SB
 RV
 RE
-fv
+Nb
 Sn
 Cx
 kG
