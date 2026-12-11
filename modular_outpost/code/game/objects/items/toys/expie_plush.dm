@@ -45,12 +45,12 @@
 	gender = MALE
 	desc = "He's not impressed, he can play those kinds of games too."
 	var/static/list/default_lines = list(
-        "CentCom's profligacy frays another thread.",
-        "Another tug at the weave.",
-        "Who knows when the stresses will finally shatter the form?",
-        "Even now a light shines through the cracks.",
-        "CentCom once more twists knowledge beyond its authority.",
-        "There is an uncertain air in the mansus.",
+		"CentCom's profligacy frays another thread.",
+		"Another tug at the weave.",
+		"Who knows when the stresses will finally shatter the form?",
+		"Even now a light shines through the cracks.",
+		"CentCom once more twists knowledge beyond its authority.",
+		"There is an uncertain air in the mansus.",
 		"You know you're compensating right?",
 		"Was it always about winning?",
 		"The universe heaves.",
@@ -69,7 +69,7 @@
 		"The weave comes undone.",
 		"The fabric pulls loose, thread by thread.",
 		"The weight of the world is nothing compared to your hubris."
-        )
+		)
 	var/vvcounter = 0
 
 /obj/item/toy/plushie/expie/milky/neuman/Initialize(mapload)
@@ -80,7 +80,7 @@
 	UnregisterSignal(SSdcs, COMSIG_GLOB_VAR_EDIT)
 	. = ..()
 
-/obj/item/toy/plushie/expie/milky/neuman/proc/complain(datum/source, args)
+/obj/item/toy/plushie/expie/milky/neuman/proc/complain(datum/source, list/arguments)
 	SIGNAL_HANDLER
 	atom_say(pick(default_lines))
 	desc = initial(desc) + " The [++vvcounter]\th time will be the last, you promised him."
