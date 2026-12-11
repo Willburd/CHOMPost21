@@ -80,7 +80,7 @@
 	UnregisterSignal(SSdcs, COMSIG_GLOB_VAR_EDIT)
 	. = ..()
 
-/obj/item/toy/plushie/expie/milky/neuman/proc/complain(datum/source, args)
+/obj/item/toy/plushie/expie/milky/neuman/proc/complain(datum/source, list/arguments)
 	SIGNAL_HANDLER
 	atom_say(pick(default_lines))
 	desc = initial(desc) + " The [++vvcounter]\th time will be the last, you promised him."
