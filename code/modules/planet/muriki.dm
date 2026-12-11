@@ -148,15 +148,6 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 			if((istype(T,/turf/simulated/floor/plating) || istype(T,/turf/simulated/floor/outpost_roof)) && T.is_outdoors())
 				T.MakeSlippery(TURF_WET_WATER, 30 SECONDS, 60 SECONDS)
 
-// This gets called to do lightning periodically.
-// There is a seperate function to do the actual lightning strike, so that badmins can play with it.
-/datum/weather/muriki/proc/handle_lightning()
-	if(world.time < next_lightning_strike)
-		return // It's too soon to strike again.
-	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
-	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
-	lightning_strike(T)
-
 //Weather definitions
 /datum/weather_holder/muriki
 	temperature = T20C
@@ -448,10 +439,14 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 			)
 	. = ..()
 
-/datum/weather/muriki/acid_rain/process_effects()
-	..()
+/datum/weather/muriki/acid_rain/handle_lightning()
 	wet_plating(30)
 	fill_vats(10,40,8)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/acid_rain/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -545,11 +540,14 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 				)
 	. = ..()
 
-/datum/weather/muriki/acid_storm/process_effects()
-	..()
-	handle_lightning()
+/datum/weather/muriki/acid_storm/handle_lightning()
 	wet_plating(60)
 	fill_vats(20,40,16)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/acid_storm/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -650,11 +648,14 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 10
 	limits_vision = TRUE
 
-/datum/weather/muriki/downpour/process_effects()
-	..()
-	handle_lightning()
+/datum/weather/muriki/downpour/handle_lightning()
 	wet_plating(70)
 	fill_vats(25,50,25)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/downpour/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -714,11 +715,15 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 25
 	limits_vision = TRUE
 
-/datum/weather/muriki/downpourfatal/process_effects()
-	..()
+/datum/weather/muriki/downpourfatal/handle_lightning()
 	handle_lightning()
 	wet_plating(60)
 	fill_vats(45,60,35)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/downpourfatal/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -1119,8 +1124,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 3 // rare
 	limits_vision = TRUE
 
-/datum/weather/muriki/clear/hidden_evildarkness/process_effects()
-	. = ..()
+/datum/weather/muriki/clear/hidden_evildarkness/handle_lightning()
 	if(!length(holder.our_planet.planet_floors))
 		return
 	var/i = rand(16,24)

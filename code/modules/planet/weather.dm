@@ -71,8 +71,6 @@
 	// Outpost 21 edit begin - Locking weather
 	if(current_weather && locked)
 		imminent_weather = null // We are too powerful for you
-		current_weather.process_effects()
-		current_weather.process_sounds()
 		return
 	// Outpost 21 edit end
 	if(imminent_weather && world.time >= imminent_weather_shift)
