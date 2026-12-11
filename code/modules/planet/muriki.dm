@@ -397,6 +397,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	effect_message = span_notice("Acidic rain falls on you.")
 	effect_flags = HAS_PLANET_EFFECT|EFFECT_ONLY_LIVING
 
+	min_lightning_cooldown = 2 MINUTE
+	max_lightning_cooldown = 5 MINUTES
+
 	transition_chances = list() // See New() for seasonal transitions
 	observed_message = "It is raining."
 	transition_messages = list(
