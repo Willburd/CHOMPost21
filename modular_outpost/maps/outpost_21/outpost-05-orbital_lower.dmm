@@ -7473,10 +7473,11 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "oB" = (
-/obj/machinery/power/terminal{
-	dir = 4
-	},
 /obj/structure/cable/green,
+/obj/machinery/power/smes/buildable/max_charge_max_input{
+	RCon_tag = "PTL - XenoArch";
+	name = "SMES - XenoArch"
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "oC" = (
@@ -11245,11 +11246,10 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "vz" = (
-/obj/machinery/power/smes/buildable/max_charge_max_input{
-	RCon_tag = "PTL - XenoArch";
-	name = "SMES - XenoArch"
-	},
 /obj/structure/cable/green,
+/obj/machinery/power/terminal{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "vA" = (
@@ -25717,11 +25717,12 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Vs" = (
-/obj/machinery/power/terminal{
-	dir = 1
-	},
 /obj/structure/cable/green{
 	icon_state = "0-4"
+	},
+/obj/machinery/power/smes/buildable/max_charge_max_input{
+	name = "PTL - Phronics";
+	RCon_tag = "PTL - Phoronics"
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/starboard)
@@ -25759,10 +25760,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-5"
 	},
-/obj/machinery/power/smes/buildable/max_charge_max_input{
-	name = "PTL - Phronics";
-	RCon_tag = "PTL - Phoronics"
-	},
+/obj/machinery/power/terminal,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/starboard)
 "Vx" = (
