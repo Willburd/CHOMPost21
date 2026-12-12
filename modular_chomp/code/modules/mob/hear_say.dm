@@ -1,3 +1,4 @@
+/*
 /mob/living/carbon/human/special_mentions()
 	var/datum/job/J = SSjob.get_job(job)
 	if(length(J?.departments))
@@ -9,3 +10,4 @@
 			dept_list += mind.role_alt_title
 		return dept_list + J.title
 	return ..() + list(job)
+*/
