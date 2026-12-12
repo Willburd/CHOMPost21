@@ -31,8 +31,8 @@
 /datum/gear/fluff/ESHUI_bronzeheart
 	display_name = "ESHUI Bronze Heart Medal"
 	path = /obj/item/clothing/accessory/medal/solgov/bronze/heart/eshui
-	ckeywhitelist = list("atcman","remthebold")
-	character_name = list("Flit","Ruben Softclaw")
+	ckeywhitelist = list("atcman","remthebold","silencedmp5a5","seagha")
+	character_name = list("Flit","Ruben Softclaw","Raufoss","Penance")
 
 /datum/gear/fluff/ESHUI_bronzemedal
 	display_name = "ESHUI Meritorious Defense Medal"
@@ -85,8 +85,8 @@
 /datum/gear/fluff/ESHUI_excephero
 	display_name = "ESHUI Medal of Exceptional Heroism"
 	path = /obj/item/clothing/accessory/medal/gold/heroism/eshui
-	ckeywhitelist = list("thewatcherxacol")
-	character_name = list("Vaklmer Peklxikarkeklvin")
+	ckeywhitelist = list("thewatcherxacol","silencedmp5a5")
+	character_name = list("Vaklmer Peklxikarkeklvin","Raufoss")
 
 /datum/gear/fluff/ESHUI_goldhonormelt //Awarded for being the first to retrive it from the dragon's lair
 	display_name = "ESHUI Half-Melted Medal of Heroism"

@@ -129,4 +129,4 @@
 /obj/item/toy/plushie/expie/zillibar/examine(mob/user)
 	. = ..()
 	update_the_abyss()
-	. += "[total_alive] souls reside amoung us. [judgement_count] await their judgement. [total_dels] souls have passed the gates of oblivion. [total_hard_dels ? total_hard_dels : "None"] [total_hard_dels == 1 ? "has" : "have"] gone unwillingly."
+	. += "[num2text(total_alive,30)] souls reside amoung us. [judgement_count] await their judgement. [num2text(total_dels,30)] souls have passed the gates of oblivion. [total_hard_dels ? total_hard_dels : "None"] [total_hard_dels == 1 ? "has" : "have"] gone unwillingly."

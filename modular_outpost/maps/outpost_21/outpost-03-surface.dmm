@@ -3830,7 +3830,7 @@
 	dir = 1
 	},
 /turf/simulated/open,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "afg" = (
 /obj/effect/catwalk_plated,
 /obj/structure/cable/green{
@@ -9138,7 +9138,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "aos" = (
 /turf/simulated/wall,
 /area/crew_quarters/fitness)
@@ -16174,7 +16174,7 @@
 	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "aFG" = (
 /obj/structure/prop/rock/flat,
 /turf/simulated/floor/outdoors/shelfice/turfpack/muriki,
@@ -16226,7 +16226,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "aFR" = (
 /obj/structure/prop/rock,
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
@@ -16257,7 +16257,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "aFV" = (
 /obj/structure/fence{
 	dir = 4
@@ -16339,7 +16339,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "aGk" = (
 /turf/simulated/floor/outdoors/ice/turfpack/muriki,
 /area/muriki/grounds/waste)
@@ -16353,7 +16353,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "aGm" = (
 /obj/structure/fence,
 /turf/simulated/floor/outdoors/ice/dark/turfpack/muriki,
@@ -22530,7 +22530,7 @@
 	dir = 5
 	},
 /turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "aWC" = (
 /obj/structure/disposalpipe/junction{
 	dir = 2;
@@ -38393,7 +38393,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "eoH" = (
 /obj/effect/floor_decal/industrial/warning/dust/corner,
 /obj/effect/floor_decal/industrial/caution/red,
@@ -40757,15 +40757,6 @@
 	},
 /turf/simulated/floor/outdoors/snow/gravsnow/sidewalk_under/turfpack/muriki,
 /area/muriki/grounds/terraform)
-"feS" = (
-/obj/effect/floor_decal/borderfloor/corner{
-	dir = 4
-	},
-/obj/effect/floor_decal/industrial/danger/corner{
-	dir = 4
-	},
-/turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
 "feY" = (
 /obj/structure/disposalpipe/segment{
 	dir = 8;
@@ -43728,7 +43719,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "giN" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced/holiday{
@@ -44705,7 +44696,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "gAH" = (
 /obj/structure/cliff/corner{
 	dir = 5
@@ -45094,7 +45085,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "gIr" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
@@ -46339,7 +46330,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "hdh" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
@@ -58889,7 +58880,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "laG" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced/holiday{
@@ -59976,7 +59967,7 @@
 	},
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/steel_grid,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "ltB" = (
 /obj/machinery/door/firedoor/glass/hidden{
 	dir = 8
@@ -60419,7 +60410,7 @@
 	pixel_y = 25
 	},
 /turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "lAj" = (
 /obj/machinery/button/remote/blast_door{
 	id = "Vault2";
@@ -75034,7 +75025,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "qDk" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_external{
@@ -79793,18 +79784,6 @@
 	},
 /turf/simulated/floor/tiled/yellow,
 /area/engineering/hardsuitstore)
-"slG" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/industrial/danger{
-	dir = 1
-	},
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
 "slJ" = (
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 9
@@ -80622,15 +80601,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/security/checkpoint2)
-"sBU" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/industrial/danger{
-	dir = 1
-	},
-/turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
 "sCa" = (
 /obj/structure/toilet,
 /obj/structure/handrail{
@@ -84620,7 +84590,7 @@
 /area/quartermaster/mining/processing)
 "tSj" = (
 /turf/simulated/wall,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "tSA" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
@@ -86344,7 +86314,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "usW" = (
 /obj/machinery/computer/cryopod/dorms{
 	pixel_y = -30
@@ -86937,7 +86907,7 @@
 	pixel_x = -26
 	},
 /turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "uBz" = (
 /obj/structure/railing,
 /obj/effect/floor_decal/corner/orange{
@@ -90918,9 +90888,6 @@
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
-"vRA" = (
-/turf/simulated/wall/plastitanium,
-/area/muriki/bathroom/sanitorium)
 "vRJ" = (
 /obj/structure/sign/warning/biohazard{
 	icon_state = "bio-danger"
@@ -93316,7 +93283,7 @@
 	pixel_y = 26
 	},
 /turf/simulated/floor/tiled,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "wFZ" = (
 /obj/machinery/door/airlock{
 	name = "Cargo Bog"
@@ -94446,7 +94413,7 @@
 	},
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/steel_grid,
-/area/muriki/tramstation/waste)
+/area/maintenance/disposal)
 "wWE" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -99713,7 +99680,7 @@ wUG
 nBh
 nBh
 aff
-anQ
+jbS
 jbS
 jbS
 jbS
@@ -100037,7 +100004,7 @@ aGP
 aGP
 aGP
 eoE
-sBU
+oYY
 pLC
 jhE
 sHG
@@ -100199,7 +100166,7 @@ aGP
 aGP
 aGP
 eoE
-sBU
+oYY
 qIK
 vtd
 wRY
@@ -100361,7 +100328,7 @@ aGP
 aGP
 aGP
 hda
-sBU
+oYY
 vaN
 hIW
 uIu
@@ -100523,7 +100490,7 @@ aGP
 aGP
 aGP
 eoE
-sBU
+oYY
 vaN
 hIW
 oIq
@@ -100685,7 +100652,7 @@ aGP
 aGP
 aGP
 giL
-slG
+jTq
 ghE
 apy
 eTN
@@ -101009,7 +100976,7 @@ aGP
 aGP
 aGP
 wWr
-feS
+qXw
 vaN
 kXY
 fIS
@@ -101333,7 +101300,7 @@ aGP
 aGP
 aGP
 aGj
-sBU
+oYY
 vaN
 ulW
 kdd
@@ -101657,18 +101624,18 @@ aGP
 aGP
 aGP
 tSj
-sBU
+oYY
 vaN
 kXY
 xnl
 lRl
 ukF
-vRA
-vRA
-vRA
-vRA
-vRA
-vRA
+vgw
+vgw
+vgw
+vgw
+vgw
+vgw
 vgw
 nEv
 qZR
@@ -101981,7 +101948,7 @@ aGP
 aGP
 aGP
 aor
-sBU
+oYY
 vaN
 kXY
 ihE
@@ -102467,7 +102434,7 @@ aGP
 aeC
 aGP
 wWr
-feS
+qXw
 vaN
 kXY
 rPM
@@ -102629,7 +102596,7 @@ aGP
 aGP
 aGP
 gIo
-sBU
+oYY
 vaN
 vSh
 lQL
@@ -102791,7 +102758,7 @@ aGP
 aGP
 aGP
 gAF
-sBU
+oYY
 amC
 kXY
 xnl
@@ -102953,7 +102920,7 @@ aGP
 aGP
 aGP
 gAF
-sBU
+oYY
 vaN
 kXY
 xnl
@@ -103115,7 +103082,7 @@ aGP
 aGP
 aGP
 usP
-sBU
+oYY
 vaN
 kXY
 bcr
@@ -103277,7 +103244,7 @@ aGP
 aGP
 aGP
 gAF
-sBU
+oYY
 vaN
 kXY
 aMc
@@ -103439,7 +103406,7 @@ aGP
 aGP
 aGP
 aGl
-sBU
+oYY
 vaN
 kXY
 aMc
@@ -103601,7 +103568,7 @@ wUG
 vcL
 vcL
 qCZ
-sBU
+oYY
 vaN
 klO
 oLw
