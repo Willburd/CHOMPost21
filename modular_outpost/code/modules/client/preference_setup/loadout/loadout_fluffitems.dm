@@ -79,7 +79,7 @@
 /datum/gear/fluff/ESHUI_Medhero_BHevent
 	display_name = "ESHUI Medal Of Heroism"
 	path = /obj/item/clothing/accessory/medal/solgov/gold/star/eshui
-	ckeywhitelist = list("ajects","astraether","atcman","cameron653","caramelion","chaosneo","darklord92","gigglingraven","ikidarsha","itsselis","th3l3gend27","niilomarvy","ozydev","pirakahunter788","razgrizmazur","remthebold","reoiteavali","sabreknight","seagha","silencedmp5a5","spectralriot","springskipper","synxplushy","thewatcherxacol","tinyterror597","yippeekiyote","valinari")
+	ckeywhitelist = list("ajects","astraether","atcman","cameron653","caramelion","chaosneo","darklord92","gigglingraven","ikidarsha","itsselis","th3l3gend27","niilomarvy","natesaruli","ozydev","pirakahunter788","razgrizmazur","remthebold","reoiteavali","sabreknight","seagha","silencedmp5a5","spectralriot","springskipper","synxplushy","thewatcherxacol","tinyterror597","yippeekiyote","valinari")
 	character_name = null
 
 /datum/gear/fluff/ESHUI_excephero
