@@ -33691,6 +33691,9 @@
 /obj/effect/floor_decal/industrial/warning/dust,
 /obj/structure/ladder,
 /obj/item/geiger/wall/west,
+/obj/machinery/firealarm{
+	pixel_y = 26
+	},
 /turf/simulated/floor/tiled/dark,
 /area/muriki/tramstation/waste)
 "cGy" = (
@@ -40665,6 +40668,10 @@
 	},
 /obj/structure/sign/christmas/lights{
 	dir = 1
+	},
+/obj/machinery/firealarm{
+	dir = 4;
+	pixel_x = 26
 	},
 /turf/simulated/floor/plating,
 /area/muriki/tramstation/waste)
