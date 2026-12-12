@@ -581,12 +581,12 @@ EXTERIOR_AREA_BEHAVIOR(/area/offworld/orbital/exterior/starboard_solars)
 	holomap_color = HOLOMAP_AREACOLOR_CARGO
 	color_grading = COLORTINT_DIM
 
-/area/offworld/orbital/station/storage
-	name = "\improper Orbital Primary Storage"
-	icon_state = "tcomsatlob"
+/area/offworld/orbital/station/orbital_gear_lockers
+	name = "\improper Orbital Gear Lockers"
+	icon_state = "locker"
 	sound_env = SMALL_ENCLOSED
 	ambience = AMBIENCE_GENERIC
-	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+	holomap_color = HOLOMAP_AREACOLOR_CARGO
 
 /area/offworld/orbital/station/storage_engine_core
 	name = "\improper Orbital Engine Core Storage"

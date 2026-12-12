@@ -127,35 +127,32 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	var/min_lightning_cooldown = 0
 	var/max_lightning_cooldown = 0
 
-/datum/weather/muriki/proc/fill_vats(global_chance,single_chance,amount)
+/datum/weather/muriki/proc/fill_vats(global_chance,single_chance,amount,reagent_id)
 	if(!prob(global_chance))
 		return
-	for(var/obj/machinery/reagent_refinery/vat/V in GLOB.vats_to_rain_into)
-		if(V.z in holder.our_planet.expected_z_levels)
-			var/turf/T = get_turf(V)
-			if(!T.is_outdoors())
-				continue
-			if(prob(single_chance))
-				V.reagents.add_reagent(REAGENT_ID_WATER,amount)
+	if(!length(GLOB.vats_to_rain_into))
+		return
+	var/counter = rand(10,20)
+	while(counter-- > 0)
+		var/obj/machinery/reagent_refinery/vat/V = pick(GLOB.vats_to_rain_into)
+		if(!prob(single_chance))
+			continue
+		if(!(V.z in holder.our_planet.expected_z_levels))
+			continue
+		var/turf/T = get_turf(V)
+		if(!T.is_outdoors())
+			continue
+		V.reagents.add_reagent(reagent_id,amount)
 
 /datum/weather/muriki/proc/wet_plating(chance)
 	if(holder.our_planet.planet_floors.len)
-		var/i = rand(18,36)
-		while(i-- > 0)
+		var/counter = rand(15,30)
+		while(counter-- > 0)
 			if(!prob(chance))
 				continue
 			var/turf/T = pick(holder.our_planet.planet_floors)
 			if((istype(T,/turf/simulated/floor/plating) || istype(T,/turf/simulated/floor/outpost_roof)) && T.is_outdoors())
 				T.MakeSlippery(TURF_WET_WATER, 30 SECONDS, 60 SECONDS)
-
-// This gets called to do lightning periodically.
-// There is a seperate function to do the actual lightning strike, so that badmins can play with it.
-/datum/weather/muriki/proc/handle_lightning()
-	if(world.time < next_lightning_strike)
-		return // It's too soon to strike again.
-	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
-	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
-	lightning_strike(T)
 
 //Weather definitions
 /datum/weather_holder/muriki
@@ -400,6 +397,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	effect_message = span_notice("Acidic rain falls on you.")
 	effect_flags = HAS_PLANET_EFFECT|EFFECT_ONLY_LIVING
 
+	min_lightning_cooldown = 2 MINUTE
+	max_lightning_cooldown = 5 MINUTES
+
 	transition_chances = list() // See New() for seasonal transitions
 	observed_message = "It is raining."
 	transition_messages = list(
@@ -448,10 +448,14 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 			)
 	. = ..()
 
-/datum/weather/muriki/acid_rain/process_effects()
-	..()
+/datum/weather/muriki/acid_rain/handle_weather_events()
 	wet_plating(30)
-	fill_vats(10,40,8)
+	fill_vats(10,40,8,REAGENT_ID_WATER)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/acid_rain/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -545,11 +549,14 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 				)
 	. = ..()
 
-/datum/weather/muriki/acid_storm/process_effects()
-	..()
-	handle_lightning()
+/datum/weather/muriki/acid_storm/handle_weather_events()
 	wet_plating(60)
-	fill_vats(20,40,16)
+	fill_vats(20,40,16,REAGENT_ID_WATER)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/acid_storm/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -650,11 +657,14 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 10
 	limits_vision = TRUE
 
-/datum/weather/muriki/downpour/process_effects()
-	..()
-	handle_lightning()
+/datum/weather/muriki/downpour/handle_weather_events()
 	wet_plating(70)
-	fill_vats(25,50,25)
+	fill_vats(25,50,25,REAGENT_ID_WATER)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/downpour/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -714,11 +724,14 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 25
 	limits_vision = TRUE
 
-/datum/weather/muriki/downpourfatal/process_effects()
-	..()
-	handle_lightning()
+/datum/weather/muriki/downpourfatal/handle_weather_events()
 	wet_plating(60)
-	fill_vats(45,60,35)
+	fill_vats(45,60,35,REAGENT_ID_WATER)
+	if(world.time < next_lightning_strike)
+		return // It's too soon to strike again.
+	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
+	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
+	lightning_strike(T)
 
 /datum/weather/muriki/downpourfatal/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -791,6 +804,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	color_grading = COLORTINT_CHILL
 	shuttle_crash_chance = 1 // Extremly rare
 
+/datum/weather/muriki/acid_hail/handle_weather_events()
+	fill_vats(15,10,25,REAGENT_ID_ICE)
+
 /datum/weather/muriki/acid_hail/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
 		var/turf/T = get_turf(L)
@@ -842,6 +858,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 		)
 	color_grading = COLORTINT_CHILL
 
+/datum/weather/muriki/light_snow/handle_weather_events()
+	fill_vats(10,5,15,REAGENT_ID_ICE)
+
 /datum/weather/muriki/light_snow/New()
 	switch(GLOB.world_time_season)
 		if("spring")
@@ -892,6 +911,8 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	indoor_sounds_type = /datum/looping_sound/weather/inside_snow
 	color_grading = COLORTINT_COLD
 
+/datum/weather/muriki/snow/handle_weather_events()
+	fill_vats(15,10,15,REAGENT_ID_ICE)
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // BLIZZARD
@@ -925,6 +946,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	hazardous_weather = TRUE
 	shuttle_crash_chance = 10
 	limits_vision = TRUE
+
+/datum/weather/muriki/blizzard/handle_weather_events()
+	fill_vats(15,20,35,REAGENT_ID_ICE)
 
 /datum/weather/muriki/blizzard/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
@@ -999,6 +1023,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	hazardous_weather = TRUE
 	shuttle_crash_chance = 10
 
+/datum/weather/muriki/emberfall/handle_weather_events()
+	fill_vats(10,10,15,REAGENT_ID_CARBON)
+
 // Like the above but a lot more harmful.
 /datum/weather/muriki/ash_storm
 	name = "ash storm"
@@ -1025,6 +1052,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 30
 	limits_vision = TRUE
 
+/datum/weather/muriki/ash_storm/handle_weather_events()
+	fill_vats(15,10,25,REAGENT_ID_CARBON)
+
 /datum/weather/muriki/ash_storm/planet_effect(mob/living/L)
 	if(L.z in holder.our_planet.expected_z_levels)
 		var/turf/T = get_turf(L)
@@ -1048,6 +1078,9 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	color_grading = COLORTINT_MEAT
 	shuttle_crash_chance = 2
 
+/datum/weather/muriki/fallout/handle_weather_events()
+	fill_vats(15,5,10,REAGENT_ID_RADIUM)
+
 /datum/weather/muriki/confetti //fixs firework stars
 	name = "confetti"
 	icon_state = "confetti"
@@ -1066,6 +1099,8 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	color_grading = COLORTINT_OMEN
 	shuttle_crash_chance = 12
 
+/datum/weather/muriki/confetti/handle_weather_events()
+	fill_vats(15,5,10,REAGENT_ID_SILICON)
 
 
 
@@ -1119,8 +1154,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 3 // rare
 	limits_vision = TRUE
 
-/datum/weather/muriki/clear/hidden_evildarkness/process_effects()
-	. = ..()
+/datum/weather/muriki/clear/hidden_evildarkness/handle_weather_events()
 	if(!length(holder.our_planet.planet_floors))
 		return
 	var/i = rand(16,24)
@@ -1145,7 +1179,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 /////////////////////////////////////////////////////////////////////////////////////////
 // Muriki enzymatic rain effects
 /////////////////////////////////////////////////////////////////////////////////////////
-/mob/living/
+/mob/living
 	var/enzyme_affect = TRUE
 
 /proc/muriki_enzyme_affect_mob( mob/living/L, multiplier, mist, submerged)
