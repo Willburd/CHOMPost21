@@ -23368,13 +23368,13 @@
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior)
 "QO" = (
-/obj/machinery/door/blast/regular{
-	id = "mechbay";
-	name = "Mech Bay";
-	dir = 4
-	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/sign/christmas/wreath,
+/obj/machinery/door/blast/regular{
+	id = "REXmechbay";
+	name = "REXMech Bay";
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/starboard_airlock)
 "QP" = (
