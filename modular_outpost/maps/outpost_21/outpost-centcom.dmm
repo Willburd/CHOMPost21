@@ -6298,13 +6298,13 @@
 	},
 /area/centcom/specops)
 "anI" = (
-/obj/structure/closet/secure_closet/medical_wall{
-	pixel_y = 32;
-	req_access = list(null)
-	},
 /obj/item/storage/firstaid/regular,
 /obj/item/storage/pill_bottle/methylphenidate,
 /obj/item/flashlight/glowstick/orange,
+/obj/structure/closet/secure_closet/medical_wall{
+	pixel_y = 32;
+	req_access = null
+	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/centcom/living)
 "anJ" = (
@@ -8290,8 +8290,11 @@
 /turf/unsimulated/floor/carpet/turcarpet,
 /area/centcom/living)
 "asl" = (
-/obj/machinery/door/airlock/centcom/nameddorm,
-/turf/simulated/floor/wood,
+/obj/machinery/door/airlock/centcom/nameddorm{
+	name = "Stridefast's Workshop";
+	matchnames = list("Stridefast")
+	},
+/turf/unsimulated/floor/bronze,
 /area/centcom/living)
 "asm" = (
 /obj/structure/window/reinforced{
@@ -8422,7 +8425,7 @@
 "asE" = (
 /obj/structure/sign/poster{
 	dir = 4;
-	poster_decl = /datum/decl/poster/vore_37
+	poster_decl = /datum/decl/poster/bay_13
 	},
 /turf/unsimulated/floor/wood,
 /area/centcom/living)
@@ -8598,7 +8601,7 @@
 	},
 /obj/structure/closet/secure_closet/medical_wall{
 	pixel_y = 32;
-	req_access = list(null)
+	req_access = null
 	},
 /turf/unsimulated/floor/wood,
 /area/centcom/living)
@@ -8622,6 +8625,13 @@
 	pixel_y = 9
 	},
 /turf/unsimulated/floor/wood,
+/area/centcom/living)
+"atd" = (
+/obj/machinery/door/airlock/centcom/nameddorm{
+	matchnames = list("Calza Colfax","Cecil Colfax");
+	name = "The Colfax Residence"
+	},
+/turf/simulated/floor/wood,
 /area/centcom/living)
 "ate" = (
 /turf/simulated/shuttle/wall/dark,
@@ -54594,7 +54604,7 @@ ast
 ast
 asC
 ast
-asl
+atd
 aql
 xxV
 aqk
