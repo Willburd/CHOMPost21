@@ -39618,7 +39618,9 @@
 "oBg" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/glass,
-/obj/structure/window/reinforced/full/holiday,
+/obj/structure/window/reinforced/polarized/full{
+	id = "resleeve_tint"
+	},
 /turf/simulated/floor/plating,
 /area/medical/resleeving)
 "oBv" = (
@@ -41588,7 +41590,6 @@
 	dir = 8
 	},
 /obj/machinery/disposal,
-/obj/effect/floor_decal/milspec/hatchmarks,
 /obj/structure/sign/warning/high_voltage{
 	pixel_y = 32
 	},
@@ -48833,7 +48834,9 @@
 "trq" = (
 /obj/machinery/door/firedoor/glass,
 /obj/structure/grille,
-/obj/structure/window/reinforced/full/holiday,
+/obj/structure/window/reinforced/polarized/full{
+	id = "ward_tint"
+	},
 /turf/simulated/floor/plating,
 /area/medical/ward)
 "trJ" = (
