@@ -20187,7 +20187,6 @@
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/research/north)
 "aRy" = (
-/obj/structure/table/woodentable,
 /obj/item/paper_bin,
 /obj/item/pen/blue{
 	pixel_y = -5
@@ -20205,6 +20204,7 @@
 	pixel_y = -21
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
+/obj/structure/table/hardwoodtable,
 /turf/simulated/floor/wood,
 /area/bridge/meeting_room)
 "aRz" = (
@@ -22975,7 +22975,6 @@
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
 "aXl" = (
-/obj/structure/table/woodentable,
 /obj/machinery/photocopier/faxmachine{
 	department = "Bridge"
 	},
@@ -22983,6 +22982,7 @@
 	pixel_y = -32
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
+/obj/structure/table/hardwoodtable,
 /turf/simulated/floor/wood,
 /area/bridge/meeting_room)
 "aXm" = (
