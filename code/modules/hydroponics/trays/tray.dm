@@ -724,3 +724,6 @@
 	update_icon()
 
 #undef AGE_MOD_MAX
+
+/obj/machinery/portable_atmospherics/hydroponics/unanchored
+	anchored = FALSE

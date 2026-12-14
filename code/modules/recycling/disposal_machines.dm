@@ -161,7 +161,7 @@
 			var/obj/item/holder/holder = I
 			var/mob/victim = holder.held_mob
 			if(victim.client)
-				log_and_message_admins("placed [victim] inside \the [src]", user)
+				log_and_message_admins("placed [victim] inside \the [src] at [AREACOORD(loc)]", user)
 			victim.forceMove(src)
 			qdel(I)
 			user.visible_message(
@@ -298,7 +298,7 @@
 		target.forceMove(src)
 		if(user == target)
 			user.visible_message("[user] climbs into [src].", span_notice("You climb into [src]"))
-			log_and_message_admins("climbed into disposals!", user)
+			log_and_message_admins("climbed into disposals at [AREACOORD(loc)]!", user)
 		else
 			target.visible_message(span_danger("[user] stuffs [target] into \the [src]."), span_userdanger("[user] stuffs [target] into \the [src]."))
 			add_attack_logs(user,target,"Disposals dunked")
@@ -619,7 +619,7 @@
 		if(isliving(source))
 			var/mob/living/to_be_dunked = source
 			if(to_be_dunked.client)
-				log_and_message_admins("has thrown [source] into \the [src]", throwingdatum?.get_thrower())
+				log_and_message_admins("has thrown [source] into \the [src] at [AREACOORD(loc)]", throwingdatum?.get_thrower())
 			//flush()
 			visible_message("\The [source] lands in \the [src].") // "and triggers the flush system!"
 		else

@@ -317,11 +317,11 @@
 
 	/* Outpost 21 edit - Job Removal: //CHOMPEdit Begin - non-crew join don't get a message
 	if(rank == JOB_OUTSIDER)
-		log_and_message_admins("has joined the round as non-crew. (<A href='byond://?_src_=holder;[HrefToken()];adminplayerobservecoodjump=1;X=[T.x];Y=[T.y];Z=[T.z]'>JMP</a>)",character)
+		log_and_message_admins("has joined the round as non-crew. [ADMIN_COORDJMP(character)]",character)
 		if(!(J.mob_type & JOB_SILICON))
 			SSticker.minds += character.mind
 	else if(rank == JOB_ANOMALY)
-		log_and_message_admins("has joined the round as anomaly. (<A href='byond://?_src_=holder;[HrefToken()];adminplayerobservecoodjump=1;X=[T.x];Y=[T.y];Z=[T.z]'>JMP</a>)",character)
+		log_and_message_admins("has joined the round as anomaly. [ADMIN_COORDJMP(character)]",character)
 		if(!(J.mob_type & JOB_SILICON))
 			SSticker.minds += character.mind
 			ticker.minds += character.mind
