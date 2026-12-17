@@ -11822,21 +11822,12 @@
 /obj/machinery/firealarm{
 	pixel_y = 26
 	},
-/obj/structure/closet/secure_closet/guncabinet{
-	name = "Flamethrower Cabinet";
-	req_one_access = list(1)
-	},
 /obj/effect/floor_decal/corner/red/full{
 	dir = 8
 	},
-/obj/effect/floor_decal/industrial/outline/cut_corners/orange,
-/obj/item/tank/methane,
-/obj/item/tank/methane,
-/obj/item/tank/methane,
-/obj/item/tank/methane,
-/obj/item/stock_parts/capacitor/super,
-/obj/item/cell/device/weapon/empproof,
-/obj/item/gun/magnetic/gasthrower,
+/obj/structure/dispenser/phoron,
+/obj/item/flamethrower/full,
+/obj/effect/floor_decal/industrial/outline/cut_corners/purple,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/security/tactical/red)
 "avg" = (
