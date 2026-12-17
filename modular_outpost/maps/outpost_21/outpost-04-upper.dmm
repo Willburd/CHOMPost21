@@ -11283,18 +11283,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/muriki/processor/hall)
-"awg" = (
-/obj/structure/urinal{
-	pixel_y = 32
-	},
-/obj/structure/window/reinforced/tinted/frosted{
-	dir = 4
-	},
-/obj/structure/sign/christmas/lights{
-	dir = 8
-	},
-/turf/simulated/floor/tiled/kafel_full,
-/area/muriki/bathroom/medupper)
 "awh" = (
 /obj/structure/sign/christmas/lights,
 /obj/structure/sign/christmas/lights{
@@ -22410,11 +22398,11 @@
 /turf/simulated/floor/plating,
 /area/muriki/rooftop/secgen)
 "fjA" = (
-/obj/structure/urinal{
-	pixel_y = 32
+/obj/structure/sink{
+	pixel_y = 16
 	},
-/obj/structure/window/reinforced/tinted/frosted{
-	dir = 4
+/obj/structure/mirror{
+	pixel_y = 34
 	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/muriki/bathroom/medupper)
@@ -26175,15 +26163,12 @@
 /turf/simulated/floor/tiled/milspec,
 /area/muriki/janiupstairs)
 "hqX" = (
-/obj/structure/urinal{
-	pixel_y = 32
-	},
-/obj/structure/window/reinforced/tinted/frosted{
-	dir = 4
-	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
-/obj/structure/sign/christmas/lights{
-	dir = 8
+/obj/structure/sink{
+	pixel_y = 16
+	},
+/obj/structure/mirror{
+	pixel_y = 34
 	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/muriki/bathroom/medupper)
@@ -39588,9 +39573,6 @@
 /obj/machinery/light_switch{
 	dir = 8;
 	pixel_x = 28
-	},
-/obj/structure/sign/christmas/lights{
-	dir = 8
 	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/muriki/bathroom/medupper)
@@ -98644,7 +98626,7 @@ lHH
 lyV
 kvp
 eFK
-awg
+fjA
 lVw
 cos
 qaG

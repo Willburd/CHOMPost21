@@ -81441,13 +81441,18 @@
 /area/mine/explored/muriki/river/south)
 "mHo" = (
 /obj/structure/table/standard,
-/obj/item/stack/medical/advanced/bruise_pack,
-/obj/item/stack/medical/advanced/bruise_pack,
 /obj/effect/floor_decal/milspec/color/blue/half,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
 /obj/structure/sign/christmas/lights,
+/obj/item/storage/box/gloves{
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/item/storage/box/masks{
+	pixel_x = -4
+	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "mIm" = (
@@ -88833,6 +88838,12 @@
 /obj/item/storage/firstaid/surgery,
 /obj/effect/floor_decal/milspec/color/blue/half,
 /obj/structure/sign/christmas/lights,
+/obj/item/stack/medical/advanced/bruise_pack{
+	pixel_x = -13
+	},
+/obj/item/stack/medical/advanced/bruise_pack{
+	pixel_x = -13
+	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "wec" = (
