@@ -908,9 +908,12 @@ I think I covered everything.
 	. = ..()
 	var/turf/T = get_turf(src)
 	if(T)
-		new /obj/effect/decal/cleanable/liquid_fuel(T,0.2,1)
+		// Outpost 21 edit begin - Create lingering fire instead of fuel
+		//new /obj/effect/decal/cleanable/liquid_fuel(T,0.2,1)
 		T.hotspot_expose(500, 50, 1)
-		T.create_fire(700)
+		//T.create_fire(700)
+		T.lingering_fire(0.1)
+		// Outpost 21 edit end
 
 //Snowflake on_hit so the bullet can set both mobs and carbons on fire, but still let carbons stop drop and roll out the fire stacks.
 /obj/item/projectile/bullet/incendiary/dragonflame/on_hit(atom/target, blocked = 0, def_zone)
