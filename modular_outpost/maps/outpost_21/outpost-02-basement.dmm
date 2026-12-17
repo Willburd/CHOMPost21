@@ -33578,8 +33578,8 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment{
-	dir = 8;
-	icon_state = "pipe-c"
+	icon_state = "pipe-c";
+	dir = 2
 	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
@@ -34134,10 +34134,13 @@
 /obj/effect/floor_decal/milspec/color/blue/half{
 	dir = 5
 	},
-/obj/structure/disposalpipe/trunk,
-/obj/machinery/disposal/mail_reciever{
-	name = "disposal mail destination(Brig Trauma)"
+/obj/structure/table/standard,
+/obj/item/reagent_containers/spray/cleaner,
+/obj/item/reagent_containers/spray/cleaner{
+	pixel_x = 5;
+	pixel_y = 5
 	},
+/obj/item/sleevemate,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "bnP" = (
@@ -78568,12 +78571,7 @@
 /obj/effect/floor_decal/milspec/color/blue/half{
 	dir = 1
 	},
-/obj/structure/table/standard,
-/obj/item/reagent_containers/spray/cleaner{
-	pixel_x = 5;
-	pixel_y = 5
-	},
-/obj/item/reagent_containers/spray/cleaner,
+/obj/machinery/body_scanconsole,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "jbw" = (
@@ -82293,15 +82291,10 @@
 /turf/simulated/floor/tiled/milspec,
 /area/medical/robotics)
 "nNR" = (
-/obj/machinery/oxygen_pump/mobile/stabilizer,
-/obj/machinery/doorbell_chime{
-	id_tag = "secding";
-	name = "Security Hail";
-	pixel_y = 32
-	},
 /obj/effect/floor_decal/milspec/color/blue/half{
 	dir = 1
 	},
+/obj/machinery/bodyscanner,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "nOd" = (
@@ -82602,14 +82595,18 @@
 	pixel_x = 24;
 	nightshift_setting = 2
 	},
-/obj/structure/table/standard,
 /obj/effect/floor_decal/milspec/color/blue/half{
 	dir = 6
 	},
 /obj/structure/cable/green{
 	icon_state = "0-8"
 	},
-/obj/item/sleevemate,
+/obj/machinery/disposal/mail_reciever{
+	name = "disposal mail destination(Brig Trauma)"
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "ook" = (
@@ -84445,6 +84442,7 @@
 	name = "Station Intercom (General)";
 	pixel_x = -32
 	},
+/obj/machinery/oxygen_pump/mobile/stabilizer,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "qwY" = (
@@ -86062,6 +86060,7 @@
 /obj/effect/floor_decal/milspec/color/blue/half{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "smO" = (
@@ -88775,11 +88774,16 @@
 /turf/simulated/wall/r_wall,
 /area/muriki/processor/hall/waterway_low)
 "waB" = (
-/obj/machinery/iv_drip,
 /obj/effect/floor_decal/milspec/color/blue/half{
 	dir = 1
 	},
 /obj/item/reagent_containers/blood/prelabeled/OMinus,
+/obj/machinery/doorbell_chime{
+	id_tag = "secding";
+	name = "Security Hail";
+	pixel_y = 32
+	},
+/obj/structure/medical_stand/anesthetic,
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/security/surgery)
 "waQ" = (
