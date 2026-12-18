@@ -31,13 +31,17 @@
 	heavy_blast = 5
 	dev_blast = 3
 
+// Forbid exploding during unit tests, using process is more reliable for maploaded pois and manual spawning
+#ifndef UNIT_TESTS
 /obj/effect/map_effect/event_explosions/start_explosion/Initialize(mapload)
 	. = ..()
-	// Forbid exploding during unit tests
-#ifndef UNIT_TESTS
-	addtimer(CALLBACK(src, PROC_REF(handle_explode)), 1 SECOND, TIMER_DELETE_ME)
+	START_PROCESSING(SSobj, src)
 
-/obj/effect/map_effect/event_explosions/start_explosion/proc/handle_explode()
+/obj/effect/map_effect/event_explosions/start_explosion/Destroy()
+	STOP_PROCESSING(SSobj, src)
+	. = ..()
+
+/obj/effect/map_effect/event_explosions/start_explosion/process()
 	explosion(get_turf(src), dev_blast, heavy_blast, light_blast, light_blast)
 	qdel(src)
 #endif
