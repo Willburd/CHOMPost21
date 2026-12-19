@@ -33078,7 +33078,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/turf/simulated/mineral/floor/ignore_cavegen,
+/turf/simulated/floor/plating,
 /area/engineering/trammaint)
 "blR" = (
 /turf/simulated/wall/r_wall,
@@ -33715,6 +33715,11 @@
 	},
 /turf/simulated/floor/wood,
 /area/muriki/crew/sauna1)
+"bmT" = (
+/obj/effect/floor_decal/industrial/warning,
+/obj/effect/floorbreak,
+/turf/simulated/floor/plating,
+/area/engineering/trammaint)
 "bmV" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
@@ -92684,7 +92689,7 @@ cfv
 cfv
 bmq
 bfv
-bop
+bmT
 boY
 bpO
 bfv

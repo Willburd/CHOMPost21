@@ -87,7 +87,7 @@
 	icon_y = 32
 	dogborg_sprites = TRUE
 
-	whitelist_ckey = "natesaruli"
+	whitelist_ckey = "jademanique" // Outpost 21 edit - changed back?
 	whitelist_charname = "B.A.U-Kingside"
 
 // L
