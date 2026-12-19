@@ -43,7 +43,7 @@
 	update_icon()
 
 /obj/item/reagent_containers/syringe/Destroy()
-	QDEL_LIST_NULL(viruses)
+	QDEL_LIST(viruses)
 	LAZYCLEARLIST(targets)
 	return ..()
 
@@ -421,7 +421,7 @@
 // Outpost 21 edit(port) begin - Sterilization of dirty needles
 /obj/item/reagent_containers/syringe/proc/sterilize()
 	dirtiness = 0
-	QDEL_LIST_NULL(viruses)
+	QDEL_LIST(viruses)
 	LAZYCLEARLIST(targets)
 	if(used)
 		used = FALSE
