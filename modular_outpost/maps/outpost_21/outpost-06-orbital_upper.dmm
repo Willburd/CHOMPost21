@@ -174,9 +174,8 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/floorbreak,
 /obj/structure/flora/tree/pine/xmas/presents,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "aw" = (
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
@@ -255,7 +254,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -487,7 +485,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/fore)
 "bc" = (
@@ -622,7 +619,6 @@
 /obj/effect/floor_decal/corner/white/bordercorner{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "bp" = (
@@ -665,7 +661,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/milspec/airless,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "bt" = (
 /obj/structure/disposalpipe/segment{
@@ -800,7 +796,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "bH" = (
 /obj/machinery/porta_turret/ai_defense,
@@ -824,7 +820,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "bJ" = (
 /obj/structure/window/plastitanium{
@@ -904,8 +900,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/dockingarm)
 "bR" = (
 /obj/structure/cable/green{
@@ -914,7 +909,7 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/brown/border,
 /obj/item/geiger/wall/south,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/dockingarm)
 "bS" = (
 /obj/machinery/firealarm{
@@ -1171,8 +1166,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 5
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "cn" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -1198,7 +1192,7 @@
 /obj/item/airlock_brace,
 /obj/item/tool/crowbar/brace_jack,
 /obj/item/tool/crowbar/brace_jack,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "co" = (
 /obj/structure/cable{
@@ -1544,7 +1538,6 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/central)
@@ -1675,26 +1668,26 @@
 /area/offworld/orbital/station/storage_engine_core)
 "dm" = (
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "dn" = (
 /obj/structure/cable{
 	icon_state = "4-10"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "do" = (
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "dp" = (
 /obj/structure/cable/yellow{
 	icon_state = "4-10"
 	},
-/turf/simulated/floor/tiled/milspec/airless,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "dq" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -2111,7 +2104,7 @@
 /obj/machinery/door/airlock/glass,
 /obj/machinery/door/firedoor/glass,
 /obj/structure/sign/christmas/wreath,
-/turf/simulated/floor/tiled/steel_ridged,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/fore)
 "dY" = (
 /obj/structure/window/maintenance_panel{
@@ -2132,7 +2125,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
 "ea" = (
@@ -2145,7 +2137,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/sign/christmas/wreath,
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/aft)
 "eb" = (
 /obj/structure/cable/green{
@@ -2183,7 +2175,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "ef" = (
 /obj/structure/disposalpipe/segment{
@@ -2249,7 +2241,7 @@
 /obj/fiftyspawner/plastic{
 	pixel_x = -6
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "em" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -2261,8 +2253,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "en" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
@@ -2316,15 +2307,13 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "er" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "es" = (
 /obj/structure/disposalpipe/segment{
@@ -2333,7 +2322,6 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "et" = (
@@ -2384,19 +2372,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"ex" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/orange{
-	dir = 5
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/storage)
 "ey" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -2473,7 +2448,7 @@
 	},
 /obj/item/geiger/wall/north,
 /obj/effect/landmark/holiday_event_spawn,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "eC" = (
 /obj/structure/cable/green{
@@ -2636,7 +2611,7 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "eP" = (
 /obj/structure/cable/green{
@@ -2717,7 +2692,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 5
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "eW" = (
 /obj/effect/floor_decal/borderfloor,
@@ -2886,14 +2861,13 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "fn" = (
 /obj/structure/table/standard,
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/blue/border,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "fo" = (
 /obj/effect/floor_decal/corner/brown{
@@ -2981,7 +2955,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/blue/border,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "fu" = (
 /obj/structure/cable{
@@ -2998,7 +2972,7 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/blue/border,
 /obj/machinery/light,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "fx" = (
 /obj/machinery/vending/foodfast{
@@ -3048,7 +3022,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "fB" = (
@@ -3121,7 +3094,7 @@
 /area/offworld/orbital/exterior)
 "fH" = (
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "fI" = (
 /obj/effect/floor_decal/industrial/rad_floor/red,
@@ -3202,7 +3175,7 @@
 /obj/effect/floor_decal/corner/blue/border{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "fP" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -3221,7 +3194,7 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/industrial/stand_clear/blue,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "fS" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -3236,13 +3209,13 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "fT" = (
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 5
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "fU" = (
 /obj/effect/floor_decal/borderfloor/corner{
@@ -3627,8 +3600,7 @@
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "gD" = (
 /obj/machinery/particle_accelerator/control_box,
@@ -3725,7 +3697,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-4"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "gO" = (
 /obj/structure/extinguisher_cabinet{
@@ -3960,7 +3932,6 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
-/obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/storage)
 "hg" = (
@@ -3998,7 +3969,7 @@
 /obj/machinery/status_display{
 	pixel_y = 32
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "hi" = (
 /obj/item/stack/cable_coil,
@@ -4031,7 +4002,7 @@
 "hk" = (
 /obj/machinery/hologram/holopad,
 /obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "hl" = (
 /obj/structure/trailblazer/yellow,
@@ -4191,7 +4162,6 @@
 /obj/effect/floor_decal/corner/orange/bordercorner{
 	dir = 8
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "hD" = (
@@ -4365,15 +4335,14 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "hW" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "hX" = (
 /obj/effect/floor_decal/borderfloor,
@@ -4457,7 +4426,7 @@
 	},
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/brown/bordercorner,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/dockingarm)
 "ie" = (
 /obj/structure/disposalpipe/segment,
@@ -4628,11 +4597,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
 "iz" = (
 /obj/effect/floor_decal/corner/orange{
@@ -4682,7 +4650,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "iD" = (
 /obj/effect/floor_decal/steeldecal/steel_decals10{
@@ -4780,8 +4748,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "iM" = (
 /obj/effect/floor_decal/borderfloor/corner{
@@ -4858,7 +4825,6 @@
 /obj/structure/sign/secure_eshui_facility_highsec{
 	pixel_y = 32
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "iT" = (
@@ -4923,7 +4889,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 10
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "jb" = (
@@ -5033,7 +4998,6 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/central)
 "jp" = (
@@ -5173,7 +5137,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "jA" = (
 /obj/structure/disposalpipe/segment,
@@ -5183,7 +5147,6 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "jB" = (
@@ -5262,7 +5225,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "jJ" = (
 /obj/effect/floor_decal/steeldecal/steel_decals3{
@@ -5290,7 +5253,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "jM" = (
 /obj/structure/particle_accelerator/power_box,
@@ -5331,8 +5294,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-4"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "jQ" = (
 /obj/machinery/status_display{
@@ -5517,7 +5479,7 @@
 /turf/simulated/floor/greengrid,
 /area/ai_upload)
 "ki" = (
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "kj" = (
 /turf/simulated/wall/r_wall,
@@ -5537,7 +5499,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/structure/sign/christmas/wreath,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/aft)
 "km" = (
 /obj/effect/floor_decal/borderfloor/corner,
@@ -5600,7 +5562,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "ks" = (
 /obj/structure/railing/grey,
@@ -5676,7 +5638,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "kB" = (
 /obj/structure/cable/green{
@@ -5798,7 +5760,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "kK" = (
 /obj/machinery/light{
@@ -5810,7 +5772,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "kL" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -5873,7 +5835,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "kQ" = (
 /obj/structure/table/standard,
@@ -6120,8 +6082,7 @@
 	},
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "lr" = (
 /obj/structure/cable/cyan{
@@ -6380,7 +6341,7 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "lU" = (
 /obj/structure/particle_accelerator/power_box{
@@ -6542,7 +6503,6 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "mn" = (
@@ -6579,7 +6539,7 @@
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "mr" = (
 /obj/structure/table/gamblingtable,
@@ -6599,11 +6559,11 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "mu" = (
 /obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "mv" = (
 /obj/structure/bed/chair/backed_red{
@@ -6754,7 +6714,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
 "mH" = (
 /obj/effect/floor_decal/corner/lightgrey{
@@ -6848,7 +6808,7 @@
 	},
 /obj/structure/bed/chair/backed_red,
 /obj/effect/landmark/redspaceexit,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "mS" = (
 /obj/effect/floor_decal/spline/plain{
@@ -6899,7 +6859,7 @@
 /area/offworld/orbital/station/halls/fore)
 "mX" = (
 /obj/effect/floor_decal/corner/green,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "mY" = (
 /turf/simulated/floor/tiled/techfloor,
@@ -7276,7 +7236,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/wood,
 /area/offworld/orbital/station/bar)
 "nM" = (
 /obj/machinery/flasher{
@@ -7360,7 +7320,6 @@
 	dir = 1;
 	pixel_y = -26
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "nQ" = (
@@ -7375,7 +7334,7 @@
 "nR" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "nS" = (
 /obj/effect/floor_decal/corner/orange{
@@ -7447,7 +7406,6 @@
 /area/ai_cyborg_station)
 "nY" = (
 /obj/machinery/atmospherics/unary/vent_pump/on,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "nZ" = (
@@ -7486,7 +7444,7 @@
 /obj/effect/floor_decal/corner/white/bordercorner{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "oc" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -7513,7 +7471,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "od" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -7637,8 +7595,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/unary/vent_pump/on,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "on" = (
 /obj/machinery/door/firedoor/glass,
@@ -7679,7 +7636,7 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/structure/sign/christmas/wreath,
-/turf/simulated/floor/tiled/steel_ridged,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/fore)
 "oq" = (
 /obj/structure/transit_tube{
@@ -7741,7 +7698,6 @@
 	dir = 1;
 	c_tag = "REX - Teleporter"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "ow" = (
@@ -7833,7 +7789,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "oF" = (
 /obj/structure/bed/chair/bay/chair/padded{
@@ -7977,14 +7933,13 @@
 	},
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/orange/bordercorner,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "oS" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/wood,
 /area/offworld/orbital/station/bar)
 "oT" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -8071,7 +8026,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "pa" = (
 /obj/structure/cable/yellow{
@@ -8491,7 +8446,6 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
@@ -8523,7 +8477,7 @@
 /obj/machinery/camera/network/engineering_outpost{
 	c_tag = "REX - Trawler Dock"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/dockingarm)
 "pS" = (
 /obj/effect/floor_decal/borderfloor{
@@ -8650,7 +8604,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/table/gamblingtable,
 /obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "qg" = (
 /obj/effect/step_trigger/dephase_shadekin,
@@ -8905,7 +8859,6 @@
 	pixel_y = 0
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "qK" = (
@@ -9066,14 +9019,13 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/starboard_airlock)
 "qV" = (
 /obj/effect/floor_decal/corner/orange{
@@ -9129,7 +9081,6 @@
 	},
 /obj/item/geiger/wall/east,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "qZ" = (
@@ -9219,7 +9170,6 @@
 /area/ai)
 "ri" = (
 /obj/effect/floor_decal/corner/paleblue,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "rj" = (
@@ -9303,7 +9253,7 @@
 	dir = 1;
 	pixel_y = -26
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "rq" = (
 /obj/structure/disposalpipe/segment{
@@ -9325,7 +9275,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "rr" = (
@@ -9349,7 +9298,7 @@
 	c_tag = "REX - Port Observation Hall";
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "rs" = (
 /obj/machinery/pointdefense{
@@ -9369,8 +9318,7 @@
 /area/ai)
 "ru" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "rv" = (
 /obj/item/radio/beacon,
@@ -9381,7 +9329,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "rw" = (
 /turf/simulated/wall/r_wall,
@@ -9393,7 +9341,6 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/item/geiger/wall/south,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "ry" = (
@@ -9488,7 +9435,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 9
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "rK" = (
@@ -9573,7 +9519,6 @@
 	},
 /obj/item/geiger/wall/east,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "rQ" = (
@@ -9640,7 +9585,6 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "rY" = (
@@ -9830,7 +9774,7 @@
 	},
 /obj/item/smes_coil/super_io,
 /obj/item/smes_coil/super_io,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "sn" = (
 /obj/machinery/status_display,
@@ -10122,8 +10066,7 @@
 /obj/structure/cable/green{
 	icon_state = "6-9"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "sM" = (
 /obj/structure/cable/yellow{
@@ -10135,14 +10078,13 @@
 /obj/structure/disposalpipe/junction{
 	dir = 8
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "sO" = (
 /obj/structure/window/basic{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "sP" = (
 /obj/structure/disposalpipe/segment,
@@ -10328,7 +10270,7 @@
 	dir = 10
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "td" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -10547,7 +10489,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "tv" = (
 /obj/structure/disposalpipe/segment{
@@ -10751,7 +10693,6 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 10
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "tP" = (
@@ -10788,7 +10729,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "tS" = (
@@ -11060,8 +11000,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "uq" = (
 /obj/structure/grille,
@@ -11088,7 +11027,7 @@
 /obj/structure/cable{
 	icon_state = "1-10"
 	},
-/turf/simulated/floor/tiled/milspec/airless,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "us" = (
 /obj/effect/floor_decal/borderfloor/corner{
@@ -11194,7 +11133,7 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "uy" = (
 /obj/structure/grille,
@@ -11519,8 +11458,7 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 8
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "uZ" = (
 /obj/effect/floor_decal/borderfloor{
@@ -11587,7 +11525,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 6
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "vd" = (
 /obj/machinery/light/spot{
@@ -11662,8 +11600,6 @@
 /obj/effect/floor_decal/corner/green{
 	dir = 8
 	},
-/obj/effect/floorbreak,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "vm" = (
@@ -11874,14 +11810,12 @@
 /area/offworld/orbital/station/power_distribution)
 "vF" = (
 /obj/effect/floor_decal/industrial/warning/dust/corner,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "vG" = (
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 8
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "vH" = (
@@ -11991,7 +11925,7 @@
 	pixel_y = 8;
 	pixel_x = -3
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "vS" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -12044,7 +11978,7 @@
 	pixel_x = 3;
 	pixel_y = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "vX" = (
 /obj/effect/floor_decal/borderfloor/corner,
@@ -12054,7 +11988,7 @@
 	pixel_y = -34
 	},
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "vY" = (
 /obj/structure/grille,
@@ -12112,7 +12046,6 @@
 /turf/simulated/floor/tiled/dark,
 /area/ai_sat/fore_airlock)
 "wd" = (
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "we" = (
@@ -12120,7 +12053,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "wf" = (
 /obj/structure/cable/orange{
@@ -12152,12 +12085,10 @@
 /area/offworld/orbital/station/halls/central)
 "wh" = (
 /obj/structure/bed/chair/sofa/right/brown,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "wi" = (
 /obj/structure/bed/chair/sofa/left/brown,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "wj" = (
@@ -12240,7 +12171,7 @@
 /obj/structure/bed/chair/sofa/right/orange{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "wr" = (
 /obj/effect/floor_decal/borderfloor{
@@ -12313,7 +12244,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/steel_ridged,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/bar)
 "ww" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -12325,11 +12256,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "wx" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -12399,22 +12329,7 @@
 /obj/structure/sign/poster{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
-"wD" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/upper)
 "wE" = (
 /obj/effect/floor_decal/borderfloor{
@@ -12442,7 +12357,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
@@ -12491,7 +12405,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
@@ -12602,7 +12515,6 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "wX" = (
@@ -12746,7 +12658,6 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/machinery/light,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "xi" = (
@@ -12812,7 +12723,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/central)
 "xo" = (
 /obj/structure/disposalpipe/segment{
@@ -12830,7 +12741,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "xp" = (
 /obj/structure/disposalpipe/segment{
@@ -12905,7 +12816,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
@@ -12919,7 +12829,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "xw" = (
 /obj/effect/floor_decal/borderfloor{
@@ -12931,7 +12841,7 @@
 /obj/machinery/light{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "xx" = (
 /obj/effect/floor_decal/borderfloor{
@@ -12940,7 +12850,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "xy" = (
@@ -12999,7 +12908,6 @@
 /obj/structure/cable/green{
 	icon_state = "0-8"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "xC" = (
@@ -13024,22 +12932,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
-"xE" = (
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/structure/sign/christmas/lights{
-	dir = 1
-	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "xF" = (
 /obj/machinery/atmospherics/unary/vent_pump/on,
@@ -13052,7 +12945,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
@@ -13071,7 +12963,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "xH" = (
 /obj/structure/cable/green{
@@ -13139,7 +13031,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/central)
 "xN" = (
 /obj/structure/cable/green{
@@ -13369,15 +13261,14 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "yh" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "yi" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -13445,7 +13336,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/turf/simulated/floor/tiled/milspec/airless,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "yo" = (
 /obj/machinery/light,
@@ -13481,7 +13372,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "yr" = (
 /turf/simulated/wall/r_wall,
@@ -13511,11 +13402,10 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "yu" = (
 /obj/structure/grille,
@@ -13623,8 +13513,7 @@
 	dir = 4
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "yC" = (
 /obj/effect/floor_decal/borderfloor{
@@ -13657,8 +13546,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/item/geiger/wall/west,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "yE" = (
 /obj/effect/floor_decal/borderfloor{
@@ -13676,7 +13564,7 @@
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "yF" = (
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "yG" = (
 /obj/machinery/light{
@@ -13803,11 +13691,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 6
 	},
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "yR" = (
 /obj/item/tool/wirecutters,
@@ -13819,7 +13706,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "yT" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
@@ -13900,7 +13787,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "za" = (
 /obj/structure/cable/yellow{
@@ -14037,7 +13924,7 @@
 "zk" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/wood,
 /area/offworld/orbital/station/bar)
 "zl" = (
 /obj/structure/cable/yellow{
@@ -14450,14 +14337,12 @@
 	c_tag = "REX - Primary Engine Storage South East";
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "zS" = (
 /obj/effect/floor_decal/corner/green{
 	dir = 10
 	},
-/obj/effect/floorbreak,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "zT" = (
@@ -14546,8 +14431,7 @@
 	c_tag = "REX - Aft Hallway Central";
 	dir = 4
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "Ac" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -14635,7 +14519,6 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "Aj" = (
@@ -14747,7 +14630,7 @@
 	c_tag = "REX - Aft Hallway North";
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "Ar" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -14847,7 +14730,7 @@
 	c_tag = "REX - Fore Hallway Central";
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "AA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -15016,7 +14899,6 @@
 	c_tag = "REX - Starboard Hallway West";
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "AN" = (
@@ -15139,7 +15021,7 @@
 	pixel_y = 8;
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "AZ" = (
 /obj/effect/shuttle_landmark/premade/orbital_escape/pod_one,
@@ -15406,7 +15288,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "BA" = (
@@ -15425,8 +15306,7 @@
 	c_tag = "REX - Docking Arm Upper East";
 	dir = 1
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "BB" = (
 /obj/structure/disposalpipe/segment{
@@ -15441,7 +15321,6 @@
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/machinery/light,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "BC" = (
@@ -15466,7 +15345,7 @@
 	c_tag = "REX - Docking Arm Upper Entry";
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "BE" = (
 /obj/effect/floor_decal/corner/brown{
@@ -15597,7 +15476,6 @@
 /obj/structure/cable/yellow{
 	icon_state = "2-8"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "BU" = (
@@ -15616,7 +15494,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "6-9"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "BV" = (
 /obj/effect/floor_decal/borderfloor,
@@ -15709,7 +15587,7 @@
 	icon_state = "4-8"
 	},
 /obj/effect/floor_decal/industrial/rad_floor/yellow,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "Cg" = (
 /obj/structure/sign/warning/ionizing,
@@ -15721,7 +15599,6 @@
 /area/offworld/orbital/station/power_distribution)
 "Ci" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_c,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "Cj" = (
@@ -15768,7 +15645,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "5-10"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "Cn" = (
 /obj/structure/dispenser/oxygen,
@@ -16014,7 +15891,6 @@
 	dir = 5
 	},
 /obj/structure/closet/walllocker/emerglocker/north,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "CL" = (
@@ -16172,14 +16048,11 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/aft)
 "Db" = (
 /obj/effect/shuttle_landmark/premade/beamtransit/beam_sat,
 /turf/simulated/floor/airless,
-/area/offworld/orbital/exterior)
-"Dc" = (
-/turf/space,
 /area/offworld/orbital/exterior)
 "Dd" = (
 /obj/machinery/light{
@@ -16192,7 +16065,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/starboard_airlock)
 "De" = (
 /obj/machinery/light_switch{
@@ -16258,7 +16131,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "Dk" = (
 /obj/structure/cable/yellow{
@@ -16760,8 +16633,7 @@
 /area/offworld/orbital/exterior)
 "Ei" = (
 /obj/item/radio/beacon,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "Ej" = (
 /obj/effect/floor_decal/borderfloor{
@@ -16849,8 +16721,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 10
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "Eq" = (
 /obj/structure/sign/directions/stairs_down{
@@ -17157,7 +17028,7 @@
 	dir = 4
 	},
 /obj/item/geiger/wall/north,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "EU" = (
 /obj/effect/floor_decal/corner/orange{
@@ -17445,7 +17316,7 @@
 /area/offworld/orbital/exterior)
 "Fu" = (
 /obj/structure/railing/grey,
-/turf/space,
+/turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
 "Fv" = (
 /obj/effect/floor_decal/borderfloor{
@@ -17457,7 +17328,6 @@
 /obj/structure/sign/warning/airlock{
 	pixel_x = 32
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "Fw" = (
@@ -17510,7 +17380,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "FA" = (
 /obj/effect/floor_decal/borderfloor,
@@ -17519,7 +17389,7 @@
 	dir = 1;
 	pixel_y = -32
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "FB" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -17534,7 +17404,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "FD" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -17629,7 +17499,6 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "FK" = (
@@ -17645,8 +17514,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "FM" = (
 /obj/structure/window/maintenance_panel{
@@ -17677,8 +17545,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "FQ" = (
 /obj/machinery/porta_turret/ai_defense,
@@ -17692,7 +17559,7 @@
 	dir = 1
 	},
 /obj/structure/bed/chair/backed_red,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "FS" = (
 /obj/structure/sign/warning/cold,
@@ -17703,7 +17570,6 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "FU" = (
@@ -17773,7 +17639,6 @@
 /obj/effect/floor_decal/corner/brown/border{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /obj/effect/landmark/holiday_event_spawn,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
@@ -17816,7 +17681,7 @@
 	dir = 1;
 	pixel_y = -32
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "Ge" = (
 /obj/structure/sign/directions/evac{
@@ -17849,7 +17714,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "Gi" = (
 /obj/structure/cable/green{
@@ -17914,7 +17779,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/wood,
 /area/offworld/orbital/station/bar)
 "Gs" = (
 /obj/effect/mine/claymore/flechette{
@@ -18092,7 +17957,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/wood,
 /area/offworld/orbital/station/bar)
 "GM" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -18108,7 +17973,7 @@
 /area/offworld/orbital/station/power_distribution)
 "GO" = (
 /obj/structure/reagent_dispensers/fueltank/high,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "GP" = (
 /turf/simulated/wall/r_wall,
@@ -18247,7 +18112,6 @@
 	dir = 1;
 	color = "#00ff00"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "GZ" = (
@@ -18268,7 +18132,6 @@
 	dir = 4
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/dockingarm)
 "Hb" = (
@@ -18325,7 +18188,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/steel_ridged,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/bar)
 "Hi" = (
 /obj/machinery/door/airlock/maintenance/common,
@@ -18436,7 +18299,6 @@
 /area/offworld/orbital/exterior/engine_core_port)
 "Hs" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec/airless,
 /area/offworld/orbital/exterior/engine_core_port)
 "Ht" = (
@@ -18471,7 +18333,6 @@
 /area/ai_sat/solar_airlock)
 "Hv" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec/airless,
 /area/offworld/orbital/exterior/engine_core_starboard)
 "Hw" = (
@@ -18482,7 +18343,6 @@
 	dir = 4
 	},
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "Hx" = (
@@ -18526,25 +18386,23 @@
 	dir = 8
 	},
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "HA" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "HB" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "HC" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "HD" = (
 /obj/machinery/camera/network/engineering_outpost{
@@ -18596,7 +18454,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
 "HJ" = (
 /turf/simulated/floor/wood,
@@ -18715,7 +18573,7 @@
 	dir = 1
 	},
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "HX" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -18734,7 +18592,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "HZ" = (
 /obj/structure/cable/green{
@@ -18848,13 +18706,13 @@
 	c_tag = "REX - Fore Hallway West";
 	dir = 10
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "Il" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
 /obj/machinery/light,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "Im" = (
 /obj/effect/floor_decal/borderfloor{
@@ -18908,7 +18766,7 @@
 /area/offworld/orbital/station/north_civ_airlock)
 "Ir" = (
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "Is" = (
 /obj/structure/disposalpipe/trunk,
@@ -19244,7 +19102,7 @@
 	dir = 4
 	},
 /obj/item/radio/beacon,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "Ja" = (
 /obj/structure/sign/christmas/lights{
@@ -19389,7 +19247,6 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "Jr" = (
@@ -19490,7 +19347,7 @@
 /area/ai_sat/access_shaft)
 "JA" = (
 /obj/machinery/power/grounding_rod,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "JB" = (
 /obj/structure/sign/christmas/lights{
@@ -19524,7 +19381,7 @@
 /turf/simulated/floor/plating,
 /area/ai_sat/solar_airlock)
 "JF" = (
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "JG" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -19544,7 +19401,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
 "JH" = (
 /obj/structure/lattice,
@@ -19672,11 +19529,11 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "JR" = (
 /obj/machinery/power/rad_collector,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "JS" = (
 /obj/random/outcrop,
@@ -19705,7 +19562,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "JV" = (
 /obj/effect/floor_decal/spline/plain{
@@ -19733,7 +19590,7 @@
 /obj/structure/cable{
 	icon_state = "5-10"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "JY" = (
 /obj/structure/railing/grey{
@@ -19760,8 +19617,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-6"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "Kb" = (
 /obj/structure/sign/christmas/lights{
@@ -19782,7 +19638,7 @@
 /area/offworld/orbital/station/halls/starboard)
 "Kd" = (
 /obj/machinery/power/tesla_coil,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "Ke" = (
 /obj/structure/transit_tube/station{
@@ -19844,7 +19700,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "Kj" = (
 /obj/effect/floor_decal/borderfloor{
@@ -19864,7 +19720,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "Kl" = (
 /obj/machinery/door/firedoor/glass,
@@ -20037,17 +19893,6 @@
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"KD" = (
-/obj/effect/floor_decal/corner/orange{
-	dir = 9
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/power_distribution)
-"KE" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/power_distribution)
 "KF" = (
 /obj/machinery/light{
 	dir = 8
@@ -20150,10 +19995,6 @@
 /obj/structure/sign/christmas/lights,
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"KP" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/power_distribution)
 "KQ" = (
 /obj/machinery/light/spot{
 	dir = 1
@@ -20181,7 +20022,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 10
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/carpet/turcarpet,
 /area/offworld/orbital/station/bar)
 "KT" = (
 /obj/effect/shuttle_landmark/premade/security/aisat_security,
@@ -20210,8 +20051,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 4
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "KY" = (
 /obj/effect/floor_decal/corner/orange{
@@ -20271,12 +20111,6 @@
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"Lf" = (
-/obj/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 8
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/power_distribution)
 "Lg" = (
 /obj/random/outcrop,
 /obj/structure/sign/christmas/lights{
@@ -20449,7 +20283,7 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 9
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "Lz" = (
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
@@ -20504,10 +20338,6 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/ai_sat/fore_airlock)
-"LC" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec/airless,
-/area/offworld/orbital/exterior/engine_core_starboard)
 "LD" = (
 /obj/structure/transit_tube{
 	icon_state = "N-S"
@@ -20532,13 +20362,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"LG" = (
-/obj/effect/floor_decal/corner/orange{
-	dir = 10
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/airless,
-/area/offworld/orbital/exterior/engine_core_starboard)
 "LH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 6
@@ -20585,26 +20408,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_starboard)
-"LK" = (
-/obj/effect/floor_decal/corner/orange{
-	dir = 10
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 1
-	},
-/turf/simulated/floor/airless,
-/area/offworld/orbital/exterior/engine_core_starboard)
-"LL" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/disposalpipe/segment,
-/obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/aft)
 "LM" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -20641,26 +20444,12 @@
 /obj/effect/landmark/free_ai_shell,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/ai_cyborg_station)
-"LQ" = (
-/obj/machinery/shieldwallgen,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/storage)
-"LR" = (
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/storage)
 "LS" = (
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/space)
-"LT" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/disposalpipe/segment,
-/obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/aft)
 "LU" = (
 /obj/machinery/power/apc{
 	dir = 4;
@@ -20678,12 +20467,6 @@
 	},
 /turf/simulated/floor/carpet,
 /area/offworld/orbital/station/bar)
-"LV" = (
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/storage)
 "LW" = (
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 4
@@ -20694,16 +20477,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-6"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/aft)
-"LX" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/disposalpipe/segment,
-/obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/aft)
 "LY" = (
 /obj/machinery/power/apc/super/critical{
@@ -20752,19 +20526,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/ai)
-"Mc" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/storage)
-"Md" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/storage)
 "Me" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -20777,24 +20538,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
-"Mf" = (
-/obj/structure/cable/yellow{
-	icon_state = "1-2"
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/aft)
-"Mg" = (
-/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
-	dir = 4
-	},
-/obj/structure/disposalpipe/segment,
-/obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/aft)
 "Mh" = (
 /obj/structure/sign/christmas/lights,
 /turf/simulated/floor/airless,
@@ -20805,43 +20548,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior)
-"Mj" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/disposalpipe/segment,
-/obj/machinery/atmospherics/pipe/simple/hidden/aux,
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/aft)
-"Mk" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/blue/border{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/medical_treatment)
-"Ml" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/blue/border{
-	dir = 4
-	},
-/obj/structure/cable/yellow{
-	icon_state = "1-2"
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/aft)
-"Mm" = (
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/medical_treatment)
-"Mn" = (
-/obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/medical_treatment)
 "Mo" = (
 /obj/structure/transit_tube{
 	icon_state = "N-SE"
@@ -20882,10 +20588,6 @@
 /obj/structure/window/reinforced/full,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/bar)
-"Ms" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/medical_treatment)
 "Mt" = (
 /obj/structure/table/standard,
 /obj/item/paper_bin,
@@ -20917,10 +20619,6 @@
 	},
 /turf/space,
 /area/space)
-"Mw" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/old_tile/white,
-/area/offworld/orbital/station/medical_treatment)
 "Mx" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -20930,10 +20628,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
-"My" = (
-/obj/machinery/atmospherics/pipe/manifold/hidden/blue,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/medical_treatment)
 "Mz" = (
 /obj/machinery/the_singularitygen/tesla,
 /obj/effect/floor_decal/corner/orange{
@@ -20986,12 +20680,6 @@
 	},
 /turf/space,
 /area/space)
-"ME" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "MF" = (
 /obj/structure/sign/christmas/lights{
 	dir = 8
@@ -21035,26 +20723,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
-"MJ" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/brown/border,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/starboard_airlock)
-"MK" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/brown/border,
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/starboard_airlock)
-"ML" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/brown/border,
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/starboard_airlock)
 "MM" = (
 /obj/machinery/power/emitter{
 	dir = 8
@@ -21062,64 +20730,16 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "MN" = (
 /obj/structure/sign/christmas/lights,
 /turf/simulated/wall/r_wall,
 /area/offworld/orbital/station/starboard_airlock)
-"MO" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 8
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "MP" = (
 /obj/structure/sign/christmas/lights,
 /turf/space,
 /area/space)
-"MQ" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 8
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/stairs_upper)
-"MR" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/starboard_airlock)
-"MS" = (
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/stairs_upper)
 "MT" = (
 /obj/machinery/light,
 /obj/machinery/requests_console/preset/ai{
@@ -21128,10 +20748,6 @@
 	},
 /turf/simulated/floor/water/digestive_enzymes/nanites,
 /area/ai)
-"MU" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/stairs_upper)
 "MV" = (
 /obj/machinery/door/firedoor/glass,
 /obj/structure/disposalpipe/segment{
@@ -21172,7 +20788,6 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
 "MY" = (
-/obj/effect/floorbreak,
 /obj/machinery/button/remote/blast_door{
 	id = "REXmechbay";
 	name = "REX mechbay";
@@ -21180,7 +20795,7 @@
 	pixel_y = 28;
 	pixel_x = 5
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
 "MZ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -21195,10 +20810,12 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
-"Na" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/stairs_upper)
+"Nb" = (
+/obj/structure/particle_accelerator/particle_emitter/left{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/storage_engine_core)
 "Nc" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -21214,37 +20831,8 @@
 /obj/machinery/power/emitter{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
-"Ne" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
-"Nf" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
 "Ng" = (
 /obj/machinery/turretid/stun{
 	control_area = "\improper AI Upload Chamber";
@@ -21272,22 +20860,8 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/ai_transit_hub)
-"Ni" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 8
-	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
+/area/offworld/orbital/station/ai_transit_hub)
 "Nj" = (
 /obj/item/radio/beacon,
 /obj/machinery/hologram/holopad,
@@ -21319,8 +20893,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
 "Nm" = (
 /obj/machinery/power/solar{
@@ -21339,22 +20912,6 @@
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
-"No" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/central)
-"Np" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/obj/structure/sign/christmas/lights{
-	dir = 8
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "Nq" = (
 /obj/effect/floor_decal/corner/white{
 	dir = 6
@@ -21385,17 +20942,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/station/telecomms)
-"Ns" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "Nt" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/border_only,
@@ -21461,18 +21007,6 @@
 /obj/structure/cable/green,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
-"Nz" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "NA" = (
 /obj/structure/cable/cyan{
 	icon_state = "0-8"
@@ -21481,38 +21015,12 @@
 /obj/structure/grille,
 /turf/simulated/floor/airless,
 /area/ai)
-"NB" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "NC" = (
 /obj/structure/transit_tube{
 	icon_state = "D-NE"
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
-"ND" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
 "NE" = (
 /obj/item/bone/skull/tajaran{
 	pixel_x = 11;
@@ -21529,18 +21037,6 @@
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
-"NF" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
 "NG" = (
 /obj/machinery/light{
 	dir = 8
@@ -21561,20 +21057,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
-"NH" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "NI" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
@@ -21619,37 +21101,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/ai_upload)
-"NK" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
-"NL" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "NM" = (
 /obj/machinery/door/firedoor/glass,
 /obj/structure/grille,
@@ -21665,7 +21116,7 @@
 /area/offworld/orbital/exterior/engine_core_starboard)
 "NN" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_l,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_upper)
 "NO" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
@@ -21698,22 +21149,6 @@
 /obj/structure/window/reinforced,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/storage)
-"NR" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
 "NS" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -21728,7 +21163,7 @@
 /obj/structure/particle_accelerator/particle_emitter/center{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "NU" = (
 /obj/structure/disposalpipe/segment{
@@ -21763,39 +21198,9 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
-"NX" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/central)
-"NY" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/central)
 "NZ" = (
 /obj/structure/bed/chair/shuttle_padded,
 /obj/machinery/camera/network/engineering_outpost{
@@ -21803,47 +21208,6 @@
 	},
 /turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
 /area/shuttle/belter)
-"Oa" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/central)
-"Ob" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
-"Oc" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 1
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper)
 "Od" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_command,
@@ -21886,22 +21250,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper)
-"Oi" = (
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper)
 "Oj" = (
 /obj/structure/railing/grey,
 /obj/structure/cable/orange{
@@ -21909,19 +21257,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/ai_sat/power_control)
-"Ok" = (
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/central)
 "Ol" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -21974,19 +21309,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/ai_sat/solar_airlock)
-"Oq" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper_connector)
 "Or" = (
 /obj/machinery/power/apc{
 	dir = 8;
@@ -22024,21 +21346,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/ai_upload_foyer)
-"Ot" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 8
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper_connector)
 "Ou" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced{
@@ -22082,22 +21389,6 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/upper_connector)
-"Ox" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "Oy" = (
 /obj/structure/window/maintenance_panel{
@@ -22149,19 +21440,6 @@
 	},
 /turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
-"OB" = (
-/obj/machinery/firealarm{
-	dir = 8;
-	pixel_x = -28
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/central)
 "OC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -22188,18 +21466,6 @@
 "OE" = (
 /obj/structure/sign/christmas/lights,
 /turf/simulated/wall/r_wall,
-/area/offworld/orbital/station/access_shaft/upper_connector)
-"OF" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "OG" = (
 /obj/structure/cable/green{
@@ -22237,18 +21503,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/central)
-"OJ" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper_connector)
 "OK" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 4
@@ -22274,20 +21528,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/access_shaft/upper_connector)
-"OM" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/obj/structure/sign/christmas/lights{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/upper_connector)
 "ON" = (
 /obj/structure/window/plastitanium{
@@ -22299,10 +21540,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/station/starboard_airlock)
-"OO" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/port_observation)
 "OP" = (
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
@@ -22324,39 +21561,12 @@
 /obj/effect/floor_decal/eshui/emblem/eshui_r,
 /turf/simulated/floor/wood,
 /area/ai)
-"OS" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 8
-	},
-/obj/structure/sign/christmas/lights{
-	dir = 8
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/central)
 "OT" = (
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
-"OU" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/port_observation)
 "OV" = (
 /obj/structure/cable{
 	icon_state = "2-8"
@@ -22366,51 +21576,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_starboard)
-"OW" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/starboard)
-"OX" = (
-/obj/machinery/firealarm{
-	dir = 1;
-	pixel_y = -26
-	},
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/starboard)
-"OY" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/starboard)
-"OZ" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/alarm{
-	pixel_y = 26
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/starboard)
 "Pa" = (
 /obj/machinery/light{
 	dir = 4
@@ -22443,28 +21608,6 @@
 /obj/effect/map_helper/airlock/button/int_button,
 /turf/simulated/floor/tiled/dark,
 /area/ai_sat/solar_airlock)
-"Pc" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/starboard)
 "Pd" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -22502,32 +21645,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
-"Pg" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/structure/extinguisher_cabinet{
-	pixel_x = 5;
-	pixel_y = 28
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/starboard)
 "Ph" = (
 /obj/structure/cable/orange{
 	icon_state = "0-10"
@@ -22592,13 +21709,6 @@
 	},
 /turf/simulated/floor/tiled/milspec/airless,
 /area/offworld/orbital/station/storage_engine_core)
-"Pn" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/port_observation)
-"Po" = (
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/observation)
 "Pp" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -22610,16 +21720,6 @@
 /obj/item/radio,
 /obj/item/radio,
 /turf/simulated/floor/carpet/turcarpet,
-/area/offworld/orbital/station/bar)
-"Pq" = (
-/obj/structure/bed/chair/bay/chair/padded/purple{
-	dir = 8
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/observation)
-"Pr" = (
-/turf/simulated/floor/plating,
 /area/offworld/orbital/station/bar)
 "Ps" = (
 /obj/structure/cable/green{
@@ -22669,21 +21769,10 @@
 /obj/structure/prop/rock/small/alt,
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
-"Pw" = (
-/obj/structure/bed/chair/bay/chair/padded/purple{
-	dir = 4
-	},
-/obj/effect/landmark/redspaceexit,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/observation)
 "Px" = (
 /obj/structure/table/standard,
 /obj/item/binoculars,
 /turf/simulated/floor/plating,
-/area/offworld/orbital/station/observation)
-"Py" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/observation)
 "Pz" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -22692,21 +21781,6 @@
 	},
 /turf/simulated/floor/wood,
 /area/offworld/orbital/station/bar)
-"PA" = (
-/obj/effect/floor_decal/borderfloor/corner{
-	dir = 8
-	},
-/obj/effect/floor_decal/borderfloor/corner{
-	dir = 1
-	},
-/obj/effect/floor_decal/industrial/danger/corner{
-	dir = 8
-	},
-/obj/effect/floor_decal/industrial/danger/corner{
-	dir = 1
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/central)
 "PB" = (
 /obj/structure/prop/rock/small/alt,
 /obj/structure/sign/christmas/lights{
@@ -22714,12 +21788,6 @@
 	},
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
-"PC" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 1
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/bar)
 "PD" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -22795,12 +21863,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/fore)
-"PJ" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/fore)
 "PK" = (
 /obj/effect/floor_decal/eshui/emblem/eshui_l,
 /turf/simulated/floor/airless,
@@ -22808,16 +21870,8 @@
 "PL" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/fore)
-"PM" = (
-/obj/machinery/light,
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/fore)
 "PN" = (
 /obj/structure/bed/chair/backed_red{
@@ -22839,24 +21893,13 @@
 /obj/effect/floor_decal/industrial/warning/corner,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/ai)
-"PQ" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/structure/sign/poster,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/fore)
-"PR" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/fore)
 "PS" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "PT" = (
 /obj/structure/cable/green{
@@ -22870,12 +21913,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/power_distribution)
-"PU" = (
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/lightgrey/border,
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/fore)
 "PV" = (
 /obj/machinery/alarm{
 	pixel_y = 26
@@ -22899,15 +21936,6 @@
 	},
 /turf/simulated/floor,
 /area/maintenance/orbital/aft)
-"PY" = (
-/obj/effect/floor_decal/borderfloor/corner{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/lightgrey/bordercorner{
-	dir = 8
-	},
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/halls/fore)
 "PZ" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
@@ -22972,28 +22000,6 @@
 	},
 /turf/space,
 /area/space)
-"Qc" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/fore)
 "Qd" = (
 /obj/structure/boulder,
 /obj/structure/sign/christmas/lights,
@@ -23041,16 +22047,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"Qi" = (
-/obj/structure/window/basic{
-	dir = 1
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/ai_transit_hub)
-"Qj" = (
-/turf/simulated/floor/plating,
-/area/offworld/orbital/station/ai_transit_hub)
 "Qk" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 4
@@ -23145,16 +22141,6 @@
 /obj/machinery/power/tesla_coil/collector,
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"Qr" = (
-/obj/effect/floor_decal/corner/orange{
-	dir = 5
-	},
-/obj/structure/cable/yellow{
-	icon_state = "4-8"
-	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/airless,
-/area/offworld/orbital/exterior/engine_core_port)
 "Qs" = (
 /obj/structure/railing/grey,
 /obj/structure/cable/yellow{
@@ -23165,10 +22151,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/ai_sat/power_control)
-"Qt" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/tiled/milspec/airless,
-/area/offworld/orbital/exterior/engine_core_port)
 "Qu" = (
 /turf/simulated/wall/r_wall,
 /area/ai_sat/access_shaft)
@@ -23264,11 +22246,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
 "QE" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
@@ -23299,7 +22280,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "QG" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -23610,7 +22591,7 @@
 /area/offworld/orbital/station/orbital_gear_lockers)
 "Rh" = (
 /obj/machinery/body_scanconsole,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "Ri" = (
 /obj/effect/floor_decal/borderfloor,
@@ -24128,7 +23109,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/starboard_airlock)
 "RZ" = (
@@ -24166,7 +23146,6 @@
 /area/ai)
 "Sc" = (
 /obj/machinery/hologram/holopad,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/teleport)
 "Sd" = (
@@ -24744,8 +23723,7 @@
 /obj/structure/disposalpipe/junction/yjunction{
 	dir = 1
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "Th" = (
 /obj/effect/floor_decal/borderfloor,
@@ -24890,7 +23868,7 @@
 /obj/structure/bed/chair/sofa/left/orange{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "Tv" = (
 /obj/structure/table/gamblingtable,
@@ -24905,6 +23883,24 @@
 /obj/structure/sign/christmas/lights,
 /turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
 /area/offworld/orbital/exterior)
+"Tx" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/fore)
 "Ty" = (
 /obj/effect/floor_decal/steeldecal/steel_decals_central7{
 	dir = 4
@@ -24916,7 +23912,6 @@
 	icon_state = "2-8"
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/aux,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/dockingarm)
 "Tz" = (
@@ -24978,7 +23973,7 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_observation)
 "TM" = (
 /obj/effect/floor_decal/borderfloor{
@@ -25032,7 +24027,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "TU" = (
 /turf/simulated/wall/r_wall,
@@ -25047,7 +24042,7 @@
 	req_one_access = list(1,5,10,24,29,40)
 	},
 /obj/structure/sign/christmas/wreath,
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/aft)
 "TW" = (
 /obj/machinery/power/apc{
@@ -25198,7 +24193,6 @@
 /obj/effect/floor_decal/corner/red/border{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "Uu" = (
@@ -25232,8 +24226,7 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 1
 	},
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/old_tile/white,
 /area/offworld/orbital/station/medical_treatment)
 "UC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -25290,10 +24283,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/hologram/holopad,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "UI" = (
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/ai_transit_hub)
 "UK" = (
@@ -25379,7 +24371,7 @@
 /obj/item/stack/material/glass/reinforced{
 	amount = 50
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage)
 "UU" = (
 /obj/effect/floor_decal/borderfloor/corner,
@@ -25390,7 +24382,6 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 8
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/fore)
 "UV" = (
@@ -25466,7 +24457,6 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor,
-/obj/effect/floorbreak,
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
@@ -25582,7 +24572,6 @@
 /obj/structure/cable/green{
 	icon_state = "0-4"
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "Vw" = (
@@ -25796,7 +24785,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
 	},
-/turf/simulated/floor/tiled/milspec/airless,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "Wk" = (
 /obj/structure/transit_tube{
@@ -25820,7 +24809,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "Wv" = (
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
@@ -26143,7 +25132,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/turf/simulated/floor/tiled/milspec/airless,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/storage_engine_core)
 "XF" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
@@ -26424,7 +25413,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/starboard)
 "YN" = (
 /obj/machinery/ai_status_display,
@@ -26631,7 +25620,6 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/aft)
 "Zx" = (
@@ -37432,9 +36420,9 @@ cX
 cX
 rG
 xs
-Np
-Np
-Ni
+wa
+wa
+wa
 wa
 wa
 wF
@@ -37442,8 +36430,8 @@ wE
 Ad
 wa
 wa
-MO
-MO
+wa
+wa
 ww
 wa
 Ib
@@ -37595,15 +36583,15 @@ MP
 vK
 ws
 wT
-Ns
 Nl
-Nf
+Nl
+wN
 wN
 wL
-Ne
-Ne
 MZ
-wD
+MZ
+MZ
+MZ
 wC
 wy
 wx
@@ -37934,7 +36922,7 @@ vK
 ws
 wi
 vW
-ME
+vN
 vL
 Mv
 cX
@@ -38241,7 +37229,7 @@ cX
 cX
 MP
 vL
-Ob
+ws
 Nw
 vK
 Mv
@@ -38403,8 +37391,8 @@ cX
 cX
 MP
 vL
-Ob
-Nz
+ws
+Nw
 vL
 Mv
 cX
@@ -38566,7 +37554,7 @@ cX
 MP
 vM
 ws
-Nz
+Nw
 vL
 Mv
 cX
@@ -38728,7 +37716,7 @@ cX
 cX
 rG
 xv
-NB
+Nw
 vL
 Mv
 cX
@@ -38890,7 +37878,7 @@ MH
 cX
 rG
 xw
-ND
+Nw
 Nt
 Mv
 cX
@@ -39052,7 +38040,7 @@ yd
 tW
 rG
 HV
-NF
+wU
 rG
 cX
 cX
@@ -39197,20 +38185,20 @@ cX
 tW
 zb
 yQ
-Ot
+Ow
 Ow
 Ow
 yK
-OJ
+xS
 yD
 xS
 BF
 yx
-OF
+xS
 Ow
 yq
 Ow
-Ot
+Ow
 EZ
 hM
 xy
@@ -39360,7 +38348,7 @@ tW
 zc
 yS
 Fv
-OM
+OL
 OL
 yN
 xx
@@ -39369,11 +38357,11 @@ uR
 yC
 HY
 OH
-Ox
+OH
 yt
 xY
 yg
-Oq
+xY
 xR
 xz
 xd
@@ -40185,8 +39173,8 @@ cX
 cX
 MP
 vM
-Oc
-NH
+fp
+xg
 rG
 cX
 cX
@@ -40348,7 +39336,7 @@ cX
 cX
 rG
 xB
-NK
+NU
 vK
 Mv
 cX
@@ -40510,7 +39498,7 @@ cX
 cX
 rG
 xD
-NL
+NU
 vL
 Mv
 cX
@@ -40671,8 +39659,8 @@ cX
 cX
 MP
 vK
-xE
-NR
+Oh
+NU
 vL
 Mv
 cX
@@ -41319,7 +40307,7 @@ cX
 cX
 MP
 vL
-Oi
+Oh
 xh
 rG
 cX
@@ -41356,7 +40344,7 @@ tP
 tP
 zL
 SM
-Qt
+ii
 jY
 lp
 aO
@@ -41482,7 +40470,7 @@ cX
 MP
 vM
 Oh
-NR
+NU
 vK
 Mv
 cX
@@ -41518,8 +40506,8 @@ pF
 pF
 pF
 SM
-Qt
-Qr
+ii
+jY
 lp
 aO
 aO
@@ -41644,7 +40632,7 @@ cX
 cX
 rG
 xG
-NL
+NU
 vM
 Mv
 cX
@@ -41681,7 +40669,7 @@ as
 NQ
 LF
 ii
-Qr
+jY
 lp
 aO
 aO
@@ -41835,7 +40823,7 @@ OQ
 Mh
 NQ
 ig
-LR
+SW
 cn
 SW
 Yx
@@ -41843,7 +40831,7 @@ wM
 tf
 LF
 ii
-Qr
+jY
 lp
 aO
 aO
@@ -41968,7 +40956,7 @@ cX
 MP
 vK
 Oh
-NL
+NU
 vK
 Mv
 cX
@@ -41997,15 +40985,15 @@ OQ
 Mh
 tf
 tM
-LR
+SW
 sm
 SW
-LQ
+Yx
 wM
 ag
 LF
 Hs
-Qr
+jY
 nm
 hx
 aO
@@ -42130,7 +41118,7 @@ cX
 MP
 vL
 Oh
-NK
+NU
 vL
 Mv
 cX
@@ -42161,12 +41149,12 @@ ag
 hF
 SW
 uN
-LR
+SW
 SW
 hE
 pF
 AG
-Qt
+ii
 jY
 lp
 aO
@@ -42272,11 +41260,11 @@ MP
 bO
 Ic
 ik
-Pn
+ik
 HB
 er
 ik
-OO
+ik
 kc
 bO
 Mv
@@ -42323,12 +41311,12 @@ pF
 IS
 ky
 Am
-LV
+Xa
 Xa
 Ny
 pF
 oO
-Qt
+ii
 jY
 lp
 aO
@@ -42490,8 +41478,8 @@ SW
 lO
 NQ
 LF
-Qt
-Qr
+ii
+jY
 lp
 hx
 aO
@@ -42598,7 +41586,7 @@ wI
 wI
 wI
 vZ
-OU
+PG
 wI
 wI
 wI
@@ -42645,15 +41633,15 @@ OQ
 OQ
 pF
 pn
-Mc
+ad
 UH
-LR
-LR
+SW
+SW
 AV
 tf
 LF
 ii
-Qr
+jY
 lp
 aO
 aO
@@ -42777,7 +41765,7 @@ qz
 qz
 OQ
 jg
-Ok
+xN
 Al
 jg
 OQ
@@ -42807,7 +41795,7 @@ CF
 LN
 NQ
 Pu
-Md
+ad
 gN
 Gh
 Xa
@@ -42939,8 +41927,8 @@ qz
 qz
 OQ
 jg
-Ok
-NX
+xN
+Al
 jg
 OQ
 VG
@@ -43064,7 +42052,7 @@ pH
 bZ
 pA
 aq
-Qi
+sO
 sL
 nv
 mk
@@ -43388,7 +42376,7 @@ qz
 nf
 Vo
 ef
-Qj
+UI
 om
 oy
 Od
@@ -43426,7 +42414,7 @@ qz
 OQ
 EV
 xN
-NY
+Al
 EB
 jg
 jg
@@ -43572,7 +42560,7 @@ dQ
 kI
 ke
 kK
-OS
+OI
 jI
 Hz
 OK
@@ -43617,7 +42605,7 @@ Dx
 OQ
 LN
 ae
-ex
+Me
 ab
 ae
 LS
@@ -43741,7 +42729,7 @@ Fh
 oJ
 Fb
 cm
-No
+jh
 kn
 jg
 jg
@@ -43750,8 +42738,8 @@ jg
 jg
 EY
 xN
-Oa
-No
+xp
+jh
 jh
 SC
 MI
@@ -43879,7 +42867,7 @@ Iu
 Iq
 Im
 bo
-PJ
+Ef
 Ga
 jg
 Bh
@@ -43903,9 +42891,9 @@ jg
 jg
 Fe
 qa
-No
+jh
 kr
-OB
+ju
 jQ
 jO
 yi
@@ -43913,14 +42901,14 @@ jH
 jv
 kI
 xp
-No
-No
+jh
+jh
 DP
 Ju
 iV
 iW
 jZ
-Na
+jZ
 NN
 Ei
 me
@@ -44048,7 +43036,7 @@ bu
 gC
 mq
 AY
-PA
+bu
 Kj
 AQ
 jw
@@ -44084,8 +43072,8 @@ Ry
 nO
 Hw
 Ci
-MS
-MQ
+jZ
+Jd
 mh
 Ec
 bl
@@ -44256,20 +43244,20 @@ gG
 AL
 ha
 Zu
-LT
-LT
-LX
+dU
+dU
+dU
 yh
-Mj
+dU
 oZ
-LX
-Mg
-LX
+dU
+ha
+dU
 YJ
 KX
-LX
-LT
-LL
+dU
+dU
+dS
 kl
 dS
 yP
@@ -44295,7 +43283,7 @@ sM
 Dk
 JQ
 JF
-aQ
+JF
 aQ
 JF
 JA
@@ -44408,7 +43396,7 @@ Dn
 Dn
 Ep
 FC
-MU
+jZ
 Jd
 Rr
 gX
@@ -44419,16 +43407,16 @@ gj
 dq
 UE
 hN
-Ml
+UN
 js
 gf
 UN
 pa
 CH
 zF
-Mf
-Mf
-Mf
+CH
+CH
+CH
 oR
 oQ
 dW
@@ -44605,11 +43593,11 @@ iw
 vG
 vE
 jL
-Lf
-KE
+GA
+Jg
 ka
 Aa
-KD
+JJ
 JJ
 XG
 Hc
@@ -44693,8 +43681,8 @@ PL
 kv
 zj
 HJ
-Pr
-Pr
+HJ
+HJ
 HJ
 HJ
 dy
@@ -44765,13 +43753,13 @@ zr
 cZ
 GA
 Jg
-KE
 Jg
 Jg
-KP
-KP
-KE
-KE
+Jg
+Jg
+Jg
+Jg
+Jg
 Jg
 nS
 Hc
@@ -44858,9 +43846,9 @@ HJ
 mM
 jz
 KS
-Pr
+HJ
 GL
-Pr
+HJ
 Pz
 kN
 lj
@@ -45012,8 +44000,8 @@ zW
 Lx
 sv
 rW
-Qc
-PM
+Fz
+yo
 rW
 Fp
 pd
@@ -45066,7 +44054,7 @@ ng
 rv
 kA
 eT
-Mm
+Di
 Ii
 Ii
 eW
@@ -45108,7 +44096,7 @@ aQ
 aQ
 aQ
 Ky
-Ud
+Nb
 XE
 bB
 rC
@@ -45174,8 +44162,8 @@ wk
 oT
 it
 rW
-Qc
-PQ
+Fz
+Gc
 rW
 Iv
 LH
@@ -45227,8 +44215,8 @@ hw
 nh
 lK
 hW
-Mn
-Mn
+pk
+pk
 pk
 pk
 pj
@@ -45267,7 +44255,7 @@ dn
 JF
 JF
 JF
-aQ
+JF
 aQ
 JF
 NT
@@ -45337,14 +44325,14 @@ oY
 Kp
 rW
 zv
-PJ
+Ef
 rW
 Ce
 fP
-PC
+mO
 EG
 mt
-Pr
+HJ
 QW
 PN
 lS
@@ -45352,7 +44340,7 @@ rK
 lj
 rK
 fJ
-OW
+lm
 kd
 rC
 rC
@@ -45387,7 +44375,7 @@ Ea
 TU
 TU
 gO
-Mw
+Di
 ri
 IZ
 yB
@@ -45426,7 +44414,7 @@ bB
 gv
 Kk
 do
-Nu
+JR
 JR
 Nu
 JF
@@ -45503,10 +44491,10 @@ Ef
 Gb
 Mt
 HJ
-PC
+mO
 WF
 hk
-Pr
+HJ
 qu
 Tv
 ma
@@ -45514,7 +44502,7 @@ rK
 ls
 rK
 hj
-OW
+lm
 kd
 Fl
 tP
@@ -45568,7 +44556,7 @@ fv
 qz
 yr
 QA
-LC
+fl
 ia
 ck
 aR
@@ -45665,7 +44653,7 @@ nQ
 dX
 nu
 HJ
-PC
+mO
 jb
 mu
 bx
@@ -45676,7 +44664,7 @@ rK
 lj
 rK
 yA
-OW
+lm
 kd
 Fl
 tP
@@ -45730,7 +44718,7 @@ fv
 qz
 yr
 Vs
-LC
+fl
 ia
 hq
 aR
@@ -45892,7 +44880,7 @@ Au
 qz
 yr
 Vs
-LC
+fl
 ia
 ck
 aR
@@ -45988,7 +44976,7 @@ od
 HC
 rW
 Qy
-Pr
+HJ
 FR
 BK
 rS
@@ -46035,10 +45023,10 @@ cQ
 Sy
 TU
 gS
-My
-Ms
+tF
 Di
-Ms
+Di
+Di
 Di
 Di
 By
@@ -46054,7 +45042,7 @@ Pv
 qz
 yr
 Vs
-LC
+fl
 ia
 ck
 aR
@@ -46147,7 +45135,7 @@ GP
 GP
 Ge
 pG
-PR
+Ef
 rW
 kE
 HJ
@@ -46192,7 +45180,7 @@ Ra
 QK
 Ek
 RY
-MJ
+if
 cQ
 Sy
 TU
@@ -46215,7 +45203,7 @@ OQ
 qz
 qz
 yr
-LG
+Vs
 Cr
 ia
 ck
@@ -46324,7 +45312,7 @@ rK
 rK
 rK
 kR
-OX
+RR
 kd
 Fr
 tP
@@ -46354,7 +45342,7 @@ Rd
 QK
 El
 kG
-MK
+if
 cQ
 Sy
 TU
@@ -46515,8 +45503,8 @@ RE
 Rg
 Td
 cG
-MR
-MK
+kG
+if
 cQ
 Sy
 TU
@@ -46540,7 +45528,7 @@ OQ
 LN
 dE
 LJ
-LC
+fl
 ia
 ck
 bX
@@ -46633,7 +45621,7 @@ sU
 sz
 si
 og
-PR
+Ef
 rW
 nA
 De
@@ -46648,7 +45636,7 @@ lj
 rK
 rK
 kP
-OW
+lm
 kd
 Fl
 tP
@@ -46677,7 +45665,7 @@ RE
 Ri
 iQ
 cG
-MR
+kG
 if
 cQ
 Sy
@@ -46688,7 +45676,7 @@ gt
 eQ
 ge
 fO
-Mk
+fK
 fC
 TU
 qz
@@ -46701,7 +45689,7 @@ OQ
 OQ
 LN
 bD
-LK
+LJ
 fl
 ia
 ck
@@ -46809,8 +45797,8 @@ mc
 rK
 rK
 rK
-OZ
-OW
+FJ
+lm
 kd
 Fr
 tP
@@ -46840,7 +45828,7 @@ Rm
 Sn
 bS
 dZ
-ML
+if
 Ou
 Sy
 TU
@@ -46863,7 +45851,7 @@ Au
 OQ
 LN
 NM
-LK
+LJ
 fl
 ia
 hA
@@ -46972,7 +45960,7 @@ rK
 lA
 rK
 FD
-OW
+lm
 kd
 Fl
 tP
@@ -47133,8 +46121,8 @@ mf
 rK
 lA
 rK
-Pc
-OY
+kP
+lm
 kd
 Fl
 tP
@@ -47281,7 +46269,7 @@ HE
 sF
 sk
 Us
-PU
+Ef
 rW
 rK
 rK
@@ -47295,7 +46283,7 @@ lx
 rK
 lA
 rK
-Pg
+fJ
 rF
 kd
 Fr
@@ -47605,7 +46593,7 @@ tg
 sH
 mk
 iP
-PJ
+Ef
 rW
 rK
 rK
@@ -47767,7 +46755,7 @@ sK
 sK
 mk
 Xw
-PJ
+Ef
 rW
 lA
 lA
@@ -48268,7 +47256,7 @@ lL
 lC
 lh
 bG
-OY
+lm
 kd
 Fr
 tP
@@ -48414,8 +47402,8 @@ qz
 OQ
 Qd
 et
-TI
-PY
+Tx
+nQ
 PI
 YQ
 cR
@@ -48425,7 +47413,7 @@ lv
 Bl
 lv
 Ai
-Pq
+pg
 cR
 uv
 kU
@@ -48747,10 +47735,10 @@ lv
 IH
 lv
 ru
-Py
-Pw
-Po
-Po
+lv
+IH
+lv
+lv
 GS
 lh
 Ae
@@ -49403,7 +48391,7 @@ Pv
 OQ
 OQ
 OQ
-Dc
+OQ
 Fu
 ER
 CR
