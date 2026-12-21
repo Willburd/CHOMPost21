@@ -201,7 +201,7 @@
 
 	if(!isnull(CC))
 		// transfer contents of prey to new body
-		QDEL_LIST_NULL(CC.vore_organs)
+		QDEL_LIST(CC.vore_organs)
 		CC.vore_organs = list()
 		for(var/obj/belly/PB as anything in foundprey.vore_organs)
 			PB.loc = CC
