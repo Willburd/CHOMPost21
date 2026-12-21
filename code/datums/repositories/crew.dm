@@ -50,7 +50,7 @@ GLOBAL_DATUM_INIT(crew_repository, /datum/repository/crew, new)
 			crewmemberData["assignment"] = "No Job"
 
 		if(sensor_level >= SUIT_SENSOR_BINARY)
-			crewmemberData["dead"] = C.stat == DEAD
+			crewmemberData["dead"] = C.stat == DEAD || (C.status_flags & FAKEDEATH) // Outpost 21 edit - Port, fakedeaths show up in crew monitor properly
 
 		if(sensor_level >= SUIT_SENSOR_VITAL)
 			crewmemberData["stat"] = C.stat
