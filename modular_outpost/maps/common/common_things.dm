@@ -30,6 +30,26 @@
 	icon_state = "fwindow"
 	maxhealth = 80
 
+//"Red" Armory Door
+/obj/machinery/door/airlock/multi_tile/metal/red
+	name = "Red Armory"
+	//color = ""
+
+/obj/machinery/door/airlock/multi_tile/metal/red/allowed(mob/user)
+	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW /*, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE*/))
+		return FALSE
+	. = ..(user)
+
+/obj/machinery/door/airlock/highsecurity/red
+	name = "Bridge Holdout Armory"
+	desc =  "Only to be opened on Code red or greater."
+	req_one_access = list(ACCESS_HEADS)
+
+/obj/machinery/door/airlock/highsecurity/red/allowed(mob/user)
+	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW /*, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE*/))
+		return FALSE
+	. = ..(user)
+
 //Taken from YW, why is this not in the dance pole's file itself? Redundant code, or just their mappers dumb? TODO: Fix.
 /obj/structure/dancepole/attackby(obj/item/O as obj, mob/user as mob)
 	if(O.is_wrench())
