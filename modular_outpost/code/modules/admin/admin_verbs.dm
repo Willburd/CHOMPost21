@@ -66,7 +66,8 @@ ADMIN_VERB(base_all_turfs, R_ADMIN, "All Turf To Base", "OH GOD NO.", ADMIN_CATE
 		T.ChangeTurf(nw)
 */
 
-ADMIN_VERB_AND_CONTEXT_MENU(creepyradiomessage, R_EVENT, "Creepy Radio Message", "Force a radio to state a message.", ADMIN_CATEGORY_EVENTS, obj/item/radio/R in world)
+ADMIN_VERB_AND_CONTEXT_MENU(creepyradiomessage, R_EVENT, "Creepy Radio Message", "Force a radio to state a message.", ADMIN_CATEGORY_EVENTS, /obj/item/radio)
+	VERB_ARG_TYPED(R, VERB_ARG_TYPE_OBJ, VERB_ARG_SOURCE_WORLD, /obj/item/radio)
 	var/mob/current = user.mob
 	if(!current)
 		return

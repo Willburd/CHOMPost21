@@ -412,7 +412,7 @@
 	//color = ""
 
 /obj/machinery/door/airlock/multi_tile/metal/red/allowed(mob/user)
-	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW /*, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE*/)) // Outpost 21 edit - Violet and Orange alert levels are same status as red.
+	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE))
 		return FALSE
 	. = ..(user)
 
@@ -422,6 +422,6 @@
 	req_one_access = list(ACCESS_HEADS)
 
 /obj/machinery/door/airlock/highsecurity/red/allowed(mob/user)
-	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW /*, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE*/)) // Outpost 21 edit - Violet and Orange alert levels are same status as red.
+	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE))
 		return FALSE
 	. = ..(user)
