@@ -550,10 +550,17 @@
 		if(istype(to_despawn, /mob/living/dominated_brain))
 			depart_announce = FALSE
 
-		if(IS_OUTPOST_MAINT_JOB(job)) // Outpost 21 edit - Don't announce stowaways
+		// Outpost 21 edit start - Don't announce stowaways
+		if(IS_OUTPOST_MAINT_JOB(job))
 			depart_announce = FALSE
+		// Outpost 21 edit end
 
-		if(src.quiet) // CHOMPEdit - No announcement.
+		// CHOMPAdd Start - No annoumcement
+		if(src.quiet)
+			depart_announce = FALSE
+		// CHOMPAdd End
+
+		if(to_despawn.absorbed)
 			depart_announce = FALSE
 
 		if(depart_announce)
