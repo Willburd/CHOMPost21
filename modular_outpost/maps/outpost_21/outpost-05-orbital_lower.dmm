@@ -5781,7 +5781,9 @@
 	},
 /obj/effect/floor_decal/industrial/warning/full,
 /obj/machinery/door/firedoor/glass,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/offworld/orbital/station/telecomms)
 "lB" = (
@@ -11751,7 +11753,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "wS" = (
@@ -11772,7 +11776,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "wT" = (

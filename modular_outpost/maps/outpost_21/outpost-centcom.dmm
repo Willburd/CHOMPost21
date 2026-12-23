@@ -4532,7 +4532,9 @@
 /obj/machinery/door/window/brigdoor/northleft{
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/centcom/security)
 "ajW" = (
@@ -4541,7 +4543,9 @@
 	req_access = null
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/centcom/security)
 "ajX" = (
@@ -50642,7 +50646,9 @@
 	pixel_y = -1
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/centcom/main_hall)
 "yaC" = (

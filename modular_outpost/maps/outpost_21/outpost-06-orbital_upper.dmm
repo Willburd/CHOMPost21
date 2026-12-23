@@ -2380,6 +2380,30 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
+"ex" = (
+/obj/machinery/door/window{
+	dir = 8
+	},
+/obj/structure/window/reinforced/holiday/vertical{
+	dir = 1
+	},
+/obj/structure/window/reinforced/holiday/vertical{
+	dir = 4
+	},
+/obj/structure/window/reinforced/holiday/vertical,
+/obj/structure/table/rack,
+/obj/item/suit_cooling_unit,
+/obj/item/tank/jetpack/carbondioxide,
+/obj/item/clothing/shoes/magboots,
+/obj/item/clothing/suit/space/void/mining,
+/obj/item/clothing/mask/breath,
+/obj/item/clothing/head/helmet/space/void/mining,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/orbital_gear_lockers)
 "ey" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -9011,7 +9035,9 @@
 /obj/structure/sign/christmas/lights,
 /obj/effect/mapping_helpers/airlock/access/any/command/ai_upload,
 /obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/tcoms,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/tcoms{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/telecomms)
 "qS" = (
@@ -10454,7 +10480,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/armory,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "to" = (
@@ -10473,7 +10501,9 @@
 	pixel_x = -3
 	},
 /obj/item/clothing/glasses/thermal,
-/obj/effect/mapping_helpers/airlock/access/any/security/armory,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "tp" = (
@@ -10486,7 +10516,9 @@
 	dir = 8;
 	pixel_x = -3
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/armory,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "tq" = (
@@ -10524,7 +10556,9 @@
 	dir = 8;
 	pixel_x = -3
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/armory,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "tt" = (
@@ -18288,8 +18322,12 @@
 	dir = 4;
 	health = 1e+006
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/power_distribution)
 "Hl" = (
@@ -18328,8 +18366,12 @@
 	dir = 4;
 	health = 1e+006
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/power_distribution)
 "Ho" = (
@@ -22918,8 +22960,12 @@
 /obj/item/clothing/suit/space/void/mining,
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/head/helmet/space/void/mining,
-/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
-/obj/effect/mapping_helpers/airlock/access/any/supply/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/orbital_gear_lockers)
 "RB" = (
@@ -45288,7 +45334,7 @@ To
 Tf
 SS
 RA
-RA
+ex
 RA
 Ra
 QK

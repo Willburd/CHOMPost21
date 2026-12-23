@@ -14865,7 +14865,9 @@
 	dir = 10
 	},
 /obj/effect/step_trigger/dephase_shadekin,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/mercenary)
 "Cv" = (
@@ -14888,7 +14890,9 @@
 	pixel_y = 3
 	},
 /obj/effect/step_trigger/dephase_shadekin,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/mercenary)
 "Cx" = (
@@ -14907,7 +14911,9 @@
 	dir = 6
 	},
 /obj/effect/step_trigger/dephase_shadekin,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/mercenary)
 "Cy" = (
