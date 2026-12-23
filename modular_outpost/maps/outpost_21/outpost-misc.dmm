@@ -6367,8 +6367,7 @@
 /area/shuttle/specialops_overmap)
 "ml" = (
 /obj/machinery/door/window/brigdoor/southleft{
-	req_access = null;
-	req_one_access = list(101,103)
+	req_access = null
 	},
 /obj/effect/floor_decal/borderfloorblack/corner{
 	dir = 8
@@ -6380,6 +6379,7 @@
 	},
 /obj/effect/floor_decal/industrial/loading/red,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec{
 	icon_state = "milspec_outerhull"
 	},
@@ -7381,7 +7381,6 @@
 /area/centcom/simulated/cent_cargo_sat)
 "oy" = (
 /obj/machinery/door/window/brigdoor/southleft{
-	req_one_access = list(101,103);
 	req_access = null
 	},
 /obj/item/radio/intercom{
@@ -7399,6 +7398,7 @@
 /obj/structure/bed/chair/bay/shuttle{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/specops/centcom)
 "oz" = (
@@ -11813,8 +11813,7 @@
 /area/wizard_station)
 "wy" = (
 /obj/machinery/door/window/brigdoor/northright{
-	req_access = null;
-	req_one_access = list(101,103)
+	req_access = null
 	},
 /obj/effect/floor_decal/borderfloorblack/corner{
 	dir = 4
@@ -11832,6 +11831,7 @@
 	dir = 1
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec{
 	icon_state = "milspec_outerhull"
 	},
@@ -14859,13 +14859,13 @@
 	},
 /obj/machinery/door/window/brigdoor/northleft{
 	req_access = null;
-	req_one_access = list(150);
 	pixel_y = 3
 	},
 /obj/effect/floor_decal/milspec/color/red/half{
 	dir = 10
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/mercenary)
 "Cv" = (
@@ -14885,10 +14885,10 @@
 	},
 /obj/machinery/door/window/brigdoor/northleft{
 	req_access = null;
-	req_one_access = list(150);
 	pixel_y = 3
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/mercenary)
 "Cx" = (
@@ -14901,13 +14901,13 @@
 	},
 /obj/machinery/door/window/brigdoor/northleft{
 	req_access = null;
-	req_one_access = list(150);
 	pixel_y = 3
 	},
 /obj/effect/floor_decal/milspec/color/red/half{
 	dir = 6
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/milspec,
 /area/shuttle/mercenary)
 "Cy" = (
