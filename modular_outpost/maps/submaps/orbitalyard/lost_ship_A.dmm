@@ -49,7 +49,7 @@
 	},
 /obj/machinery/door/airlock/hatch{
 	name = "Engine Operations";
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
@@ -57,6 +57,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "br" = (
@@ -232,7 +233,7 @@
 "he" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_command{
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
@@ -240,6 +241,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "hv" = (
@@ -280,8 +282,9 @@
 "it" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_command{
-	req_one_access = list(300)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "iy" = (
@@ -390,7 +393,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/hatch{
 	name = "Engine Operations";
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -398,6 +401,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "kC" = (
@@ -407,10 +411,11 @@
 "kK" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_medical{
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "lf" = (
@@ -716,11 +721,11 @@
 "up" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/freezer{
-	req_one_access = list(300);
 	name = "Hydroponics"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "va" = (
@@ -817,8 +822,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/hatch{
 	name = "Engine Operations";
-	req_one_access = list(300)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "yB" = (
@@ -944,10 +950,11 @@
 "AQ" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_mining{
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "AX" = (
@@ -1533,8 +1540,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/hatch{
 	name = "Engine Operations";
-	req_one_access = list(300)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "PP" = (
@@ -1856,8 +1864,9 @@
 	},
 /obj/machinery/door/airlock/hatch{
 	name = "Engine Operations";
-	req_one_access = list(300)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/structure_generic/lostshipa)
 "Yp" = (
