@@ -3,7 +3,10 @@
 /turf/template_noop,
 /area/mine/unexplored/muriki/cave/deepdark)
 "n" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)
 "o" = (
@@ -25,7 +28,10 @@
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)
 "z" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/effect/landmark/step_trap,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)

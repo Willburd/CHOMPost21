@@ -251,7 +251,9 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_alt_door";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
@@ -1402,7 +1404,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/structure/sign/christmas/wreath{

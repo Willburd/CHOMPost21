@@ -12,7 +12,10 @@
 /turf/simulated/floor/cult,
 /area/space)
 "g" = (
-/obj/machinery/door/airlock/hatch,
+/obj/machinery/door/airlock/hatch{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/wood,
 /area/space)
 "i" = (

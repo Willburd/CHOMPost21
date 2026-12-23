@@ -232,7 +232,10 @@
 /turf/simulated/floor/tiled/red,
 /area/submap/outpost21/asteroid_generic)
 "zL" = (
-/obj/machinery/door/airlock/external,
+/obj/machinery/door/airlock/external{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/atmospherics/pipe/simple/visible,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/asteroid_generic)

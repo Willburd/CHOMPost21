@@ -227,7 +227,10 @@
 /turf/simulated/floor/wood/broken,
 /area/mine/explored/muriki/cave/deepdark)
 "Ce" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/item/tape/engineering,
 /turf/simulated/floor/tiled/techfloor,
 /area/mine/explored/muriki/cave/deepdark)

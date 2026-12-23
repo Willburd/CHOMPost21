@@ -376,7 +376,10 @@
 /turf/simulated/floor,
 /area/submap/outpost21/structure_generic)
 "sk" = (
-/obj/machinery/door/airlock/maintenance/engi,
+/obj/machinery/door/airlock/maintenance/engi{
+	req_access = null;
+	req_one_access = null
+	},
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/airless,
 /area/submap/outpost21/structure_generic)
@@ -580,7 +583,10 @@
 /turf/simulated/floor/tiled/airless,
 /area/submap/outpost21/structure_generic)
 "At" = (
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/firedoor,
@@ -868,7 +874,10 @@
 /turf/simulated/floor/airless,
 /area/submap/outpost21/structure_generic)
 "JL" = (
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -1021,7 +1030,10 @@
 /turf/simulated/floor,
 /area/submap/outpost21/structure_generic)
 "PV" = (
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},

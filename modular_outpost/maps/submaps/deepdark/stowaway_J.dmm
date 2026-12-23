@@ -96,7 +96,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_command/polarized{
 	id_tag = "meet_window_tint";
-	name = "Heads Meeting Office"
+	name = "Heads Meeting Office";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4

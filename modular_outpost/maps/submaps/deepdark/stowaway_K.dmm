@@ -112,7 +112,9 @@
 /area/mine/explored/muriki/cave/deepdark)
 "fB" = (
 /obj/machinery/door/airlock{
-	name = "Pool Restroom"
+	name = "Pool Restroom";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor/tiled/steel_ridged,
@@ -147,7 +149,9 @@
 "gO" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass{
-	name = "Pool"
+	name = "Pool";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/mine/explored/muriki/cave/deepdark)
@@ -172,7 +176,10 @@
 /turf/simulated/floor/tiled/freezer,
 /area/mine/explored/muriki/cave/deepdark)
 "hU" = (
-/obj/machinery/door/airlock/maintenance/common,
+/obj/machinery/door/airlock/maintenance/common{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/mine/explored/muriki/cave/deepdark)
 "ih" = (
@@ -239,7 +246,9 @@
 /area/mine/explored/muriki/cave/deepdark)
 "ke" = (
 /obj/machinery/door/airlock{
-	name = "Sauna Unit 1"
+	name = "Sauna Unit 1";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/disposalpipe/segment,
@@ -372,7 +381,9 @@
 /area/mine/explored/muriki/cave/deepdark)
 "sg" = (
 /obj/machinery/door/airlock/glass{
-	name = "Pool"
+	name = "Pool";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/steel_grid,
@@ -474,7 +485,9 @@
 /area/template_noop)
 "xm" = (
 /obj/machinery/door/airlock{
-	name = "Sauna Unit 2"
+	name = "Sauna Unit 2";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/disposalpipe/segment,
@@ -512,7 +525,9 @@
 /area/mine/explored/muriki/cave/deepdark)
 "zR" = (
 /obj/machinery/door/airlock{
-	name = "Unisex Showers"
+	name = "Unisex Showers";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/tiled/steel_ridged,
@@ -535,7 +550,9 @@
 /area/mine/explored/muriki/cave/deepdark)
 "Az" = (
 /obj/machinery/door/airlock/maintenance/command{
-	name = "Command Maintenance Access"
+	name = "Command Maintenance Access";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)

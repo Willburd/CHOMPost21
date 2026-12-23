@@ -121,7 +121,10 @@
 /turf/simulated/floor/wood/turfpack/muriki,
 /area/space)
 "ap" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null
+	},
 /obj/structure/blade_trap/start_active,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/space)
@@ -160,7 +163,10 @@
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/space)
 "au" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/space)
 "av" = (

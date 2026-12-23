@@ -52,7 +52,9 @@
 "cs" = (
 /obj/effect/floor_decal/industrial/warning,
 /obj/machinery/door/airlock/glass_engineering{
-	name = "Engineering Hallway"
+	name = "Engineering Hallway";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/steel_grid,
@@ -185,7 +187,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_engineeringatmos{
 	name = "Engineering Locker Room";
-	req_one_access = list(10)
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/submap/outpost21/cave_red_A)
@@ -562,7 +565,9 @@
 "AS" = (
 /obj/machinery/door/airlock{
 	id_tag = "eng_lobby_latrine";
-	name = "Single Occupant Latrine"
+	name = "Single Occupant Latrine";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/steel_ridged,
@@ -849,7 +854,9 @@
 "Kg" = (
 /obj/effect/floor_decal/industrial/warning,
 /obj/machinery/door/airlock/glass_engineering{
-	name = "Engineering Hallway"
+	name = "Engineering Hallway";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/submap/outpost21/cave_red_A)
@@ -999,7 +1006,9 @@
 "Re" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/engineering{
-	name = "Engineering Latrine"
+	name = "Engineering Latrine";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/submap/outpost21/cave_red_A)

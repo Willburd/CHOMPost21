@@ -63,7 +63,9 @@
 	},
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
-	name = "Bar"
+	name = "Bar";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/submap/outpost21/cave_red_C)
@@ -623,7 +625,9 @@
 /area/submap/outpost21/cave_red_C)
 "Co" = (
 /obj/machinery/door/airlock/multi_tile/glass{
-	name = "Bar"
+	name = "Bar";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/multi_tile,
 /turf/simulated/floor/tiled/steel_grid,
@@ -692,7 +696,8 @@
 "GM" = (
 /obj/machinery/door/airlock{
 	name = "Bar Backroom";
-	req_access = list(25)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/lino,
@@ -787,7 +792,8 @@
 "Lk" = (
 /obj/machinery/door/airlock/glass{
 	name = "Kitchen";
-	req_access = list(28)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/tiled/old_cargo/white,
