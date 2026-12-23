@@ -4791,18 +4791,7 @@
 	pixel_y = -7
 	},
 /obj/structure/table/woodentable,
-/obj/item/pen/crayon/marker/rainbow,
-/obj/item/pen/blue,
-/obj/item/pen/crayon/blue{
-	pixel_x = 4
-	},
-/obj/item/pen/crayon/red{
-	pixel_y = 4;
-	pixel_x = -8
-	},
-/obj/item/clothing/head/collectable/paper{
-	pixel_y = 10
-	},
+/obj/machinery/librarycomp/checkin_out,
 /turf/simulated/floor/tiled/dark,
 /area/specialty/expie_clubhouse/archive)
 "aja" = (
@@ -6369,6 +6358,9 @@
 /obj/item/clothing/head/paper_crown,
 /obj/item/tape_roll,
 /obj/item/tape_roll,
+/obj/item/clothing/head/collectable/paper{
+	pixel_y = 10
+	},
 /turf/simulated/floor/tiled/dark,
 /area/specialty/expie_clubhouse/archive)
 "alM" = (
@@ -6386,6 +6378,15 @@
 	},
 /obj/item/paper_bin,
 /obj/structure/table/woodentable,
+/obj/item/pen/crayon/marker/rainbow,
+/obj/item/pen/blue,
+/obj/item/pen/crayon/blue{
+	pixel_x = 4
+	},
+/obj/item/pen/crayon/red{
+	pixel_y = 4;
+	pixel_x = -8
+	},
 /turf/simulated/floor/tiled/dark,
 /area/specialty/expie_clubhouse/archive)
 "alO" = (
