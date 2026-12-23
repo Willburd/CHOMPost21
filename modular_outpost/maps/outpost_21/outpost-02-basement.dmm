@@ -42085,7 +42085,9 @@
 /obj/item/mine/claymore,
 /obj/item/mine/claymore,
 /obj/item/mine/claymore,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/security/tankstore)
 "bDr" = (
@@ -42170,7 +42172,9 @@
 /obj/item/mine/frag,
 /obj/item/mine/frag,
 /obj/item/mine/frag,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/security/tankstore)
 "bDw" = (
@@ -54338,7 +54342,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "ccW" = (
@@ -70498,7 +70504,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cSE" = (
@@ -70524,7 +70532,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/xenobiology)
 "cSF" = (
@@ -70586,7 +70596,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/xenobiology)
 "cSJ" = (
@@ -70610,7 +70622,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cSK" = (
@@ -70933,7 +70947,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cTk" = (
@@ -70976,7 +70992,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cTm" = (
@@ -71269,7 +71287,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cTJ" = (

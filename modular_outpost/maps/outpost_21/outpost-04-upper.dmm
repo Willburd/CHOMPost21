@@ -2209,7 +2209,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/uav_bay)
 "aeA" = (
@@ -2246,7 +2248,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/uav_bay)
 "aeC" = (
@@ -4724,7 +4728,9 @@
 	name = "Range Access"
 	},
 /obj/structure/sign/christmas/lights,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "akA" = (
@@ -11857,7 +11863,9 @@
 /obj/machinery/ai_status_display{
 	pixel_y = -32
 	},
-/obj/effect/mapping_helpers/airlock/access/any/command/captain,
+/obj/effect/mapping_helpers/airlock/access/any/command/captain{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/captain)
 "axx" = (
@@ -12206,7 +12214,9 @@
 	pixel_x = 6;
 	pixel_y = -14
 	},
-/obj/effect/mapping_helpers/airlock/access/any/command/captain,
+/obj/effect/mapping_helpers/airlock/access/any/command/captain{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/carpet/sblucarpet,
 /area/crew_quarters/captain)
 "axS" = (
@@ -13551,7 +13561,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "aGp" = (
@@ -13648,7 +13660,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/uav_bay)
 "aKl" = (
@@ -14176,7 +14190,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "baK" = (
@@ -14372,7 +14388,9 @@
 /obj/machinery/door/window/brigdoor/southleft{
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/heads/cmo)
 "beG" = (
@@ -14755,7 +14773,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "bqq" = (
@@ -14900,7 +14920,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "bvi" = (
@@ -16817,7 +16839,9 @@
 	dir = 1;
 	name = "Range Access"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "cmJ" = (
@@ -17615,7 +17639,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "cGv" = (
@@ -17985,7 +18011,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "cTJ" = (
@@ -20946,7 +20974,9 @@
 /obj/machinery/door/window/westright{
 	name = "Range Access"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "etX" = (
@@ -23590,7 +23620,9 @@
 	pixel_x = -25;
 	pixel_y = 11
 	},
-/obj/effect/mapping_helpers/airlock/access/any/command/captain,
+/obj/effect/mapping_helpers/airlock/access/any/command/captain{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/captain)
 "fRy" = (
@@ -25734,7 +25766,9 @@
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/shoes/magboots,
 /obj/item/clothing/shoes/magboots,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "hem" = (
@@ -35342,7 +35376,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "mkk" = (
@@ -35643,7 +35679,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "mqN" = (
@@ -36059,7 +36097,9 @@
 /obj/item/clothing/accessory/holster/waist,
 /obj/item/reagent_containers/hypospray/vial,
 /obj/item/perfect_tele/station_only,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/heads/cmo)
 "mDb" = (
@@ -37651,7 +37691,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/secpi)
 "ntV" = (
@@ -38019,7 +38061,9 @@
 /obj/machinery/status_display{
 	pixel_y = -32
 	},
-/obj/effect/mapping_helpers/airlock/access/any/command/captain,
+/obj/effect/mapping_helpers/airlock/access/any/command/captain{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/captain)
 "nDY" = (
@@ -42135,7 +42179,9 @@
 	dir = 4
 	},
 /obj/structure/sign/christmas/lights,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/secpi)
 "pLP" = (
@@ -42999,7 +43045,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "qlS" = (
@@ -43070,7 +43118,9 @@
 	name = "Medical voidsuits";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/expl)
 "qoX" = (
@@ -45295,7 +45345,9 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/expl)
 "rwT" = (
@@ -48686,7 +48738,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "tlA" = (
@@ -51332,7 +51386,9 @@
 /obj/structure/cable/green{
 	icon_state = "0-4"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "uCf" = (
@@ -57631,7 +57687,9 @@
 	dir = 8
 	},
 /obj/structure/sign/christmas/lights,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "xTy" = (
