@@ -3908,9 +3908,7 @@
 	dir = 6
 	},
 /obj/machinery/door/window/eastright{
-	name = "Conveyor Access";
-	req_access = list(5);
-	req_one_access = list(5,52)
+	name = "Conveyor Access"
 	},
 /obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/dark,
@@ -8989,9 +8987,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/table/glass,
 /obj/machinery/door/window/southright{
-	name = "Medical Reception";
-	req_access = list(5)
+	name = "Medical Reception"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/techfloor{
 	oxygen = 0;
 	phoron = 21.8366
@@ -9647,6 +9645,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/old_cargo/white{
 	oxygen = 0;
 	phoron = 21.8366
@@ -10131,10 +10130,10 @@
 /obj/structure/table/glass,
 /obj/machinery/door/window/southright{
 	dir = 8;
-	name = "Medical Reception";
-	req_access = list(5)
+	name = "Medical Reception"
 	},
 /obj/item/sleevemate,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/white{
 	oxygen = 0;
 	phoron = 21.8366
@@ -10741,8 +10740,7 @@
 "atC" = (
 /obj/structure/table/glass,
 /obj/machinery/door/window/southright{
-	name = "Medical Reception";
-	req_access = list(5)
+	name = "Medical Reception"
 	},
 /obj/item/sticky_pad/random{
 	pixel_x = 6;
@@ -10750,6 +10748,7 @@
 	},
 /obj/item/reagent_containers/spray/cleaner,
 /obj/item/reagent_containers/spray/cleaner,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/white{
 	oxygen = 0;
 	phoron = 21.8366
@@ -42060,7 +42059,8 @@
 	req_access = list(1)
 	},
 /obj/machinery/door/window/brigdoor/southleft{
-	name = "Directional Mines"
+	name = "Directional Mines";
+	req_access = null
 	},
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 4
@@ -42085,6 +42085,7 @@
 /obj/item/mine/claymore,
 /obj/item/mine/claymore,
 /obj/item/mine/claymore,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/security/tankstore)
 "bDr" = (
@@ -42143,7 +42144,8 @@
 	},
 /obj/effect/floor_decal/milspec/box,
 /obj/machinery/door/window/brigdoor/southleft{
-	name = "Heavy Weapons"
+	name = "Heavy Weapons";
+	req_access = null
 	},
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 8
@@ -42168,6 +42170,7 @@
 /obj/item/mine/frag,
 /obj/item/mine/frag,
 /obj/item/mine/frag,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/security/tankstore)
 "bDw" = (
@@ -50391,12 +50394,13 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/window/brigdoor/eastleft{
-	req_one_access = list(10,24);
 	req_access = null
 	},
 /obj/effect/floor_decal/industrial/stand_clear/yellow{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/engineering/coreproctunnel)
 "bUw" = (
@@ -54317,7 +54321,7 @@
 /obj/machinery/door/window/brigdoor/westright{
 	dir = 4;
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -54334,6 +54338,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "ccW" = (
@@ -70476,7 +70481,7 @@
 "cSD" = (
 /obj/machinery/door/window/brigdoor/westright{
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -70493,6 +70498,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cSE" = (
@@ -70508,7 +70514,7 @@
 /obj/machinery/door/window/brigdoor/westright{
 	dir = 4;
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/machinery/meter,
 /obj/machinery/atmospherics/pipe/cap/hidden{
@@ -70518,6 +70524,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled,
 /area/rnd/xenobiology)
 "cSF" = (
@@ -70560,7 +70567,7 @@
 /obj/machinery/door/window/brigdoor/eastleft{
 	dir = 8;
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
@@ -70579,13 +70586,14 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled,
 /area/rnd/xenobiology)
 "cSJ" = (
 /obj/machinery/door/window/brigdoor/westright{
 	dir = 4;
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -70602,6 +70610,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cSK" = (
@@ -70907,7 +70916,7 @@
 "cTj" = (
 /obj/machinery/door/window/brigdoor/westright{
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -70924,6 +70933,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cTk" = (
@@ -70949,7 +70959,7 @@
 /obj/machinery/door/window/brigdoor/westright{
 	dir = 4;
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -70966,6 +70976,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cTm" = (
@@ -71241,7 +71252,7 @@
 "cTI" = (
 /obj/machinery/door/window/brigdoor/westright{
 	name = "Containment Pen";
-	req_access = list(55)
+	req_access = null
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -71258,6 +71269,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/rnd/xenobiology)
 "cTJ" = (
