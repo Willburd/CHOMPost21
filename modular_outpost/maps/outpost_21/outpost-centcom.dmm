@@ -3090,7 +3090,9 @@
 	dir = 8;
 	base_state = "left"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/centcom/medical)
 "agS" = (
@@ -4864,9 +4866,13 @@
 /obj/structure/table/reinforced,
 /obj/item/bluespace_harpoon,
 /obj/machinery/door/window/brigdoor/eastleft{
-	name = "Jail Retrieval Device"
+	name = "Jail Retrieval Device";
+	req_access = null
 	},
 /obj/structure/window/reinforced,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor/steel{
 	icon_state = "milspec"
 	},
@@ -33170,7 +33176,9 @@
 	name = "Research Center Front Desk";
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/centcom)
 "nMs" = (
@@ -45474,7 +45482,9 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/centcom/medical)
 "vgP" = (

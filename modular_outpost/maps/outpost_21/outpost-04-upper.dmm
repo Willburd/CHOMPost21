@@ -6326,7 +6326,9 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/corner/purple,
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobotany,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobotany{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/hydro,
 /area/rnd/xenobiology/xenoflora)
 "anS" = (
@@ -6432,7 +6434,9 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobotany,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobotany{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/hydro,
 /area/rnd/xenobiology/xenoflora)
 "aob" = (
@@ -18110,7 +18114,9 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/service/library,
+/obj/effect/mapping_helpers/airlock/access/any/service/library{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/wood,
 /area/library)
 "cVt" = (
@@ -33957,7 +33963,9 @@
 	req_access = null;
 	pixel_x = -7
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/medical/evastore)
 "ltk" = (
@@ -39825,8 +39833,7 @@
 /area/muriki/rooftop/security)
 "oCF" = (
 /obj/machinery/door/airlock/glass{
-	name = "Animal Pen";
-	req_access = newlist()
+	name = "Animal Pen"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -43857,7 +43864,9 @@
 	dir = 9
 	},
 /obj/structure/disposalpipe/segment,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/medical/evastore)
 "qIg" = (
@@ -54378,8 +54387,7 @@
 /area/shuttle/security)
 "wcR" = (
 /obj/machinery/door/airlock/glass{
-	name = "Animal Pen";
-	req_access = newlist()
+	name = "Animal Pen"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/effect/mapping_helpers/airlock/access/any/service/hydroponics,

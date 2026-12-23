@@ -2380,30 +2380,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/engine_core_port)
-"ex" = (
-/obj/machinery/door/window{
-	dir = 8
-	},
-/obj/structure/window/reinforced/holiday/vertical{
-	dir = 1
-	},
-/obj/structure/window/reinforced/holiday/vertical{
-	dir = 4
-	},
-/obj/structure/window/reinforced/holiday/vertical,
-/obj/structure/table/rack,
-/obj/item/suit_cooling_unit,
-/obj/item/tank/jetpack/carbondioxide,
-/obj/item/clothing/shoes/magboots,
-/obj/item/clothing/suit/space/void/mining,
-/obj/item/clothing/mask/breath,
-/obj/item/clothing/head/helmet/space/void/mining,
-/obj/effect/mapping_helpers/airlock/access/any/supply/mining{
-	apply_to_windoors = 1
-	},
-/obj/effect/mapping_helpers/airlock/access/any/supply/general,
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/orbital_gear_lockers)
 "ey" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 6
@@ -9033,8 +9009,12 @@
 	dir = 4
 	},
 /obj/structure/sign/christmas/lights,
-/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
+/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/tcoms{
 	apply_to_windoors = 1
 	},
@@ -9096,9 +9076,15 @@
 	opacity = 1;
 	pixel_x = -7
 	},
-/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/tcoms,
+/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/tcoms{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techmaint,
 /area/ai_server_room)
 "qW" = (
@@ -10279,8 +10265,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/highsecurity{
 	name = "Restock Armory";
-	req_access = list(1);
-	req_one_access = list(1,3,19)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -45334,7 +45319,7 @@ To
 Tf
 SS
 RA
-ex
+RA
 RA
 Ra
 QK

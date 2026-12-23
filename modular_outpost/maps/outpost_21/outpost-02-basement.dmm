@@ -8989,7 +8989,9 @@
 /obj/machinery/door/window/southright{
 	name = "Medical Reception"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor{
 	oxygen = 0;
 	phoron = 21.8366
@@ -9645,7 +9647,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/old_cargo/white{
 	oxygen = 0;
 	phoron = 21.8366
@@ -10133,7 +10137,9 @@
 	name = "Medical Reception"
 	},
 /obj/item/sleevemate,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white{
 	oxygen = 0;
 	phoron = 21.8366
@@ -10748,7 +10754,9 @@
 	},
 /obj/item/reagent_containers/spray/cleaner,
 /obj/item/reagent_containers/spray/cleaner,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white{
 	oxygen = 0;
 	phoron = 21.8366
@@ -50403,8 +50411,12 @@
 /obj/effect/floor_decal/industrial/stand_clear/yellow{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/engineering/coreproctunnel)
 "bUw" = (
@@ -64842,9 +64854,7 @@
 /obj/machinery/door/airlock/glass_centcom{
 	security_level = 4;
 	secured_wires = 1;
-	name = "Garage - Auxillary Access";
-	req_one_access = list(3,20,53,58);
-	req_access = list(1)
+	name = "Garage - Auxillary Access"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,

@@ -2942,8 +2942,12 @@
 /obj/machinery/door/window/brigdoor/southleft{
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
-/obj/effect/mapping_helpers/airlock/access/any/supply/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced/turfpack/muriki,
 /area/shuttle/trawler)
 "adJ" = (
@@ -22200,7 +22204,9 @@
 	name = "Vending Access";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "aVN" = (
@@ -29664,39 +29670,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/aft)
-"bjm" = (
-/obj/structure/table/rack,
-/obj/structure/window/reinforced/holiday/vertical{
-	dir = 8
-	},
-/obj/machinery/door/window{
-	dir = 1
-	},
-/obj/structure/window/reinforced/holiday/vertical{
-	dir = 4
-	},
-/obj/item/clothing/shoes/magboots,
-/obj/item/gps/mining,
-/obj/item/tank/jetpack/carbondioxide,
-/obj/item/clothing/suit/space/void/mining,
-/obj/item/clothing/mask/breath,
-/obj/item/clothing/head/helmet/space/void/mining,
-/obj/effect/floor_decal/corner/brown{
-	dir = 10
-	},
-/obj/item/gps/mining,
-/obj/item/storage/pouch/flares/full_glow,
-/obj/item/suit_cooling_unit,
-/obj/structure/sign/christmas/lights,
-/obj/structure/sign/christmas/lights{
-	dir = 8
-	},
-/obj/effect/mapping_helpers/airlock/access/any/supply/mining{
-	apply_to_windoors = 1
-	},
-/obj/effect/mapping_helpers/airlock/access/any/supply/general,
-/turf/simulated/floor/tiled,
-/area/quartermaster/mining)
 "bjr" = (
 /obj/structure/disposalpipe/segment{
 	dir = 2;
@@ -32776,7 +32749,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/armory,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/command/general{
 	apply_to_windoors = 1
 	},
@@ -39462,7 +39437,9 @@
 /obj/item/perfect_tele/station_only{
 	pixel_x = -5
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/hos,
+/obj/effect/mapping_helpers/airlock/access/any/security/hos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/crew_quarters/heads/hos)
 "eEC" = (
@@ -41603,9 +41580,7 @@
 /obj/machinery/door/airlock/glass_centcom{
 	security_level = 4;
 	secured_wires = 1;
-	name = "Red Armory - Warden Access";
-	req_one_access = list(3,20,53,58);
-	req_access = list(1)
+	name = "Red Armory - Warden Access"
 	},
 /obj/effect/mapping_helpers/airlock/access/any/security/armory,
 /obj/effect/mapping_helpers/airlock/access/any/command/captain,
@@ -41674,7 +41649,6 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/maintenance/cargo{
-	req_access = newlist();
 	req_one_access = null
 	},
 /obj/structure/cable/green{
@@ -42453,7 +42427,9 @@
 	pixel_y = -6
 	},
 /obj/structure/sign/christmas/lights,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/command/general{
 	apply_to_windoors = 1
 	},
@@ -54469,7 +54445,9 @@
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/tactical)
 "jxW" = (
@@ -60213,7 +60191,9 @@
 	req_access = null;
 	name = "HoS Special Equipment"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/hos,
+/obj/effect/mapping_helpers/airlock/access/any/security/hos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/crew_quarters/heads/hos)
 "lsL" = (
@@ -95394,8 +95374,7 @@
 	},
 /obj/item/tank/jetpack/carbondioxide,
 /obj/machinery/door/window/southleft{
-	name = "Jetpack Storage";
-	req_access = newlist()
+	name = "Jetpack Storage"
 	},
 /obj/effect/floor_decal/corner/orange{
 	dir = 5
@@ -107042,7 +107021,7 @@ avz
 aUZ
 hpI
 wCM
-bjm
+tVm
 ath
 hws
 boN
