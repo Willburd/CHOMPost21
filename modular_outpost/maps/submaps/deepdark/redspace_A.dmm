@@ -1015,9 +1015,7 @@
 "RD" = (
 /obj/machinery/door/window/westleft{
 	dir = 4;
-	name = "Engineering Reception Desk";
-	req_access = list(10);
-	req_one_access = newlist()
+	name = "Engineering Reception Desk"
 	},
 /obj/machinery/door/blast/gate/open{
 	dir = 4;

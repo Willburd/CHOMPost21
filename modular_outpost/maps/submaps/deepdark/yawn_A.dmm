@@ -120,8 +120,7 @@
 "gf" = (
 /obj/machinery/door/window/southleft{
 	dir = 4;
-	name = "Bar";
-	req_access = list(25)
+	name = "Bar"
 	},
 /turf/simulated/floor/lino,
 /area/submap/outpost21/yawn_A)
@@ -338,9 +337,7 @@
 	layer = 3.1;
 	name = "Kitchen Shutters"
 	},
-/obj/machinery/door/window/westright{
-	req_access = list(28)
-	},
+/obj/machinery/door/window/westright,
 /turf/simulated/floor/tiled/white,
 /area/submap/outpost21/yawn_A)
 "rl" = (

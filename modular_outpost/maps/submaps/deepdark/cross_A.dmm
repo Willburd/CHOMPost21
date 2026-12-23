@@ -5,6 +5,10 @@
 	},
 /turf/simulated/floor,
 /area/submap/outpost21/cross_A)
+"ab" = (
+/obj/effect,
+/turf/simulated/wall,
+/area/submap/outpost21/cross_A)
 "aj" = (
 /obj/effect/landmark{
 	name = "badbody"
@@ -274,9 +278,7 @@
 	dir = 4
 	},
 /obj/machinery/door/window/westright{
-	name = "EVA Suit Storage";
-	req_access = newlist();
-	req_one_access = list(5,18)
+	name = "EVA Suit Storage"
 	},
 /turf/simulated/floor/tiled/dark,
 /area/submap/outpost21/cross_A)
@@ -312,8 +314,7 @@
 	base_state = "left";
 	dir = 8;
 	icon_state = "left";
-	name = "Medical Reception";
-	req_access = list(5)
+	name = "Medical Reception"
 	},
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 9
@@ -487,8 +488,7 @@
 	},
 /obj/structure/table/rack,
 /obj/machinery/door/window/westleft{
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/head/helmet/space/void/medical,
@@ -800,8 +800,7 @@
 	},
 /obj/structure/table/rack,
 /obj/machinery/door/window/westright{
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/machinery/light{
 	dir = 4;
@@ -1150,8 +1149,7 @@
 "Xf" = (
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/southright{
-	name = "Chemistry Desk";
-	req_access = list(33)
+	name = "Chemistry Desk"
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/northright{
@@ -1336,7 +1334,7 @@ Ax
 eI
 dw
 eI
-Ax
+ab
 Ax
 Jc
 Jc
