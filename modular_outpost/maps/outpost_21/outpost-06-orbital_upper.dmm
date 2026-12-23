@@ -8995,12 +8995,7 @@
 "qR" = (
 /obj/machinery/door/window/westleft{
 	name = "Telecoms";
-	opacity = 1;
-	req_one_access = list(16,30,52,56)
-	},
-/obj/machinery/door/window/eastleft{
-	name = "Telecoms";
-	req_one_access = list(16,30,52,56)
+	opacity = 1
 	},
 /obj/effect/floor_decal/industrial/warning/full,
 /obj/machinery/door/firedoor/glass,
@@ -9014,6 +9009,9 @@
 	dir = 4
 	},
 /obj/structure/sign/christmas/lights,
+/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/tcoms,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/telecomms)
 "qS" = (
@@ -9067,6 +9065,14 @@
 	name = "SERVER ROOM";
 	pixel_y = 32
 	},
+/obj/machinery/door/window/westleft{
+	name = "Telecoms";
+	opacity = 1;
+	pixel_x = -7
+	},
+/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/tcoms,
 /turf/simulated/floor/tiled/techmaint,
 /area/ai_server_room)
 "qW" = (
@@ -10436,7 +10442,8 @@
 	pixel_y = 30
 	},
 /obj/machinery/door/window/brigdoor/eastright{
-	dir = 2
+	dir = 2;
+	req_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "2-8"
@@ -10447,6 +10454,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/armory,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "to" = (
@@ -10457,24 +10465,28 @@
 	pixel_y = 25
 	},
 /obj/machinery/door/window/brigdoor/eastright{
-	dir = 2
+	dir = 2;
+	req_access = null
 	},
 /obj/structure/window/reinforced{
 	dir = 8;
 	pixel_x = -3
 	},
 /obj/item/clothing/glasses/thermal,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "tp" = (
 /obj/structure/table/rack/shelf/steel,
 /obj/machinery/door/window/brigdoor/eastright{
-	dir = 2
+	dir = 2;
+	req_access = null
 	},
 /obj/structure/window/reinforced{
 	dir = 8;
 	pixel_x = -3
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/armory,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "tq" = (
@@ -10505,12 +10517,14 @@
 	},
 /obj/structure/table/rack/shelf/steel,
 /obj/machinery/door/window/brigdoor/eastright{
-	dir = 2
+	dir = 2;
+	req_access = null
 	},
 /obj/structure/window/reinforced{
 	dir = 8;
 	pixel_x = -3
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/armory,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/security/armory)
 "tt" = (
@@ -18268,13 +18282,14 @@
 	health = 1e+006
 	},
 /obj/machinery/door/window/westright{
-	name = "Hazmat Storage";
-	req_one_access = list(11,24)
+	name = "Hazmat Storage"
 	},
 /obj/structure/window/reinforced{
 	dir = 4;
 	health = 1e+006
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/power_distribution)
 "Hl" = (
@@ -18307,13 +18322,14 @@
 	dir = 1
 	},
 /obj/machinery/door/window/westleft{
-	req_one_access = list(11,24);
 	name = "Hazmat Storage"
 	},
 /obj/structure/window/reinforced{
 	dir = 4;
 	health = 1e+006
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/power_distribution)
 "Ho" = (
@@ -22886,8 +22902,7 @@
 /area/offworld/orbital/station/orbital_gear_lockers)
 "RA" = (
 /obj/machinery/door/window{
-	dir = 8;
-	req_one_access = list(31,48)
+	dir = 8
 	},
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 1
@@ -22903,6 +22918,8 @@
 /obj/item/clothing/suit/space/void/mining,
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/head/helmet/space/void/mining,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/orbital_gear_lockers)
 "RB" = (

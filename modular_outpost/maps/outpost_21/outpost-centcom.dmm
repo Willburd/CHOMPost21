@@ -3088,9 +3088,9 @@
 	name = "Medical Reception";
 	icon_state = "left";
 	dir = 8;
-	req_access = list(5);
 	base_state = "left"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/white,
 /area/centcom/medical)
 "agS" = (
@@ -4402,6 +4402,10 @@
 "ajJ" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/structure/sign/christmas/lights,
+/obj/machinery/door/window/brigdoor/northleft{
+	req_access = null;
+	pixel_y = 7
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/centcom/main_hall)
 "ajK" = (
@@ -4426,6 +4430,10 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/machinery/door/window/brigdoor/northright{
+	req_access = null;
+	pixel_y = 7
+	},
 /turf/unsimulated/floor/steel,
 /area/centcom/main_hall)
 "ajM" = (
@@ -4521,19 +4529,19 @@
 /area/centcom/security)
 "ajV" = (
 /obj/structure/table/reinforced,
-/obj/machinery/door/window/brigdoor/southleft{
+/obj/machinery/door/window/brigdoor/northleft{
 	req_access = null
 	},
-/obj/machinery/door/window/brigdoor/northleft,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/centcom/security)
 "ajW" = (
 /obj/structure/table/reinforced,
-/obj/machinery/door/window/brigdoor/southright{
+/obj/machinery/door/window/brigdoor/northright{
 	req_access = null
 	},
-/obj/machinery/door/window/brigdoor/northright,
 /obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/centcom/security)
 "ajX" = (
@@ -14238,8 +14246,7 @@
 	dir = 4
 	},
 /obj/machinery/door/window/northright{
-	name = "Engineering Hardsuits";
-	req_access = list(11)
+	name = "Engineering Hardsuits"
 	},
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
@@ -15626,8 +15633,7 @@
 "dUB" = (
 /obj/machinery/door/window/westright{
 	name = "Janitoral Desk";
-	dir = 2;
-	req_access = list(26)
+	dir = 2
 	},
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/eastleft{
@@ -16349,7 +16355,7 @@
 /obj/machinery/door/window/brigdoor/southleft{
 	name = "Cell 3";
 	id = "drunktank";
-	req_access = list(2)
+	req_access = null
 	},
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/tiled/milspec,
@@ -25240,8 +25246,7 @@
 	dir = 8
 	},
 /obj/machinery/door/window/southleft{
-	name = "Sample Containment";
-	req_one_access = list(39)
+	name = "Sample Containment"
 	},
 /turf/simulated/floor/tiled/white,
 /area/specialty/redspace)
@@ -31328,7 +31333,7 @@
 	health = 1e+06
 	},
 /obj/machinery/door/window/brigdoor/westright{
-	req_access = list(30)
+	req_access = null
 	},
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 5
@@ -33159,9 +33164,9 @@
 "nMo" = (
 /obj/machinery/door/window/northright{
 	name = "Research Center Front Desk";
-	dir = 8;
-	req_access = list(7)
+	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/research,
 /turf/simulated/floor/tiled/techfloor,
 /area/centcom)
 "nMs" = (
@@ -34038,13 +34043,6 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/specialty/redspace)
-"omT" = (
-/obj/machinery/door/window/westright{
-	name = "Range Access";
-	req_access = list(63)
-	},
-/turf/simulated/floor/tiled/steel_grid,
 /area/specialty/redspace)
 "ona" = (
 /obj/structure/closet/crate,
@@ -42445,7 +42443,7 @@
 /obj/machinery/door/window/brigdoor/eastright{
 	name = "Head of Personnel's Desk";
 	dir = 2;
-	req_access = list(57)
+	req_access = null
 	},
 /obj/structure/table/reinforced,
 /turf/simulated/floor/tiled/steel_grid,
@@ -42944,8 +42942,7 @@
 "tzx" = (
 /obj/machinery/door/window/westright{
 	name = "Janitoral Desk";
-	dir = 1;
-	req_access = list(26)
+	dir = 1
 	},
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/eastleft{
@@ -45468,12 +45465,12 @@
 	name = "Medical Reception";
 	icon_state = "left";
 	dir = 1;
-	req_access = list(5);
 	base_state = "left"
 	},
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/white,
 /area/centcom/medical)
 "vgP" = (
@@ -50624,8 +50621,7 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/brigdoor{
 	dir = 2;
-	req_access = list(63);
-	req_one_access = newlist()
+	req_access = null
 	},
 /obj/machinery/button/remote/admin_only{
 	name = "Emergency Central Lockdown";
@@ -50646,6 +50642,7 @@
 	pixel_y = -1
 	},
 /obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/centcom/main_hall)
 "yaC" = (
@@ -95346,7 +95343,7 @@ epa
 epa
 cst
 hec
-omT
+aqi
 gWy
 aqi
 hns

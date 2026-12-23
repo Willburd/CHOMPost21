@@ -5781,6 +5781,7 @@
 	},
 /obj/effect/floor_decal/industrial/warning/full,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
 /turf/simulated/floor/tiled/steel_grid,
 /area/offworld/orbital/station/telecomms)
 "lB" = (
@@ -11745,12 +11746,12 @@
 	dir = 8
 	},
 /obj/machinery/door/window/southleft{
-	name = "Hazmat Storage";
-	req_one_access = list(11,24)
+	name = "Hazmat Storage"
 	},
 /obj/structure/window/reinforced{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "wS" = (
@@ -11766,12 +11767,12 @@
 	dir = 4
 	},
 /obj/machinery/door/window/southright{
-	name = "Hazmat Storage";
-	req_one_access = list(11,24)
+	name = "Hazmat Storage"
 	},
 /obj/structure/window/reinforced{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "wT" = (
@@ -14317,6 +14318,7 @@
 	req_access = list(8);
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/bomb_test_range)
 "Bl" = (
@@ -18420,8 +18422,7 @@
 /area/offworld/orbital/xenoarcheology)
 "Ip" = (
 /obj/machinery/door/window{
-	dir = 8;
-	req_one_access = list(31,48)
+	dir = 8
 	},
 /obj/machinery/conveyor{
 	dir = 8;

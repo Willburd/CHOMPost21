@@ -2195,9 +2195,7 @@
 /area/security/uav_bay)
 "aez" = (
 /obj/structure/table/rack,
-/obj/machinery/door/window/southright{
-	req_one_access = list(1)
-	},
+/obj/machinery/door/window/southright,
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 4
 	},
@@ -2211,6 +2209,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/uav_bay)
 "aeA" = (
@@ -2233,9 +2232,7 @@
 /area/security/uav_bay)
 "aeB" = (
 /obj/structure/table/rack,
-/obj/machinery/door/window/southright{
-	req_one_access = list(1)
-	},
+/obj/machinery/door/window/southright,
 /obj/item/cartridge/uav_control,
 /obj/item/cartridge/uav_control,
 /obj/item/cartridge/uav_control,
@@ -2249,6 +2246,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/uav_bay)
 "aeC" = (
@@ -4723,10 +4721,10 @@
 /area/hydroponics/publicgarden)
 "akz" = (
 /obj/machinery/door/window/westright{
-	name = "Range Access";
-	req_access = list(63)
+	name = "Range Access"
 	},
 /obj/structure/sign/christmas/lights,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "akA" = (
@@ -6312,7 +6310,6 @@
 /area/rnd/xenobiology/xenoflora)
 "anR" = (
 /obj/machinery/door/window/eastright{
-	req_one_access = list(28,35,47,52,77);
 	name = "Xenoflora Containment"
 	},
 /obj/effect/floor_decal/corner/lime,
@@ -6323,6 +6320,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/corner/purple,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobotany,
 /turf/simulated/floor/tiled/hydro,
 /area/rnd/xenobiology/xenoflora)
 "anS" = (
@@ -6420,7 +6418,6 @@
 /area/rnd/xenobiology/xenoflora)
 "aoa" = (
 /obj/machinery/door/window/eastleft{
-	req_one_access = list(28,35,47,52,77);
 	name = "Xenoflora Containment"
 	},
 /obj/effect/floor_decal/corner/lime{
@@ -6429,6 +6426,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobotany,
 /turf/simulated/floor/tiled/hydro,
 /area/rnd/xenobiology/xenoflora)
 "aob" = (
@@ -11847,7 +11845,7 @@
 	},
 /obj/machinery/door/window/brigdoor/northright{
 	name = "Ceremonial Rifle";
-	req_access = list(20)
+	req_access = null
 	},
 /obj/structure/table/rack,
 /obj/item/ammo_magazine/ammo_box/b762/surplus/blank,
@@ -11859,6 +11857,7 @@
 /obj/machinery/ai_status_display{
 	pixel_y = -32
 	},
+/obj/effect/mapping_helpers/airlock/access/any/command/captain,
 /turf/simulated/floor/wood,
 /area/crew_quarters/captain)
 "axx" = (
@@ -12200,7 +12199,6 @@
 "axR" = (
 /obj/structure/table/wooden_reinforced,
 /obj/machinery/door/window/brigdoor/westleft{
-	req_one_access = list(20);
 	req_access = null;
 	name = "Captain's Desk"
 	},
@@ -12208,6 +12206,7 @@
 	pixel_x = 6;
 	pixel_y = -14
 	},
+/obj/effect/mapping_helpers/airlock/access/any/command/captain,
 /turf/simulated/floor/carpet/sblucarpet,
 /area/crew_quarters/captain)
 "axS" = (
@@ -13538,9 +13537,7 @@
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 4
 	},
-/obj/machinery/door/window/southright{
-	req_one_access = list(1)
-	},
+/obj/machinery/door/window/southright,
 /obj/item/clothing/mask/gas/clear,
 /obj/item/clothing/mask/gas/clear,
 /obj/item/tank/emergency/oxygen/engi,
@@ -13554,6 +13551,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "aGp" = (
@@ -13635,9 +13633,7 @@
 /area/maintenance/roof_tube_access)
 "aKi" = (
 /obj/structure/table/rack,
-/obj/machinery/door/window/southleft{
-	req_one_access = list(1)
-	},
+/obj/machinery/door/window/southleft,
 /obj/item/uav/loaded,
 /obj/item/uav/loaded,
 /obj/item/uav/loaded,
@@ -13652,6 +13648,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/uav_bay)
 "aKl" = (
@@ -14168,9 +14165,7 @@
 	},
 /obj/structure/table/rack/steel,
 /obj/machinery/door/window/southleft{
-	name = "Jetpack Storage";
-	req_access = newlist();
-	req_one_access = list(1)
+	name = "Jetpack Storage"
 	},
 /obj/item/tank/jetpack/carbondioxide,
 /obj/item/tank/jetpack/carbondioxide,
@@ -14181,6 +14176,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "baK" = (
@@ -14374,8 +14370,9 @@
 /obj/item/multitool,
 /obj/item/rig/medical/equipped,
 /obj/machinery/door/window/brigdoor/southleft{
-	req_access = list(19)
+	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/wood,
 /area/crew_quarters/heads/cmo)
 "beG" = (
@@ -14746,9 +14743,7 @@
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 8
 	},
-/obj/machinery/door/window/southleft{
-	req_one_access = list(1)
-	},
+/obj/machinery/door/window/southleft,
 /obj/item/suit_cooling_unit,
 /obj/item/suit_cooling_unit,
 /obj/effect/floor_decal/industrial/warning{
@@ -14760,6 +14755,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "bqq" = (
@@ -14892,9 +14888,7 @@
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 4
 	},
-/obj/machinery/door/window/southright{
-	req_one_access = list(1)
-	},
+/obj/machinery/door/window/southright,
 /obj/item/suit_cooling_unit,
 /obj/item/suit_cooling_unit,
 /obj/effect/floor_decal/industrial/warning{
@@ -14906,6 +14900,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "bvi" = (
@@ -16820,9 +16815,9 @@
 "cmB" = (
 /obj/machinery/door/window/westright{
 	dir = 1;
-	name = "Range Access";
-	req_access = list(63)
+	name = "Range Access"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "cmJ" = (
@@ -17609,8 +17604,7 @@
 /area/medical/hangar)
 "cGg" = (
 /obj/machinery/door/window/westright{
-	name = "Range Access";
-	req_access = list(63)
+	name = "Range Access"
 	},
 /obj/effect/floor_decal/industrial/loading{
 	dir = 8
@@ -17621,6 +17615,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "cGv" = (
@@ -17977,7 +17972,9 @@
 	dir = 8
 	},
 /obj/machinery/light,
-/obj/machinery/door/window/brigdoor/northleft,
+/obj/machinery/door/window/brigdoor/northleft{
+	req_access = null
+	},
 /obj/item/tank/jetpack/oxygen,
 /obj/item/clothing/suit/space/void/security,
 /obj/item/clothing/head/helmet/space/void/security,
@@ -17988,6 +17985,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "cTJ" = (
@@ -18071,8 +18069,7 @@
 /area/comms)
 "cVj" = (
 /obj/machinery/door/window/northright{
-	name = "Library Desk Door";
-	req_access = list(37)
+	name = "Library Desk Door"
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -18085,6 +18082,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/service/library,
 /turf/simulated/floor/wood,
 /area/library)
 "cVt" = (
@@ -20946,9 +20944,9 @@
 /area/medical/patient_wing)
 "etB" = (
 /obj/machinery/door/window/westright{
-	name = "Range Access";
-	req_access = list(63)
+	name = "Range Access"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "etX" = (
@@ -23573,7 +23571,6 @@
 /area/muriki/processor)
 "fRq" = (
 /obj/machinery/door/window/brigdoor/northright{
-	req_one_access = list(20,40);
 	req_access = null
 	},
 /obj/structure/disposalpipe/segment,
@@ -23593,6 +23590,7 @@
 	pixel_x = -25;
 	pixel_y = 11
 	},
+/obj/effect/mapping_helpers/airlock/access/any/command/captain,
 /turf/simulated/floor/wood,
 /area/crew_quarters/captain)
 "fRy" = (
@@ -25718,8 +25716,7 @@
 	},
 /obj/structure/table/rack,
 /obj/machinery/door/window/southleft{
-	dir = 4;
-	req_one_access = list(1)
+	dir = 4
 	},
 /obj/structure/window/reinforced/holiday{
 	dir = 1
@@ -25737,6 +25734,7 @@
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/shoes/magboots,
 /obj/item/clothing/shoes/magboots,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "hem" = (
@@ -33168,7 +33166,7 @@
 	dir = 8
 	},
 /obj/machinery/door/firedoor/glass,
-/obj/effect/mapping_helpers/airlock/access/any/medical/cmo,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/wood,
 /area/crew_quarters/heads/cmo)
 "kUC" = (
@@ -33909,8 +33907,7 @@
 /obj/structure/window/reinforced/holiday,
 /obj/machinery/door/window/brigdoor/eastright{
 	name = "Medical Rescue Suit Storage";
-	req_access = null;
-	req_one_access = list(5)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/warning{
 	dir = 10
@@ -33926,6 +33923,7 @@
 	req_access = null;
 	pixel_x = -7
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/dark,
 /area/medical/evastore)
 "ltk" = (
@@ -35329,7 +35327,7 @@
 	dir = 8
 	},
 /obj/machinery/door/window/brigdoor/southleft{
-	req_one_access = list(1)
+	req_access = null
 	},
 /obj/machinery/light{
 	dir = 1
@@ -35344,6 +35342,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "mkk" = (
@@ -35633,9 +35632,7 @@
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 8
 	},
-/obj/machinery/door/window/southleft{
-	req_one_access = list(1)
-	},
+/obj/machinery/door/window/southleft,
 /obj/item/clothing/mask/gas/clear,
 /obj/item/clothing/mask/gas/clear,
 /obj/item/tank/emergency/oxygen/engi,
@@ -35646,6 +35643,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "mqN" = (
@@ -36055,12 +36053,13 @@
 	dir = 1
 	},
 /obj/machinery/door/window/brigdoor/southright{
-	req_access = list(19)
+	req_access = null
 	},
 /obj/item/gun/energy/sickshot,
 /obj/item/clothing/accessory/holster/waist,
 /obj/item/reagent_containers/hypospray/vial,
 /obj/item/perfect_tele/station_only,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/wood,
 /area/crew_quarters/heads/cmo)
 "mDb" = (
@@ -37644,8 +37643,7 @@
 	},
 /obj/machinery/door/window/brigdoor/southright{
 	dir = 8;
-	req_access = newlist();
-	req_one_access = list(1)
+	req_access = null
 	},
 /obj/effect/floor_decal/corner/red{
 	dir = 6
@@ -37653,6 +37651,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/secpi)
 "ntV" = (
@@ -38014,12 +38013,13 @@
 	},
 /obj/machinery/door/window/brigdoor/northright{
 	name = "Director's Voidsuit";
-	req_access = list(20)
+	req_access = null
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/machinery/status_display{
 	pixel_y = -32
 	},
+/obj/effect/mapping_helpers/airlock/access/any/command/captain,
 /turf/simulated/floor/wood,
 /area/crew_quarters/captain)
 "nDY" = (
@@ -42116,8 +42116,7 @@
 /obj/item/clothing/shoes/magboots,
 /obj/machinery/door/window/brigdoor/southleft{
 	dir = 8;
-	req_access = newlist();
-	req_one_access = list(51)
+	req_access = null
 	},
 /obj/item/tank/jetpack/oxygen,
 /obj/item/clothing/suit/space/void/security/alt,
@@ -42136,6 +42135,7 @@
 	dir = 4
 	},
 /obj/structure/sign/christmas/lights,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/secpi)
 "pLP" = (
@@ -42985,7 +42985,7 @@
 /obj/item/clothing/suit/space/void/security,
 /obj/item/clothing/head/helmet/space/void/security,
 /obj/machinery/door/window/brigdoor/southright{
-	req_one_access = list(1)
+	req_access = null
 	},
 /obj/item/gps/security,
 /obj/structure/window/reinforced{
@@ -42999,6 +42999,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "qlS" = (
@@ -43067,9 +43068,9 @@
 "qoH" = (
 /obj/machinery/door/window/brigdoor/northright{
 	name = "Medical voidsuits";
-	req_access = null;
-	req_one_access = list(5)
+	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/expl)
 "qoX" = (
@@ -43800,13 +43801,13 @@
 	},
 /obj/machinery/door/window/brigdoor/eastleft{
 	name = "Medical Rescue Suit Storage";
-	req_access = null;
-	req_one_access = list(5)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
 	},
 /obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/dark,
 /area/medical/evastore)
 "qIg" = (
@@ -45289,12 +45290,12 @@
 /area/muriki/rooftop/cargo)
 "rwM" = (
 /obj/machinery/door/window/brigdoor/northleft{
-	req_access = null;
-	req_one_access = list(1)
+	req_access = null
 	},
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/quartermaster/mining/expl)
 "rwT" = (
@@ -48667,7 +48668,9 @@
 	dir = 4;
 	health = 1e+006
 	},
-/obj/machinery/door/window/brigdoor/northright,
+/obj/machinery/door/window/brigdoor/northright{
+	req_access = null
+	},
 /obj/item/tank/jetpack/oxygen,
 /obj/item/clothing/suit/space/void/security,
 /obj/item/clothing/head/helmet/space/void/security,
@@ -48683,6 +48686,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/quartermaster/mining/secpi)
 "tlA" = (
@@ -51309,8 +51313,7 @@
 	},
 /obj/structure/table/rack,
 /obj/machinery/door/window/southright{
-	dir = 4;
-	req_one_access = list(1)
+	dir = 4
 	},
 /obj/structure/window/reinforced/holiday,
 /obj/effect/floor_decal/industrial/warning{
@@ -51329,6 +51332,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-4"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/security/vacantoffice2)
 "uCf" = (
@@ -57621,13 +57625,13 @@
 /area/muriki/crystal)
 "xTe" = (
 /obj/machinery/door/window/westright{
-	name = "Range Access";
-	req_access = list(63)
+	name = "Range Access"
 	},
 /obj/effect/floor_decal/industrial/loading{
 	dir = 8
 	},
 /obj/structure/sign/christmas/lights,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/steel_grid,
 /area/security/range)
 "xTy" = (

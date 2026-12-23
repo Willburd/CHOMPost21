@@ -130,9 +130,9 @@
 	dir = 1
 	},
 /obj/machinery/door/window/brigdoor/southleft{
-	req_access = null;
-	req_one_access = list(31)
+	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /turf/simulated/floor/tiled/old_cargo/gray,
 /area/space)
 "au" = (
@@ -1620,6 +1620,14 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/space)
+"eI" = (
+/obj/structure/window/reinforced,
+/obj/machinery/door/window/northleft{
+	name = "Reception Window";
+	pixel_y = 7
+	},
+/turf/simulated/floor/tiled/old_cargo/gray,
+/area/space)
 "eJ" = (
 /obj/structure/cable/blue{
 	icon_state = "8-9"
@@ -1700,6 +1708,13 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/steel,
+/area/space)
+"eT" = (
+/obj/machinery/door/window/brigdoor/northleft{
+	req_access = null;
+	pixel_y = 8
+	},
+/turf/simulated/floor/bmarble,
 /area/space)
 "eU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/red{
@@ -2477,6 +2492,11 @@
 	},
 /obj/structure/cable/yellow{
 	icon_state = "4-9"
+	},
+/obj/machinery/door/window/westright{
+	dir = 2;
+	name = "Janitoral Desk";
+	pixel_y = -7
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
@@ -3431,7 +3451,10 @@
 /obj/item/melee/baton/loaded,
 /obj/item/melee/baton/loaded,
 /obj/item/melee/baton/loaded,
-/obj/machinery/door/window/brigdoor/westright,
+/obj/machinery/door/window/brigdoor/westright{
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "jg" = (
@@ -3724,9 +3747,9 @@
 /area/space)
 "jS" = (
 /obj/machinery/door/window/brigdoor/westleft{
-	req_one_access = list(30);
 	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/rd,
 /turf/simulated/floor/tiled/purple,
 /area/space)
 "jT" = (
@@ -4191,7 +4214,10 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/obj/machinery/door/window/brigdoor/westright,
+/obj/machinery/door/window/brigdoor/westright{
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "kZ" = (
@@ -5662,9 +5688,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/window/brigdoor/eastright{
 	name = "Research and Development Desk";
-	req_one_access = list(47);
 	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/science/general,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "oO" = (
@@ -6582,9 +6608,9 @@
 	},
 /obj/machinery/door/window/southleft{
 	name = "Recycling Chute";
-	req_access = list(50);
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /turf/simulated/floor/plating,
 /area/space)
 "rj" = (
@@ -8837,7 +8863,10 @@
 	pixel_y = -5
 	},
 /obj/structure/window/reinforced,
-/obj/machinery/door/window/brigdoor/eastleft,
+/obj/machinery/door/window/brigdoor/eastleft{
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "wR" = (
@@ -8910,8 +8939,7 @@
 	dir = 1
 	},
 /obj/machinery/door/window/northleft{
-	name = "Shower";
-	req_access = list()
+	name = "Shower"
 	},
 /obj/structure/curtain/open/shower/engineering,
 /obj/structure/window/reinforced/tinted/frosted{
@@ -9179,8 +9207,7 @@
 	},
 /obj/machinery/door/window/westleft{
 	dir = 2;
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/item/clothing/mask/breath,
 /obj/item/rig/medical/equipped{
@@ -9189,6 +9216,7 @@
 	},
 /obj/item/tank/oxygen,
 /obj/item/suit_cooling_unit,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/old_cargo/gray,
 /area/space)
 "xL" = (
@@ -9961,9 +9989,9 @@
 "zK" = (
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Virology Isolation Room";
-	req_access = list(39)
+	name = "Virology Isolation Room"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
 /turf/simulated/floor/tiled/old_cargo/gray,
 /area/space)
 "zL" = (
@@ -10559,9 +10587,9 @@
 	},
 /obj/machinery/door/window/brigdoor/southright{
 	pixel_y = -3;
-	req_one_access = list(3);
 	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/armory,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "Bk" = (
@@ -10718,9 +10746,12 @@
 "BF" = (
 /obj/structure/table/rack,
 /obj/structure/window/reinforced,
-/obj/machinery/door/window/brigdoor/eastleft,
+/obj/machinery/door/window/brigdoor/eastleft{
+	req_access = null
+	},
 /obj/item/gun/energy/gun/burst,
 /obj/item/gun/energy/gun/burst,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "BG" = (
@@ -12281,15 +12312,11 @@
 "Le" = (
 /obj/machinery/door/window/westright{
 	dir = 2;
-	name = "Janitoral Desk";
-	req_access = list(26)
+	name = "Janitoral Desk"
 	},
 /obj/structure/table/reinforced,
-/obj/machinery/door/window/eastleft{
-	dir = 1;
-	name = "Janitorial Desk"
-	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/any/service/janitor,
 /turf/simulated/floor/tiled/techmaint,
 /area/space)
 "Lg" = (
@@ -12828,7 +12855,10 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/obj/machinery/door/window/brigdoor/westright,
+/obj/machinery/door/window/brigdoor/westright{
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "OQ" = (
@@ -12892,12 +12922,9 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/firedoor,
 /obj/machinery/door/window/brigdoor/northleft{
-	req_one_access = list(3);
 	req_access = null
 	},
-/obj/machinery/door/window/brigdoor/southleft{
-	req_access = null
-	},
+/obj/effect/mapping_helpers/airlock/access/any/security/armory,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/space)
 "Pn" = (
@@ -13445,7 +13472,10 @@
 /obj/structure/table/rack,
 /obj/item/personal_shield_generator/belt/security/loaded,
 /obj/structure/window/reinforced,
-/obj/machinery/door/window/brigdoor/eastleft,
+/obj/machinery/door/window/brigdoor/eastleft{
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/simulated/floor/tiled/milspec,
 /area/space)
 "Tm" = (
@@ -13544,16 +13574,13 @@
 /area/space)
 "TT" = (
 /obj/machinery/door/firedoor/border_only,
-/obj/machinery/door/window/northleft{
-	name = "Reception Window";
-	dir = 2
-	},
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/brigdoor/eastright{
 	dir = 1;
 	name = "Head of Personnel's Desk";
-	req_access = list(57)
+	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/command/hop,
 /turf/simulated/floor/tiled/steel_grid,
 /area/space)
 "TY" = (
@@ -13807,8 +13834,7 @@
 	},
 /obj/machinery/door/window/westright{
 	dir = 2;
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/item/clothing/mask/breath,
 /obj/item/rig/medical/equipped{
@@ -13817,6 +13843,7 @@
 	},
 /obj/item/tank/oxygen,
 /obj/item/suit_cooling_unit,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/old_cargo/gray,
 /area/space)
 "Vs" = (
@@ -14068,9 +14095,9 @@
 	base_state = "left";
 	icon_state = "left";
 	name = "Medical Reception";
-	req_access = list(5);
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/old_cargo/blue,
 /area/space)
 "WW" = (
@@ -14270,9 +14297,9 @@
 	base_state = "left";
 	icon_state = "left";
 	name = "Medical Reception";
-	req_access = list(5);
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/simulated/floor/tiled/old_cargo/blue,
 /area/space)
 "Ys" = (
@@ -53199,7 +53226,7 @@ Jy
 rH
 if
 Pj
-rs
+eT
 Fl
 Ss
 yF
@@ -55160,7 +55187,7 @@ uq
 Ys
 cb
 TT
-ts
+eI
 rT
 Ss
 wj
