@@ -215,7 +215,9 @@
 	dir = 4;
 	door_color = "#9c9c9c";
 	name = "Laundry";
-	stripe_color = "#89bd66"
+	stripe_color = "#89bd66";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -519,7 +521,9 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#9c9c9c";
 	name = "Bar";
-	stripe_color = "#89bd66"
+	stripe_color = "#89bd66";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -546,7 +550,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/double/glass{
 	dir = 8;
-	name = "Primary Tool Storage"
+	name = "Primary Tool Storage";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -576,7 +582,9 @@
 	dir = 8;
 	door_color = "#9c9c9c";
 	name = "Commons";
-	stripe_color = "#89bd66"
+	stripe_color = "#89bd66";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -691,7 +699,8 @@
 /obj/machinery/door/airlock/angled_bay/hatch{
 	dir = 4;
 	name = "maintenance access";
-	req_access = list(25);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#454545"
 	},
 /turf/simulated/floor/tiled/steel_ridged,
@@ -709,7 +718,8 @@
 	door_color = "#9c9c9c";
 	fill_color = "#5c5c5c";
 	name = "Bar Backroom";
-	req_access = list(25);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#89bd66"
 	},
 /turf/simulated/floor/tiled/steel_ridged,
@@ -1022,7 +1032,9 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#9c9c9c";
 	name = "Commons";
-	stripe_color = "#89bd66"
+	stripe_color = "#89bd66";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -1331,7 +1343,9 @@
 /obj/machinery/door/airlock/angled_bay/hatch{
 	dir = 4;
 	name = "maintenance access";
-	stripe_color = "#454545"
+	stripe_color = "#454545";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/submap/outpost21/structure_generic/delight_ruins)

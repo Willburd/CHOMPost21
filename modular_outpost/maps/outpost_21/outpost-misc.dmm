@@ -1526,9 +1526,9 @@
 "dp" = (
 /obj/machinery/door/airlock/centcom{
 	name = "One Way Ticket";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -1727,9 +1727,8 @@
 	},
 /area/syndicate_mothership)
 "dF" = (
-/obj/machinery/door/airlock/silver{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/silver,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/dark,
 /area/ninja_dojo/dojo)
 "dG" = (
@@ -1768,9 +1767,8 @@
 /turf/simulated/floor/carpet/graycarpet,
 /area/ninja_dojo/dojo)
 "dM" = (
-/obj/machinery/door/airlock/silver{
-	req_one_access = list(108)
-	},
+/obj/machinery/door/airlock/silver,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/carpet/graycarpet,
 /area/ninja_dojo/dojo)
 "dN" = (
@@ -1920,13 +1918,13 @@
 "ef" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_tgmc/command{
-	req_one_access = list(150);
 	dir = 4
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "eg" = (
@@ -2050,10 +2048,10 @@
 "er" = (
 /obj/structure/fans/hardlight,
 /obj/machinery/door/airlock/glass_external{
-	req_access = list(150);
 	req_one_access = null
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/mercenary)
 "es" = (
@@ -2064,6 +2062,7 @@
 	icon_state = "1-2"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "et" = (
@@ -2557,12 +2556,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
-"fn" = (
-/obj/machinery/door/airlock/silver{
-	req_one_access = list(150)
-	},
-/turf/simulated/floor/carpet/graycarpet,
-/area/ninja_dojo/dojo)
 "fo" = (
 /turf/simulated/wall/rplastitanium,
 /area/shuttle/mercenary)
@@ -3270,10 +3263,10 @@
 /area/shuttle/ninja_overmap)
 "gI" = (
 /obj/machinery/door/airlock/centcom{
-	req_access = list(150);
-	req_one_access = list();
+	req_one_access = null;
 	name = "Secure Airlock"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -3590,9 +3583,9 @@
 "gZ" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Ballistics Armory";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -3643,9 +3636,9 @@
 "he" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Energy Armory";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -3950,9 +3943,9 @@
 "hz" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Tool Storage";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -4072,7 +4065,10 @@
 	},
 /area/syndicate_mothership)
 "hK" = (
-/obj/machinery/door/airlock/alien,
+/obj/machinery/door/airlock/alien{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
 /turf/simulated/shuttle/floor/alienplating/blue{
 	oxygen = 0;
 	phoron = 21.8366
@@ -4094,9 +4090,10 @@
 /area/shuttle/mercenary)
 "hN" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(150);
+	req_one_access = null;
 	id_tag = "dako_docking_hanger_doors"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled,
 /area/ninja_dojo/dojo)
 "hO" = (
@@ -4113,9 +4110,10 @@
 	color = "#1cb52d"
 	},
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(150);
+	req_one_access = null;
 	id_tag = "dako_docking_hanger_doors"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled,
 /area/ninja_dojo/dojo)
 "hQ" = (
@@ -4248,7 +4246,7 @@
 /area/syndicate_mothership)
 "id" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(150);
+	req_one_access = null;
 	frequency = 1381;
 	id_tag = "dako_door_ext"
 	},
@@ -4262,6 +4260,7 @@
 /obj/structure/fans/hardlight/colorable{
 	color = "#1cb52d"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/voidcraft/dark,
 /area/shuttle/ninja_overmap)
 "ie" = (
@@ -4305,9 +4304,9 @@
 "ih" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Overflow Storage";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -5127,10 +5126,10 @@
 "jG" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Backup";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
 /obj/item/tape/police,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -5150,9 +5149,9 @@
 "jJ" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Medical";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "white"
 	},
@@ -5299,9 +5298,9 @@
 "jU" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Heavy Armor";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -5686,9 +5685,9 @@
 "kz" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Suit Storage";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -5708,10 +5707,10 @@
 "kB" = (
 /obj/machinery/door/airlock/vault{
 	name = "Friend Storage";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -5817,9 +5816,9 @@
 "kR" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Explosives Armory";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -5856,8 +5855,10 @@
 /obj/machinery/door/airlock/glass_external{
 	icon_state = "door_locked";
 	locked = 1;
-	name = "Cargo Shuttle Airlock"
+	name = "Cargo Shuttle Airlock";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_cargo_sat)
 "kZ" = (
@@ -5865,7 +5866,6 @@
 	name = "Shuttle Hatch";
 	icon_state = "door_locked";
 	frequency = 1381;
-	req_access = list(13);
 	locked = 1;
 	id_tag = "supply_shuttle_hatch"
 	},
@@ -5873,6 +5873,7 @@
 	dir = 4;
 	id = "QMLoad"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/voidcraft,
 /area/shuttle/supply)
 "la" = (
@@ -5895,10 +5896,10 @@
 	name = "Shuttle Hatch";
 	icon_state = "door_locked";
 	frequency = 1381;
-	req_access = list(13);
 	locked = 1;
 	id_tag = "supply_shuttle_hatch"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/voidcraft,
 /area/shuttle/supply)
 "ld" = (
@@ -5922,7 +5923,6 @@
 	name = "Shuttle Hatch";
 	icon_state = "door_locked";
 	frequency = 1381;
-	req_access = list(13);
 	locked = 1;
 	id_tag = "supply_shuttle_hatch"
 	},
@@ -5930,6 +5930,7 @@
 	dir = 8;
 	id = "QMLoad2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/voidcraft,
 /area/shuttle/supply)
 "lg" = (
@@ -5950,9 +5951,11 @@
 "li" = (
 /obj/machinery/door/airlock/glass_external{
 	id_tag = "int_docking_hanger_doors";
-	frequency = 1381
+	frequency = 1381;
+	req_one_access = null
 	},
 /obj/structure/fans/hardlight,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/unsimulated/floor/reinforced,
 /area/centcom/simulated/cent_sat)
 "lj" = (
@@ -5962,8 +5965,10 @@
 /obj/structure/fans/hardlight,
 /obj/machinery/door/airlock/glass_external{
 	id_tag = "int_docking_hanger_doors";
-	frequency = 1381
+	frequency = 1381;
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/unsimulated/floor/reinforced,
 /area/centcom/simulated/cent_sat)
 "ll" = (
@@ -6137,8 +6142,9 @@
 	},
 /obj/machinery/door/airlock/centcom{
 	name = "Cargo Dock";
-	req_access = list(103)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_sat)
 "lJ" = (
@@ -6482,9 +6488,9 @@
 "mA" = (
 /obj/machinery/door/airlock/vault{
 	name = "Armory";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -6755,8 +6761,9 @@
 "nd" = (
 /obj/machinery/door/airlock/highsecurity{
 	name = "Last Resort";
-	req_one_access = list(101,103)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_sat)
 "ne" = (
@@ -6823,8 +6830,10 @@
 /area/centcom/simulated/cent_cargo_sat)
 "no" = (
 /obj/machinery/door/airlock/alien{
-	name = "Remote control"
+	name = "Remote control";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
 /turf/simulated/shuttle/floor/alienplating/blue{
 	oxygen = 0;
 	phoron = 21.8366
@@ -6913,8 +6922,10 @@
 /obj/machinery/door/airlock/glass_external{
 	icon_state = "door_locked";
 	locked = 1;
-	name = "Cargo Shuttle Airlock"
+	name = "Cargo Shuttle Airlock";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/voidcraft,
 /area/centcom/simulated/cent_cargo_sat)
 "nD" = (
@@ -6998,6 +7009,7 @@
 	id_tag = "specops_centcom_dock_door"
 	},
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_sat)
 "nN" = (
@@ -7036,11 +7048,11 @@
 	name = "Port Docking Hatch";
 	icon_state = "door_locked";
 	frequency = 1381;
-	req_access = list(13);
 	locked = 1;
 	id_tag = "specops_shuttle_port_hatch"
 	},
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/specops/centcom)
 "nS" = (
@@ -7172,6 +7184,7 @@
 	fancy_shuttle_tag = "cc_drop1"
 	},
 /obj/machinery/door/airlock/glass_centcom,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/specops/centcom)
 "od" = (
@@ -7359,8 +7372,9 @@
 "ox" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Supply Room";
-	req_access = list(103)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/steel{
 	icon_state = "milspec"
 	},
@@ -7417,12 +7431,14 @@
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/machinery/door/airlock/centcom{
 	name = "Cargo Dock";
-	req_access = list(103)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_sat)
 "oF" = (
 /obj/machinery/door/airlock/glass_centcom,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/steel{
 	icon_state = "milspec"
 	},
@@ -7529,9 +7545,9 @@
 /area/tdome)
 "oV" = (
 /obj/machinery/door/airlock/glass_centcom{
-	req_one_access = list(101,103);
 	name = "Air Traffic Control"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/steel{
 	icon_state = "milspec"
 	},
@@ -7581,6 +7597,7 @@
 /obj/machinery/door/airlock/glass_centcom{
 	name = "Fire Control"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_sat)
 "pd" = (
@@ -7617,6 +7634,7 @@
 /obj/effect/floor_decal/techfloor/orange{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_sat)
 "pg" = (
@@ -8645,9 +8663,11 @@
 /obj/machinery/door/airlock/glass_external{
 	icon_state = "door_locked";
 	locked = 1;
-	name = "Cargo Shuttle Airlock"
+	name = "Cargo Shuttle Airlock";
+	req_one_access = null
 	},
 /obj/machinery/shield_diffuser,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/unsimulated/floor/techfloor_grid,
 /area/centcom/simulated/cent_cargo_sat)
 "rm" = (
@@ -8762,10 +8782,10 @@
 "rv" = (
 /obj/machinery/door/airlock/angled_tgmc/security_glass{
 	dir = 4;
-	name = "ammo rack";
-	req_one_access = list(101,103)
+	name = "ammo rack"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "rw" = (
@@ -9165,11 +9185,11 @@
 "sh" = (
 /obj/machinery/door/airlock/angled_tgmc/maintenance{
 	name = "storage cell";
-	req_one_access = list(101,103);
 	dir = 4
 	},
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "si" = (
@@ -9291,19 +9311,18 @@
 /area/space)
 "st" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel,
-/obj/machinery/door/airlock/angled_tgmc/engineering{
-	req_one_access = list(101,103)
-	},
+/obj/machinery/door/airlock/angled_tgmc/engineering,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "su" = (
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/machinery/door/airlock/angled_tgmc/prep/prep_alpha{
-	name = "chase cannon";
-	req_one_access = list(101,103)
+	name = "chase cannon"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "sv" = (
@@ -9477,8 +9496,10 @@
 "sJ" = (
 /obj/machinery/door/airlock/glass_external{
 	id_tag = "int_docking_hanger_doors";
-	frequency = 1381
+	frequency = 1381;
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/techfloor,
 /area/centcom/simulated/cent_sat)
 "sK" = (
@@ -9757,10 +9778,10 @@
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/machinery/door/airlock/angled_tgmc/wide/security{
 	dir = 4;
-	req_one_access = list(101,103);
 	name = "fighter bay"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "th" = (
@@ -9966,10 +9987,10 @@
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/machinery/door/airlock/angled_tgmc/maintenance{
 	name = "interior door";
-	req_one_access = list(101,103);
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "tw" = (
@@ -10058,10 +10079,10 @@
 "tD" = (
 /obj/machinery/door/airlock/angled_tgmc/maintenance{
 	name = "interior door";
-	req_one_access = list(101,103);
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "tE" = (
@@ -10111,10 +10132,9 @@
 /area/shuttle/specialops_overmap)
 "tH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel,
-/obj/machinery/door/airlock/angled_tgmc/medical_glass{
-	req_one_access = list(101,103)
-	},
+/obj/machinery/door/airlock/angled_tgmc/medical_glass,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "tI" = (
@@ -10216,10 +10236,10 @@
 "tP" = (
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/machinery/door/airlock/angled_tgmc/command{
-	dir = 4;
-	req_one_access = list(101,103)
+	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "tQ" = (
@@ -10596,7 +10616,9 @@
 	},
 /area/shuttle/specialops_overmap)
 "uo" = (
-/obj/machinery/door/airlock/alien/public,
+/obj/machinery/door/airlock/alien/public{
+	req_one_access = null
+	},
 /turf/simulated/shuttle/floor/alienplating/blue{
 	oxygen = 0;
 	phoron = 21.8366
@@ -10809,7 +10831,10 @@
 /area/shuttle/specialops_overmap)
 "uH" = (
 /obj/structure/fans/hardlight/colorable/abductor,
-/obj/machinery/door/airlock/alien,
+/obj/machinery/door/airlock/alien{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
 /turf/simulated/shuttle/floor/alienplating/blue{
 	oxygen = 0;
 	phoron = 21.8366
@@ -10835,21 +10860,20 @@
 "uM" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel,
 /obj/machinery/door/airlock/angled_tgmc/secure{
-	req_one_access = list(101,103);
 	id_tag = "int_docker_door_int";
 	frequency = 1381
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "uN" = (
-/obj/machinery/door/airlock/angled_tgmc/engineering{
-	req_one_access = list(101,103)
-	},
+/obj/machinery/door/airlock/angled_tgmc/engineering,
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "uO" = (
@@ -11812,6 +11836,19 @@
 	icon_state = "milspec_outerhull"
 	},
 /area/shuttle/specialops_overmap)
+"wz" = (
+/obj/structure/fans/hardlight/colorable/abductor,
+/obj/machinery/door/airlock/alien/blue{
+	name = "Exterior";
+	req_one_access = null
+	},
+/obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
+/turf/simulated/shuttle/floor/alienplating/blue{
+	oxygen = 0;
+	phoron = 21.8366
+	},
+/area/shuttle/skipjack)
 "wA" = (
 /obj/machinery/computer/ship/disperser{
 	dir = 8;
@@ -11854,13 +11891,13 @@
 /area/centcom/simulated/cent_sat)
 "wD" = (
 /obj/machinery/door/airlock/angled_tgmc/secure{
-	req_one_access = list(101,103);
 	id_tag = "int_docker_door_ext";
 	frequency = 1381
 	},
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/machinery/shield_diffuser,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/simulated/floor/tiled/milspec/raised,
 /area/shuttle/specialops_overmap)
 "wE" = (
@@ -11898,7 +11935,10 @@
 /turf/space,
 /area/space)
 "wI" = (
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
 /turf/unsimulated/floor/steel{
 	icon_state = "milspec"
 	},
@@ -11913,6 +11953,15 @@
 	},
 /turf/simulated/floor/reinforced/airless,
 /area/shuttle/specialops_overmap)
+"wK" = (
+/obj/machinery/door/airlock/alien/blue{
+	req_one_access = null
+	},
+/turf/simulated/shuttle/floor/alienplating/blue{
+	oxygen = 0;
+	phoron = 21.8366
+	},
+/area/syndicate_mothership)
 "wL" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/cell/infinite,
@@ -12007,7 +12056,10 @@
 /turf/simulated/wall/wood,
 /area/specialty/thedarkplace)
 "wY" = (
-/obj/machinery/door/airlock/alien/blue,
+/obj/machinery/door/airlock/alien/blue{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
 /turf/simulated/shuttle/floor/alienplating/blue{
 	oxygen = 0;
 	phoron = 21.8366
@@ -13052,6 +13104,17 @@
 	phoron = 21.8366
 	},
 /area/shuttle/skipjack)
+"zo" = (
+/obj/machinery/door/airlock/glass_external{
+	icon_state = "door_locked";
+	locked = 1;
+	name = "Cargo Shuttle Airlock";
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
+/turf/simulated/shuttle/floor/voidcraft,
+/area/centcom/simulated/cent_cargo_sat)
 "zp" = (
 /obj/structure/table/woodentable,
 /obj/item/toy/tennis/blue,
@@ -13144,8 +13207,10 @@
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
 /obj/machinery/door/airlock/glass_external{
 	id_tag = "int_docking_hanger_doors";
-	frequency = 1381
+	frequency = 1381;
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/unsimulated/floor/reinforced,
 /area/centcom/simulated/cent_sat)
 "zy" = (
@@ -13319,6 +13384,7 @@
 	name = "Exterior"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
 /turf/simulated/shuttle/floor/alienplating/blue{
 	oxygen = 0;
 	phoron = 21.8366
@@ -13493,10 +13559,10 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/angled_tgmc/engineering{
-	req_one_access = list(150);
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/reinforced,
 /area/shuttle/mercenary)
 "Ac" = (
@@ -14045,12 +14111,14 @@
 /area/shuttle/mercenary)
 "Bc" = (
 /obj/machinery/door/airlock/alien{
-	name = "Bridge"
+	name = "Bridge";
+	req_one_access = null
 	},
 /obj/structure/cable/cyan{
 	icon_state = "4-8"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
 /turf/simulated/shuttle/floor/alien{
 	oxygen = 0;
 	phoron = 21.8366
@@ -14207,13 +14275,13 @@
 "Bq" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_tgmc/security_glass{
-	req_one_access = list(150);
 	dir = 4
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "Br" = (
@@ -14521,6 +14589,7 @@
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "BW" = (
@@ -14754,10 +14823,10 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/angled_tgmc/engineering{
-	req_one_access = list(150);
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "Cs" = (
@@ -15081,11 +15150,11 @@
 /area/shuttle/mercenary)
 "CZ" = (
 /obj/machinery/door/airlock/glass_external{
-	req_access = list(150);
 	req_one_access = null
 	},
 /obj/structure/fans/hardlight,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/mercenary)
 "Da" = (
@@ -15533,10 +15602,10 @@
 "DT" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_tgmc/security_glass{
-	req_one_access = list(150);
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "DU" = (
@@ -15760,10 +15829,10 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/glass_external{
-	req_access = list(150);
 	req_one_access = null
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/mercenary)
 "En" = (
@@ -15812,8 +15881,7 @@
 /area/shuttle/mercenary)
 "Es" = (
 /obj/machinery/door/airlock/external{
-	name = "Ship External Access";
-	req_access = list(150)
+	name = "Ship External Access"
 	},
 /obj/machinery/shield_diffuser,
 /obj/effect/step_trigger/dephase_shadekin,
@@ -15822,15 +15890,16 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/mercenary)
 "Et" = (
 /obj/machinery/door/airlock/external{
 	frequency = 1331;
-	id_tag = "merc_base_hatch";
-	req_access = list(150)
+	id_tag = "merc_base_hatch"
 	},
 /obj/structure/fans/hardlight,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -16057,10 +16126,9 @@
 /area/shuttle/mercenary)
 "EP" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/angled_tgmc/medical_glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/angled_tgmc/medical_glass,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "EQ" = (
@@ -16345,6 +16413,7 @@
 	},
 /obj/machinery/door/airlock/angled_tgmc/wide/generic_steel,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "Fx" = (
@@ -16424,6 +16493,7 @@
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "FF" = (
@@ -16783,13 +16853,12 @@
 /area/shuttle/mercenary)
 "Gm" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/angled_tgmc/security_glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/angled_tgmc/security_glass,
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "Gn" = (
@@ -16891,6 +16960,7 @@
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "Gz" = (
@@ -17001,7 +17071,9 @@
 	},
 /area/syndicate_mothership)
 "GK" = (
-/obj/machinery/door/airlock/hatch,
+/obj/machinery/door/airlock/hatch{
+	req_one_access = null
+	},
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -17105,6 +17177,7 @@
 	icon_state = "1-2"
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "GW" = (
@@ -17361,10 +17434,9 @@
 /area/tdome/tdomeadmin)
 "Hx" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/angled_tgmc/security_glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/angled_tgmc/security_glass,
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/mercenary)
 "Hy" = (
@@ -17603,13 +17675,13 @@
 /area/wizard_station)
 "HW" = (
 /obj/machinery/door/airlock/angled_tgmc/engineering{
-	req_one_access = list(150);
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/reinforced,
 /area/shuttle/mercenary)
 "HX" = (
@@ -17728,9 +17800,9 @@
 "Ij" = (
 /obj/machinery/door/airlock/vault{
 	name = "Friend Storage";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -17754,9 +17826,9 @@
 "Im" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Raid Station";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -18027,9 +18099,11 @@
 /area/syndicate_mothership)
 "IQ" = (
 /obj/machinery/door/airlock/alien/blue{
-	name = "Engine"
+	name = "Engine";
+	req_one_access = null
 	},
 /obj/effect/step_trigger/dephase_shadekin,
+/obj/effect/mapping_helpers/airlock/access/any/event/alien,
 /turf/simulated/shuttle/floor/alienplating/blue{
 	oxygen = 0;
 	phoron = 21.8366
@@ -29367,7 +29441,7 @@ lj
 nx
 np
 nC
-nC
+zo
 nx
 nC
 nC
@@ -74408,11 +74482,11 @@ uK
 hK
 uK
 uK
-wY
+wK
 uK
-wY
+wK
 uK
-wY
+wK
 wR
 zb
 TW
@@ -77175,7 +77249,7 @@ uJ
 uJ
 zA
 wd
-zL
+wz
 xo
 zJ
 zJ
@@ -77337,7 +77411,7 @@ uJ
 uJ
 zA
 wf
-zL
+wz
 xs
 xv
 vJ
@@ -77481,8 +77555,8 @@ wR
 wR
 wR
 uK
-wY
-wY
+wK
+wK
 uK
 wR
 wR
@@ -79887,7 +79961,7 @@ bu
 dQ
 dQ
 dQ
-fn
+dM
 dN
 dL
 gf

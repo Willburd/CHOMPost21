@@ -91,22 +91,24 @@
 /area/submap/outpost21/structure_generic/lostshipa)
 "eL" = (
 /obj/machinery/door/airlock/glass_command{
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "eQ" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(10)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "eU" = (
@@ -254,7 +256,7 @@
 /area/submap/outpost21/structure_generic/lostshipa)
 "qs" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(10)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
@@ -263,6 +265,7 @@
 	dir = 8
 	},
 /obj/machinery/door/firedoor,
+/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "qx" = (
@@ -274,13 +277,14 @@
 "qS" = (
 /obj/machinery/door/airlock/hatch{
 	name = "Engine Operations";
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/firedoor,
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "rw" = (
@@ -298,10 +302,11 @@
 "vb" = (
 /obj/machinery/door/airlock/hatch{
 	name = "Engine Operations";
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor,
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "vz" = (
@@ -450,10 +455,11 @@
 /area/submap/outpost21/structure_generic/lostshipa)
 "Hk" = (
 /obj/machinery/door/airlock/glass_command{
-	req_one_access = list(300)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "Hu" = (
@@ -497,8 +503,9 @@
 /area/submap/outpost21/structure_generic/lostshipa)
 "Mv" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(10)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "MF" = (
@@ -646,12 +653,13 @@
 /area/submap/outpost21/structure_generic/lostshipa)
 "VJ" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(10)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
 /obj/machinery/door/firedoor,
+/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/submap/outpost21/structure_generic/lostshipa)
 "Wx" = (

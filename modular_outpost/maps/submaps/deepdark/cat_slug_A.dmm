@@ -3,7 +3,10 @@
 /turf/template_noop,
 /area/template_noop)
 "u" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null
+	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)
 "v" = (

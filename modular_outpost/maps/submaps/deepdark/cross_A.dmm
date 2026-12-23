@@ -217,7 +217,8 @@
 "kw" = (
 /obj/machinery/door/airlock/multi_tile/glass{
 	id_tag = "MedbayFoyerPort";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/corner/pink{
@@ -357,7 +358,8 @@
 /obj/machinery/door/airlock/medical{
 	id_tag = "surgery_observation";
 	name = "Observation Room";
-	req_access = newlist()
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/holosign/surgery,
 /obj/machinery/door/firedoor/border_only,
@@ -439,7 +441,8 @@
 "tH" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Medbay Equipment";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/white,
@@ -454,7 +457,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_medical{
 	name = "Medbay Equipment";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/white,
 /area/submap/outpost21/cross_A)
@@ -559,7 +563,8 @@
 	autoclose = 1;
 	dir = 2;
 	id_tag = "MedbayFoyer";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/white,
@@ -1169,7 +1174,8 @@
 "Xm" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Chemistry Laboratory";
-	req_access = list(33)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/white,

@@ -34,7 +34,9 @@
 "g" = (
 /obj/machinery/door/airlock/angled_bay/standard/color/cargo{
 	dir = 4;
-	name = "Cargo Container"
+	name = "Cargo Container";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/plating,
 /area/submap/outpost21/asteroid_generic)

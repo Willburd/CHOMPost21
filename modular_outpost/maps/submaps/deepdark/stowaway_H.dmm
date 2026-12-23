@@ -7,7 +7,9 @@
 "aD" = (
 /obj/machinery/door/airlock/silver{
 	id_tag = "casinobath";
-	name = "The Royal Flush"
+	name = "The Royal Flush";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/kafel_full,
@@ -113,14 +115,18 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/gold{
 	name = "Casino Storage";
-	req_one_access = list(19,72)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/techfloor,
 /area/mine/explored/muriki/cave/deepdark)
 "gJ" = (
 /obj/item/tape/engineering,
-/obj/machinery/door/airlock/maintenance/common,
+/obj/machinery/door/airlock/maintenance/common{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/tiled/techmaint,
 /area/mine/explored/muriki/cave/deepdark)
@@ -770,7 +776,9 @@
 "UB" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/gold{
-	name = "Casino and Lounge"
+	name = "Casino and Lounge";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/mine/explored/muriki/cave/deepdark)

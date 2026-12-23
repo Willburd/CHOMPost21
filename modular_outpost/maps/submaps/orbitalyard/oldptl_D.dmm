@@ -82,6 +82,7 @@
 "aQ" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
@@ -145,6 +146,7 @@
 "bU" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "First-Aid Station";
+	req_access = null;
 	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
@@ -183,7 +185,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/glass_engineeringatmos,
+/obj/machinery/door/airlock/glass_engineeringatmos{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -485,7 +490,9 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass,
 /obj/structure/sign/christmas/wreath{
-	dir = 8
+	dir = 8;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -510,7 +517,9 @@
 	},
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock{
-	name = "Rock box"
+	name = "Rock box";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/kafel_full,
@@ -571,6 +580,7 @@
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
@@ -817,6 +827,7 @@
 "ib" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "First-Aid Station";
+	req_access = null;
 	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
@@ -1129,7 +1140,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/glass_engineering{
-	name = "Engineering Tool Shed"
+	name = "Engineering Tool Shed";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/milspec,
@@ -1574,6 +1587,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
@@ -1660,7 +1674,9 @@
 /obj/structure/sign/christmas/wreath,
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -2081,6 +2097,7 @@
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
@@ -2465,6 +2482,7 @@
 "vi" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
@@ -2533,7 +2551,10 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/glass,
+/obj/machinery/door/airlock/glass{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
@@ -2541,7 +2562,9 @@
 /area/submap/outpost21/yard_generic)
 "wa" = (
 /obj/machinery/door/airlock/maintenance/common{
-	name = "Trash Pit"
+	name = "Trash Pit";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
@@ -2557,7 +2580,9 @@
 "wj" = (
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -3328,7 +3353,9 @@
 /obj/structure/sign/christmas/wreath,
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -3508,6 +3535,7 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
@@ -3591,7 +3619,10 @@
 /area/submap/outpost21/yard_generic)
 "Fi" = (
 /obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/glass,
+/obj/machinery/door/airlock/glass{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -3890,6 +3921,7 @@
 	},
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
@@ -3939,7 +3971,9 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass,
 /obj/structure/sign/christmas/wreath{
-	dir = 4
+	dir = 4;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -4074,6 +4108,7 @@
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_engineering{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
@@ -4135,6 +4170,7 @@
 "KL" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
@@ -4166,6 +4202,7 @@
 "KV" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
@@ -4976,7 +5013,9 @@
 /area/submap/outpost21/yard_generic)
 "Th" = (
 /obj/machinery/door/airlock/silver{
-	name = "Toilet"
+	name = "Toilet";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -5034,7 +5073,10 @@
 /turf/simulated/floor,
 /area/submap/outpost21/yard_generic)
 "TG" = (
-/obj/machinery/door/airlock/maintenance/common,
+/obj/machinery/door/airlock/maintenance/common{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/door/firedoor,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
@@ -5236,7 +5278,9 @@
 "VY" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/glass_engineering{
-	name = "Engineering Tool Shed"
+	name = "Engineering Tool Shed";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -5528,7 +5572,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/door/airlock/glass,
+/obj/machinery/door/airlock/glass{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
@@ -5703,7 +5750,10 @@
 	},
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
-/obj/machinery/door/airlock/glass,
+/obj/machinery/door/airlock/glass{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/submap/outpost21/yard_generic)
@@ -5765,6 +5815,7 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/glass_mining{
+	req_access = null;
 	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{

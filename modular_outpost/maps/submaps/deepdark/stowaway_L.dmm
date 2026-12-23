@@ -174,7 +174,9 @@
 "ml" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_command{
-	name = "Research and Development"
+	name = "Research and Development";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/mine/explored/muriki/cave/deepdark)

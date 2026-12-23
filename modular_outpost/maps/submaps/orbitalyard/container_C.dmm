@@ -40,7 +40,9 @@
 "k" = (
 /obj/machinery/door/airlock/angled_bay/standard/color/cargo{
 	name = "Cargo Container";
-	dir = 4
+	dir = 4;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/plating,
 /area/submap/outpost21/asteroid_generic)

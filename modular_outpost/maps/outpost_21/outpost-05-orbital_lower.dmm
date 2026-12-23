@@ -664,13 +664,17 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "bo" = (
@@ -888,7 +892,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/structure/sign/christmas/wreath{
@@ -925,7 +930,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/airlock_sensor/airlock_interior/shuttle{
@@ -1433,7 +1439,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/effect/map_helper/airlock/sensor/int_sensor,
@@ -1462,7 +1469,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/structure/cable/green{
@@ -1845,7 +1853,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/structure/sign/christmas/wreath{
@@ -2062,9 +2071,10 @@
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_tool_storage)
 "ey" = (
@@ -2160,7 +2170,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
@@ -2731,11 +2742,12 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "gi" = (
@@ -3080,11 +3092,15 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "gV" = (
@@ -3192,9 +3208,10 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "hf" = (
@@ -3243,11 +3260,12 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "hj" = (
@@ -3336,9 +3354,10 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_gas_storage)
 "hu" = (
@@ -3673,7 +3692,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
@@ -3812,9 +3832,13 @@
 "in" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_engineeringatmos{
-	req_one_access = list(1,5,19,24)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/atmos_primary)
 "io" = (
@@ -3827,9 +3851,13 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_engineeringatmos{
-	req_one_access = list(1,5,19,24)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/atmos_primary)
 "ip" = (
@@ -3866,7 +3894,7 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Wheel Of Shame";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -3874,6 +3902,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/backup_power)
 "is" = (
@@ -3990,12 +4019,17 @@
 /area/offworld/orbital/station/halls/lower/port)
 "iE" = (
 /obj/machinery/door/airlock/glass_external/public{
-	req_one_access = list(1,5,10,19,31,47,48,52)
+	req_one_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "iF" = (
@@ -4183,12 +4217,17 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/glass_external/public{
-	req_one_access = list(1,5,10,19,31,47,48,52)
+	req_one_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "ja" = (
@@ -4309,7 +4348,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "yardciv_bay_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -4570,7 +4610,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "yardciv_bay_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
@@ -5942,7 +5983,7 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
@@ -5950,6 +5991,10 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "lP" = (
@@ -6553,12 +6598,13 @@
 /area/maintenance/orbital/lower/fore)
 "na" = (
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor/glass,
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "nb" = (
@@ -7051,13 +7097,15 @@
 "ob" = (
 /obj/machinery/door/airlock/highsecurity{
 	name = "AI Backup Generator";
-	req_one_access = list(16,52,56)
+	req_one_access = null
 	},
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/telecomms)
 "oc" = (
@@ -7328,7 +7376,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/effect/map_helper/airlock/sensor/int_sensor,
@@ -8125,7 +8174,7 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
@@ -8133,6 +8182,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "qc" = (
@@ -8148,9 +8198,13 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "qe" = (
@@ -8574,7 +8628,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hazmat Suit Storage";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -8582,6 +8636,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "qO" = (
@@ -9096,8 +9151,10 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/door/airlock/maintenance/engi{
-	name = "Engineering Substation"
+	name = "Engineering Substation";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/offworld/orbital/station/halls/lower/port)
 "rF" = (
@@ -9192,9 +9249,10 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hazmat Suit Storage";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "rQ" = (
@@ -10191,8 +10249,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "tK" = (
@@ -10523,9 +10582,13 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "uu" = (
@@ -10769,7 +10832,10 @@
 	icon_state = "9-10"
 	},
 /obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/maintenance/engi,
+/obj/machinery/door/airlock/maintenance/engi{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/offworld/orbital/station/rust_backup_power)
 "uU" = (
@@ -10854,11 +10920,12 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_backup_power)
 "vc" = (
@@ -12365,12 +12432,13 @@
 	},
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Supply";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
 "ye" = (
@@ -12494,7 +12562,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Burn Chamber";
-	req_one_access = list(19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
@@ -12503,6 +12571,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/burn_chamber)
 "yo" = (
@@ -12532,7 +12601,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Burn Chamber";
-	req_one_access = list(19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
@@ -12541,6 +12610,7 @@
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/burn_chamber)
 "yq" = (
@@ -13786,11 +13856,15 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Break Room";
-	req_one_access = list(1,5,19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "At" = (
@@ -14040,11 +14114,15 @@
 	},
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Break Room";
-	req_one_access = list(1,5,19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "AV" = (
@@ -14170,7 +14248,7 @@
 "Bf" = (
 /obj/machinery/door/airlock/glass_external{
 	name = "Bomb Range Access";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
@@ -14188,6 +14266,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/bomb_test_range)
 "Bg" = (
@@ -15119,8 +15198,11 @@
 /area/offworld/orbital/phoronics)
 "CH" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/maintenance/engi,
+/obj/machinery/door/airlock/maintenance/engi{
+	req_one_access = null
+	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/maintenance/orbital/lower/starboard)
 "CI" = (
@@ -15150,9 +15232,10 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics EVA";
-	req_one_access = list(1,5,19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/airlock)
 "CL" = (
@@ -15561,10 +15644,11 @@
 	locked = 1;
 	name = "Reactor Core";
 	rad_insulation = 0;
-	req_access = list(11)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "Do" = (
@@ -15863,7 +15947,9 @@
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "DP" = (
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
@@ -15897,7 +15983,9 @@
 /turf/space,
 /area/space)
 "DT" = (
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
 	pixel_x = 9;
 	dir = 4;
@@ -15923,9 +16011,13 @@
 	},
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Break Room";
-	req_one_access = list(1,5,19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "DW" = (
@@ -16147,11 +16239,15 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics";
-	req_one_access = list(1,5,19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics)
 "Ek" = (
@@ -16276,11 +16372,15 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics";
-	req_one_access = list(1,5,19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics)
 "Es" = (
@@ -16681,11 +16781,13 @@
 /area/offworld/orbital/phoronics/gas_storage)
 "EZ" = (
 /obj/machinery/door/airlock/highsecurity{
-	req_one_access = list(19,24,40);
+	req_one_access = null;
 	name = "Gas Storage"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "Fa" = (
@@ -16699,10 +16801,12 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/highsecurity{
-	req_one_access = list(19,24,40);
+	req_one_access = null;
 	name = "Gas Storage"
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "Fb" = (
@@ -18117,7 +18221,11 @@
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "HV" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/maintenance/cargo,
+/obj/machinery/door/airlock/maintenance/cargo{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/aft)
 "HW" = (
@@ -18760,9 +18868,13 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "Jb" = (
@@ -19130,11 +19242,14 @@
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/aft)
 "JJ" = (
-/obj/machinery/door/airlock/maintenance/engi,
+/obj/machinery/door/airlock/maintenance/engi{
+	req_one_access = null
+	},
 /obj/machinery/door/firedoor,
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_backup_power)
 "JK" = (
@@ -19367,7 +19482,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
@@ -19616,7 +19732,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/structure/sign/christmas/wreath{
@@ -19658,7 +19775,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/structure/cable/green{
@@ -20193,7 +20311,7 @@
 	},
 /obj/machinery/door/airlock/glass_mining{
 	name = "Xenoarcheology Tank Storage";
-	req_one_access = list(1,5,19,48)
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
 /obj/structure/sign/christmas/wreath,
@@ -20203,6 +20321,11 @@
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "LA" = (
@@ -20347,7 +20470,7 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/glass_mining{
 	name = "Xenoarcheology Equipment Storage";
-	req_one_access = list(1,5,19,48)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
 /obj/structure/sign/christmas/lights{
@@ -20356,6 +20479,11 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "LL" = (
@@ -20419,7 +20547,7 @@
 	},
 /obj/machinery/door/airlock/glass_mining{
 	name = "Xenoarcheology Equipment Storage";
-	req_one_access = list(1,5,19,48)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
 /obj/structure/sign/christmas/lights{
@@ -20428,6 +20556,11 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "LP" = (
@@ -20591,12 +20724,17 @@
 	},
 /obj/machinery/door/airlock/glass_mining{
 	name = "Xenoarcheology";
-	req_one_access = list(1,5,19,48)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/xenoarcheology)
 "Mb" = (
@@ -21017,11 +21155,16 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_mining{
 	name = "Xenoarcheology";
-	req_one_access = list(1,5,19,48)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/xenoarcheology)
 "MH" = (
@@ -21048,12 +21191,16 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "MJ" = (
@@ -21234,8 +21381,10 @@
 	dir = 8
 	},
 /obj/machinery/door/airlock/maintenance/engi{
-	name = "Engineering Substation"
+	name = "Engineering Substation";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "Nb" = (
@@ -21286,7 +21435,7 @@
 	},
 /obj/machinery/door/airlock/glass_mining{
 	name = "Isolation A";
-	req_one_access = list(19,48)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
@@ -21295,6 +21444,8 @@
 	dir = 1
 	},
 /obj/structure/sign/christmas/lights,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_a)
 "Nh" = (
@@ -21647,12 +21798,16 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "NL" = (
@@ -21731,7 +21886,7 @@
 	},
 /obj/machinery/door/airlock/glass_mining{
 	name = "Isolation B";
-	req_one_access = list(19,48)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
 /obj/structure/sign/christmas/lights{
@@ -21740,6 +21895,8 @@
 /obj/structure/sign/christmas/lights{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_b)
 "NR" = (
@@ -21772,7 +21929,7 @@
 	},
 /obj/machinery/door/airlock/glass_mining{
 	name = "Isolation C";
-	req_one_access = list(19,48)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
 /obj/structure/sign/christmas/lights{
@@ -21781,6 +21938,8 @@
 /obj/structure/sign/christmas/lights{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_c)
 "NU" = (
@@ -22297,10 +22456,14 @@
 /area/offworld/orbital/station/beam_emitter)
 "OX" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/maintenance/cargo,
+/obj/machinery/door/airlock/maintenance/cargo{
+	req_one_access = null
+	},
 /obj/structure/sign/christmas/wreath{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/maintenance/orbital/lower/aft)
 "OZ" = (
@@ -22608,9 +22771,13 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Break Room";
-	req_one_access = list(1,5,19,24,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "QD" = (
@@ -23088,7 +23255,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
@@ -23142,11 +23310,15 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "Sy" = (
@@ -23247,8 +23419,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "SR" = (
@@ -23295,7 +23468,7 @@
 /area/offworld/orbital/station/beam_emitter)
 "Tb" = (
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
@@ -23307,6 +23480,7 @@
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "Tg" = (
@@ -23453,11 +23627,12 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "TD" = (
@@ -23775,7 +23950,7 @@
 /obj/machinery/door/firedoor,
 /obj/structure/sign/christmas/wreath,
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -23783,6 +23958,7 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/grav_gen_entry)
 "Um" = (
@@ -23816,12 +23992,13 @@
 	icon_state = "2-9"
 	},
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/grav_gen_entry)
 "Ur" = (
@@ -23944,7 +24121,7 @@
 /area/offworld/orbital/station/rust_control)
 "UC" = (
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/cable/cyan{
 	icon_state = "4-8"
@@ -23961,6 +24138,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/grav_gen)
 "UD" = (
@@ -24147,7 +24325,7 @@
 /area/offworld/orbital/station/grav_gen_entry)
 "UU" = (
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/cable/cyan{
 	icon_state = "4-8"
@@ -24164,6 +24342,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/grav_gen_entry)
 "UV" = (
@@ -24286,8 +24465,10 @@
 /area/offworld/orbital/station/halls/lower/fore)
 "Vj" = (
 /obj/machinery/door/airlock/maintenance/engi{
-	name = "Engineering Substation"
+	name = "Engineering Substation";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/aft)
 "Vk" = (
@@ -24458,8 +24639,10 @@
 /area/maintenance/orbital/lower/starboard)
 "VD" = (
 /obj/machinery/door/airlock/maintenance/engi{
-	name = "Engineering Substation"
+	name = "Engineering Substation";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/starboard)
 "VE" = (
@@ -24733,11 +24916,12 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(1,5,10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "Ws" = (

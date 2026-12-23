@@ -21,7 +21,9 @@
 /area/submap/outpost21/structure_generic/alienshipa)
 "ac" = (
 /obj/machinery/door/airlock/alien/blue/public{
-	name = "alien airlock"
+	name = "alien airlock";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/effect/mine/lube{
 	camo_net = 1
@@ -431,7 +433,9 @@
 /area/submap/outpost21/structure_generic/alienshipa)
 "CA" = (
 /obj/machinery/door/airlock/alien/blue/public{
-	name = "alien airlock"
+	name = "alien airlock";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/fans/hardlight/colorable/abductor,
 /turf/simulated/shuttle/floor/alien/blue{
@@ -678,7 +682,9 @@
 /area/submap/outpost21/structure_generic/alienshipa)
 "St" = (
 /obj/machinery/door/airlock/alien/blue/public{
-	name = "alien airlock"
+	name = "alien airlock";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/fans/hardlight/colorable/abductor,
 /turf/simulated/shuttle/floor/alienplating/blue{

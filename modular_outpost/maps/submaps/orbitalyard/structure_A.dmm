@@ -24,7 +24,10 @@
 /turf/simulated/floor/tiled/white/airless,
 /area/submap/outpost21/structure_generic)
 "cA" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_access = null;
+	req_one_access = null
+	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor/tiled/airless,
@@ -80,7 +83,10 @@
 /turf/simulated/floor/tiled/airless,
 /area/submap/outpost21/structure_generic)
 "fp" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_access = null;
+	req_one_access = null
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -124,7 +130,10 @@
 /turf/simulated/floor/tiled/white/airless,
 /area/submap/outpost21/structure_generic)
 "hc" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_access = null;
+	req_one_access = null
+	},
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor/tiled/airless,
 /area/submap/outpost21/structure_generic)
@@ -160,7 +169,10 @@
 /turf/simulated/floor/tiled/airless,
 /area/submap/outpost21/structure_generic)
 "iV" = (
-/obj/machinery/door/airlock/maintenance/medical,
+/obj/machinery/door/airlock/maintenance/medical{
+	req_access = null;
+	req_one_access = null
+	},
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor,
 /area/submap/outpost21/structure_generic)
@@ -225,7 +237,9 @@
 /area/submap/outpost21/structure_generic)
 "mx" = (
 /obj/machinery/door/airlock/silver{
-	name = "Toilet"
+	name = "Toilet";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/white/airless,
 /area/submap/outpost21/structure_generic)
@@ -478,7 +492,10 @@
 /turf/simulated/floor/airless,
 /area/submap/outpost21/structure_generic)
 "wc" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/disposalpipe/segment,
@@ -597,7 +614,10 @@
 /turf/simulated/floor/airless,
 /area/submap/outpost21/structure_generic)
 "Cw" = (
-/obj/machinery/door/airlock/maintenance/medical,
+/obj/machinery/door/airlock/maintenance/medical{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor,
 /area/submap/outpost21/structure_generic)
 "CL" = (
@@ -851,7 +871,10 @@
 /turf/simulated/floor/airless,
 /area/submap/outpost21/structure_generic)
 "Xf" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/airless,
@@ -912,7 +935,10 @@
 /turf/simulated/floor/tiled/airless,
 /area/submap/outpost21/structure_generic)
 "YU" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/submap/outpost21/structure_generic)
 "YW" = (

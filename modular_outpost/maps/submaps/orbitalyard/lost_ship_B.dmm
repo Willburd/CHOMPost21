@@ -245,8 +245,9 @@
 "mI" = (
 /obj/machinery/atmospherics/pipe/simple/visible,
 /obj/machinery/door/airlock/hatch{
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/red,
 /area/submap/outpost21/structure_generic/lostshipb)
 "mJ" = (
@@ -495,8 +496,9 @@
 "yv" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/hatch{
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/red,
 /area/submap/outpost21/structure_generic/lostshipb)
 "yz" = (
@@ -734,7 +736,9 @@
 "Jk" = (
 /obj/machinery/door/airlock/glass_external/public{
 	locked = 1;
-	icon_state = "door_locked"
+	icon_state = "door_locked";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/airless,
 /area/submap/outpost21/structure_generic/lostshipb)
@@ -919,8 +923,9 @@
 /area/submap/outpost21/structure_generic/lostshipb)
 "Pj" = (
 /obj/machinery/door/airlock/hatch{
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/outpost21/structure_generic/lostshipb)
 "Pz" = (
@@ -946,11 +951,12 @@
 "PY" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/hatch{
-	req_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/blue{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/red,
 /area/submap/outpost21/structure_generic/lostshipb)
 "Qi" = (
@@ -1134,9 +1140,10 @@
 "ZN" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/hatch{
-	req_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/blue,
+/obj/effect/mapping_helpers/airlock/access/all/event/alien,
 /turf/simulated/floor/tiled/red,
 /area/submap/outpost21/structure_generic/lostshipb)
 

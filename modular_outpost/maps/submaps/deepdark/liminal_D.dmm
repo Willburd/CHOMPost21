@@ -67,7 +67,10 @@
 /area/mine/explored/muriki/cave/deepdark)
 "gm" = (
 /obj/structure/disposalpipe/segment,
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/effect/landmark/electrify_door/ten,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)
@@ -103,7 +106,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/item/grenade/concussion,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)
@@ -176,7 +182,10 @@
 /area/submap/outpost21/cave_liminal_D)
 "nz" = (
 /obj/structure/disposalpipe/segment,
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)
 "nP" = (
@@ -344,7 +353,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/effect/landmark/electrify_door/ten,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)
@@ -383,7 +395,10 @@
 /area/submap/outpost21/cave_liminal_D)
 "Je" = (
 /obj/structure/disposalpipe/segment,
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/effect/decal/cleanable/blood/tracks/suspicious,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)
@@ -401,7 +416,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/item/grenade/spawnergrenade/manhacks,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)
@@ -418,7 +436,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)
 "Oy" = (
@@ -540,7 +561,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /obj/effect/landmark/electrify_door/fifty,
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/submap/outpost21/cave_liminal_D)

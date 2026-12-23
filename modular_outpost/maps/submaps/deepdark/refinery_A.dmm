@@ -108,7 +108,10 @@
 /turf/simulated/floor,
 /area/mine/explored/muriki/cave/deepdark)
 "pv" = (
-/obj/machinery/door/airlock/maintenance/common,
+/obj/machinery/door/airlock/maintenance/common{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/mine/explored/muriki/cave/deepdark)
 "pV" = (
@@ -147,7 +150,10 @@
 /turf/simulated/floor/tiled/techmaint,
 /area/mine/explored/muriki/cave/deepdark)
 "vJ" = (
-/obj/machinery/door/airlock/maintenance/common,
+/obj/machinery/door/airlock/maintenance/common{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)
 "wh" = (
@@ -311,7 +317,9 @@
 	},
 /obj/machinery/door/firedoor/multi_tile,
 /obj/machinery/door/airlock/multi_tile/metal/mait{
-	name = "Chemical Refinery"
+	name = "Chemical Refinery";
+	req_access = null;
+	req_one_access = null    
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/mine/explored/muriki/cave/deepdark)
@@ -323,7 +331,10 @@
 /turf/simulated/floor,
 /area/mine/explored/muriki/cave/deepdark)
 "Uh" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null    
+	},
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)
 "Vp" = (

@@ -72,7 +72,8 @@
 "cC" = (
 /obj/machinery/door/airlock{
 	name = "Bar Backroom";
-	req_access = list(25)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor/wood,
@@ -220,7 +221,9 @@
 "lt" = (
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
-	name = "Bar"
+	name = "Bar";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/multi_tile{
 	dir = 2
@@ -296,7 +299,8 @@
 "oc" = (
 /obj/machinery/door/airlock/maintenance{
 	name = "Bar Maintenance";
-	req_access = list(25)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor/plating,
@@ -431,7 +435,8 @@
 "vJ" = (
 /obj/machinery/door/airlock/maintenance{
 	name = "Kitchen Maintenance";
-	req_access = list(28)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
 /turf/simulated/floor,
@@ -453,7 +458,8 @@
 	},
 /obj/machinery/door/airlock/glass{
 	name = "Kitchen";
-	req_access = list(28)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/white,
@@ -921,7 +927,9 @@
 /area/submap/outpost21/yawn_A)
 "Vx" = (
 /obj/machinery/door/airlock{
-	name = "Unisex Restrooms"
+	name = "Unisex Restrooms";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor/tiled/freezer,
@@ -935,7 +943,8 @@
 /area/submap/outpost21/yawn_A)
 "Xp" = (
 /obj/machinery/door/airlock/maintenance{
-	req_access = list(12)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/border_only,
 /turf/simulated/floor,
