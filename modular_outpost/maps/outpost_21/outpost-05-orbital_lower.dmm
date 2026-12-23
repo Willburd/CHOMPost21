@@ -5773,7 +5773,6 @@
 /obj/machinery/door/window/westleft{
 	name = "Server Room";
 	opacity = 1;
-	req_access = list(30);
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden{
@@ -14324,7 +14323,9 @@
 	req_access = list(8);
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/bomb_test_range)
 "Bl" = (

@@ -6379,7 +6379,9 @@
 	},
 /obj/effect/floor_decal/industrial/loading/red,
 /obj/effect/step_trigger/dephase_shadekin,
-/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec{
 	icon_state = "milspec_outerhull"
 	},
@@ -7398,7 +7400,9 @@
 /obj/structure/bed/chair/bay/shuttle{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/specops/centcom)
 "oz" = (
@@ -11831,7 +11835,9 @@
 	dir = 1
 	},
 /obj/effect/step_trigger/dephase_shadekin,
-/obj/effect/mapping_helpers/airlock/access/any/admin/specops,
+/obj/effect/mapping_helpers/airlock/access/any/admin/specops{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/milspec{
 	icon_state = "milspec_outerhull"
 	},
