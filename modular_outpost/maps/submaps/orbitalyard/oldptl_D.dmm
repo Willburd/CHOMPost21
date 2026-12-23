@@ -1318,8 +1318,7 @@
 	dir = 8
 	},
 /obj/machinery/door/window{
-	dir = 1;
-	req_one_access = list(31,48)
+	dir = 1
 	},
 /obj/structure/window/reinforced{
 	dir = 4
@@ -1536,7 +1535,7 @@
 /area/submap/outpost21/yard_generic)
 "nM" = (
 /obj/item/frame/light,
-/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "nN" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -1761,8 +1760,7 @@
 	dir = 8
 	},
 /obj/machinery/door/window{
-	dir = 1;
-	req_one_access = list(31,48)
+	dir = 1
 	},
 /obj/structure/window/reinforced{
 	dir = 4
@@ -1817,7 +1815,7 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
-/turf/simulated/shuttle/floor/voidcraft/light/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/light/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "pK" = (
 /obj/structure/table/standard,
@@ -2185,7 +2183,7 @@
 	dir = 1
 	},
 /obj/structure/window/plastitanium,
-/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
+/turf/simulated/floor,
 /area/submap/outpost21/yard_generic)
 "sJ" = (
 /obj/structure/window/reinforced{
@@ -3097,7 +3095,7 @@
 /obj/structure/handrail{
 	dir = 4
 	},
-/turf/simulated/shuttle/floor/voidcraft/light/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/light/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "Aq" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -3145,7 +3143,7 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "AB" = (
 /obj/structure/railing{
@@ -3166,7 +3164,7 @@
 /area/submap/outpost21/yard_generic)
 "AH" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
-/turf/simulated/shuttle/floor/voidcraft/light/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/light/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "AP" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -3487,7 +3485,7 @@
 /area/submap/outpost21/yard_generic)
 "DJ" = (
 /obj/random/maintenance/engineering,
-/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "DM" = (
 /obj/structure/lattice,
@@ -3615,7 +3613,7 @@
 "Fh" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/random/maintenance/engineering,
-/turf/simulated/shuttle/floor/voidcraft/light/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/light/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "Fi" = (
 /obj/machinery/door/firedoor,
@@ -3874,7 +3872,7 @@
 /obj/structure/handrail{
 	dir = 8
 	},
-/turf/simulated/shuttle/floor/voidcraft/light/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/light/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "HK" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
@@ -4255,7 +4253,7 @@
 /turf/simulated/floor/tiled/milspec,
 /area/submap/outpost21/yard_generic)
 "Lo" = (
-/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "Lv" = (
 /obj/item/weldingtool,
@@ -4345,7 +4343,7 @@
 /obj/structure/bed/chair/shuttle_padded{
 	dir = 8
 	},
-/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "Ms" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -5009,7 +5007,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
-/turf/simulated/shuttle/floor/voidcraft/light/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/light/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "Th" = (
 /obj/machinery/door/airlock/silver{
@@ -5655,7 +5653,7 @@
 /obj/structure/bed/chair/shuttle_padded{
 	dir = 4
 	},
-/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/airless,
+/turf/simulated/shuttle/floor/voidcraft/dark/turfpack/station,
 /area/submap/outpost21/yard_generic)
 "Zc" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,

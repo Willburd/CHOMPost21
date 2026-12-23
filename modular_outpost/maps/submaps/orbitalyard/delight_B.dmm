@@ -235,8 +235,7 @@
 "cL" = (
 /obj/structure/table/glass,
 /obj/machinery/door/window/southright{
-	dir = 1;
-	req_access = list(5)
+	dir = 1
 	},
 /turf/simulated/floor/tiled/eris/white/bluecorner/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -513,8 +512,7 @@
 /obj/structure/table/steel_reinforced,
 /obj/machinery/door/window/northright{
 	dir = 2;
-	name = "Cargo Ordering";
-	req_access = list(50)
+	name = "Cargo Ordering"
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/monotile/turfpack/airless,
@@ -1551,8 +1549,7 @@
 	pixel_y = 7
 	},
 /obj/machinery/door/window/westright{
-	name = "Engineering Reception Desk";
-	req_access = list(10)
+	name = "Engineering Reception Desk"
 	},
 /obj/item/pen/blue{
 	pixel_x = 4;
@@ -1873,8 +1870,7 @@
 "xQ" = (
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/westleft{
-	name = "Engineering Reception Desk";
-	req_access = list(10)
+	name = "Engineering Reception Desk"
 	},
 /obj/item/folder/yellow,
 /turf/simulated/floor/tiled/eris/dark/gray_platform,
@@ -2001,8 +1997,7 @@
 /obj/item/clothing/shoes/magboots,
 /obj/item/clothing/shoes/magboots,
 /obj/machinery/door/window/northleft{
-	name = "Engineering Hardsuits";
-	req_access = list(11)
+	name = "Engineering Hardsuits"
 	},
 /obj/structure/window/reinforced{
 	dir = 8
@@ -2060,8 +2055,7 @@
 	layer = 2.6
 	},
 /obj/machinery/door/window/northleft{
-	name = "Atmospherics Hardsuits";
-	req_access = list(24)
+	name = "Atmospherics Hardsuits"
 	},
 /obj/item/clothing/shoes/magboots,
 /obj/item/clothing/shoes/magboots,
@@ -2679,8 +2673,7 @@
 "Jb" = (
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Jetpack Storage";
-	req_one_access = list(11,24)
+	name = "Jetpack Storage"
 	},
 /obj/structure/table/rack{
 	dir = 8;
@@ -3198,8 +3191,7 @@
 	},
 /obj/machinery/door/window/westleft{
 	dir = 4;
-	name = "Chemistry";
-	req_one_access = list(33)
+	name = "Chemistry"
 	},
 /obj/structure/table/reinforced,
 /turf/simulated/floor/tiled/eris/white/bluecorner/turfpack/airless,
@@ -3658,8 +3650,7 @@
 /obj/item/clothing/shoes/magboots,
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Engineering Hardsuits";
-	req_one_access = list(11)
+	name = "Engineering Hardsuits"
 	},
 /obj/structure/window/reinforced{
 	dir = 4

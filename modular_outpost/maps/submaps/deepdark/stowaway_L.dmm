@@ -66,7 +66,6 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/brigdoor/eastright{
 	name = "Research and Development Desk";
-	req_one_access = list(47);
 	req_access = null;
 	dir = 1
 	},
@@ -242,7 +241,6 @@
 "sq" = (
 /obj/machinery/vending/cargo_resale/sci,
 /obj/machinery/door/window/brigdoor/northleft{
-	req_one_access = list(47);
 	req_access = null
 	},
 /obj/structure/window/reinforced{

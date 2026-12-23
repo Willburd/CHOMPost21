@@ -173,9 +173,7 @@
 /obj/structure/table/rack,
 /obj/machinery/door/window/westright{
 	dir = 2;
-	name = "EVA Suit Storage";
-	req_access = newlist();
-	req_one_access = list(5,18)
+	name = "EVA Suit Storage"
 	},
 /obj/structure/window/reinforced{
 	dir = 8
@@ -410,8 +408,7 @@
 	},
 /obj/machinery/door/window/westright{
 	dir = 2;
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/shoes/magboots,
@@ -459,8 +456,7 @@
 	base_state = "left";
 	dir = 2;
 	icon_state = "left";
-	name = "Medical Reception";
-	req_access = list(5)
+	name = "Medical Reception"
 	},
 /turf/simulated/floor/tiled/white,
 /area/submap/outpost21/cave_red_B)
@@ -550,8 +546,7 @@
 	},
 /obj/machinery/door/window/westleft{
 	dir = 2;
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/shoes/magboots,
@@ -977,8 +972,7 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/southright{
 	dir = 8;
-	name = "Chemistry Desk";
-	req_access = list(33)
+	name = "Chemistry Desk"
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/northright{
@@ -1175,14 +1169,12 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/southright{
 	dir = 4;
-	name = "Chemistry Desk";
-	req_access = list(33)
+	name = "Chemistry Desk"
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/southright{
 	dir = 8;
-	name = "Chemistry Desk";
-	req_access = list(33)
+	name = "Chemistry Desk"
 	},
 /obj/effect/floor_decal/corner/blue/borderfull,
 /turf/simulated/floor/tiled/old_cargo/white,
