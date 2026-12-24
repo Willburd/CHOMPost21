@@ -72,7 +72,7 @@
 		return TRUE
 	switch(action)
 		if("Edit")
-			var/n = tgui_input_text(ui.user, "Please enter message", name, notehtml, multiline = TRUE, prevent_enter = TRUE)
+			var/n = tgui_input_text(ui.user, "Please enter message", name, notehtml, multiline = TRUE, prevent_enter = TRUE, encode = FALSE)
 			if(pda.loc == ui.user)
 				// Outpost 21 edit(port) begin - delete question
 				if(!n || n == "")
@@ -86,7 +86,7 @@
 				pda.close(ui.user)
 			return TRUE
 		if("Titleset")
-			var/n = tgui_input_text(ui.user, "Please enter title", name, notetitle, multiline = FALSE)
+			var/n = tgui_input_text(ui.user, "Please enter title", name, notetitle, multiline = FALSE, encode = FALSE)
 			if(pda.loc == ui.user)
 				notetitle = adminscrub(n)
 			else
