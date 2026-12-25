@@ -68,13 +68,16 @@
 
 /datum/job/lawyer/New()
 	. = ..()
-	alt_titles |= list(JOB_ALT_INTERNAL_AFFAIRS_DAMAGE_ASSESSMENT = /datum/alt_title/ia_damage_assesment, JOB_ALT_INTERNAL_AFFAIRS_CASUALTY_ANALYST = /datum/alt_title/ia_casualty_analyst)
+	alt_titles |= list(JOB_ALT_INTERNAL_AFFAIRS_DAMAGE_ASSESSMENT = /datum/alt_title/ia_damage_assesment, JOB_ALT_INTERNAL_AFFAIRS_CASUALTY_ANALYST = /datum/alt_title/ia_casualty_analyst, JOB_ALT_INTERNAL_AFFAIRS_SAFETY_INSPECTOR = /datum/alt_title/ia_safety_inspector)
 
 /datum/alt_title/ia_damage_assesment
 	title = JOB_ALT_INTERNAL_AFFAIRS_DAMAGE_ASSESSMENT
 
 /datum/alt_title/ia_casualty_analyst
 	title = JOB_ALT_INTERNAL_AFFAIRS_CASUALTY_ANALYST
+
+/datum/alt_title/ia_safety_inspector
+	title = JOB_ALT_INTERNAL_AFFAIRS_SAFETY_INSPECTOR
 
 
 /datum/job/entertainer/New()
