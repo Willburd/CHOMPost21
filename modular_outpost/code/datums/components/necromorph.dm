@@ -27,6 +27,11 @@
 	RegisterSignal(zombie, COMSIG_TAKING_FIRE_DAMAGE, PROC_REF(on_fire_damage))
 	RegisterSignal(zombie, COMSIG_TAKING_BRUTE_DAMAGE, PROC_REF(on_brute_damage))
 
+	//Statuses not handled by flags
+	RegisterSignal(zombie, COMSIG_LIVING_STATUS_CONFUSE, PROC_REF(on_confuse))
+	RegisterSignal(zombie, COMSIG_LIVING_STATUS_BLIND, PROC_REF(on_blind))
+	RegisterSignal(zombie, COMSIG_LIVING_STATUS_SLEEP, PROC_REF(on_sleep))
+
 	//Rarer types, such as Brain, Clone, Halloss
 	RegisterSignal(zombie, COMSIG_TAKING_BRAIN_DAMAGE, PROC_REF(on_brain_damage))
 	RegisterSignal(zombie, COMSIG_TAKING_CLONE_DAMAGE, PROC_REF(on_clone_damage))
@@ -48,6 +53,7 @@
 	zombie.setToxLoss(0)
 	zombie.SetBlinded(0, TRUE)
 	zombie.SetSleeping(0, TRUE)
+	zombie.SetConfused(0, TRUE)
 	zombie.hallucination = 0
 	zombie.eye_blurry = 0
 
@@ -62,13 +68,29 @@
 
 /datum/component/necromorph/UnregisterFromParent()
 	var/mob/living/carbon/human/zombie = parent
-	UnregisterSignal(zombie, list(COMSIG_EXTERNAL_ORGAN_PRE_DAMAGE_APPLICATION, COMSIG_INTERNAL_ORGAN_PRE_DAMAGE_APPLICATION, COMSIG_EXTERNAL_ORGAN_STANCE_DAMAGE_APPLICATION, COMSIG_EXTERNAL_ORGAN_GRASP_DAMAGE_APPLICATION, COMSIG_MOB_AFTER_APPLY_DAMAGE))
+	UnregisterSignal(zombie, list(	COMSIG_EXTERNAL_ORGAN_PRE_DAMAGE_APPLICATION, \
+									COMSIG_INTERNAL_ORGAN_PRE_DAMAGE_APPLICATION, \
+									COMSIG_EXTERNAL_ORGAN_STANCE_DAMAGE_APPLICATION, \
+									COMSIG_EXTERNAL_ORGAN_GRASP_DAMAGE_APPLICATION, \
+									COMSIG_MOB_AFTER_APPLY_DAMAGE))
 	if(issilicon(zombie))
 		UnregisterSignal(zombie, list(COMSIG_SILICON_EMP_ACT))
 
-	UnregisterSignal(zombie, list(COMSIG_TAKING_OXY_DAMAGE, COMSIG_TAKING_TOX_DAMAGE, COMSIG_TAKING_FIRE_DAMAGE, \
-	COMSIG_TAKING_BRUTE_DAMAGE, COMSIG_TAKING_BRAIN_DAMAGE, COMSIG_TAKING_CLONE_DAMAGE, COMSIG_TAKING_HALO_DAMAGE, \
-	COMSIG_LIVING_HEALTH_UPDATE, COMSIG_TAKING_APPLY_EFFECT, COMSIG_CHECK_FOR_GODMODE, COMSIG_BEING_ELECTROCUTED, COMSIG_EMBED_OBJECT))
+	UnregisterSignal(zombie, list(	COMSIG_TAKING_OXY_DAMAGE, \
+									COMSIG_TAKING_TOX_DAMAGE, \
+									COMSIG_TAKING_FIRE_DAMAGE, \
+									COMSIG_TAKING_BRUTE_DAMAGE, \
+									COMSIG_TAKING_BRAIN_DAMAGE, \
+									COMSIG_TAKING_CLONE_DAMAGE, \
+									COMSIG_TAKING_HALO_DAMAGE, \
+									COMSIG_LIVING_STATUS_CONFUSE, \
+									COMSIG_LIVING_STATUS_BLIND, \
+									COMSIG_LIVING_STATUS_SLEEP, \
+									COMSIG_LIVING_HEALTH_UPDATE, \
+									COMSIG_TAKING_APPLY_EFFECT, \
+									COMSIG_CHECK_FOR_GODMODE, \
+									COMSIG_BEING_ELECTROCUTED, \
+									COMSIG_EMBED_OBJECT))
 
 	zombie.status_flags |= CANSTUN | CANWEAKEN | CANPARALYSE
 	zombie.status_flags &= ~FAKEDEATH
@@ -156,11 +178,35 @@
 
 /datum/component/necromorph/proc/on_internal_damaged(mob/living/carbon/human/zombie, brute, burn, sharp, edge, used_weapon, forbidden_limbs, permutation, projectile)
 	SIGNAL_HANDLER
+	zombie.add_modifier(/datum/modifier/zombie_stumble, 2 SECONDS)
 	return COMPONENT_CANCEL_INTERNAL_ORGAN_DAMAGE
 
 /datum/component/necromorph/proc/on_brain_damage(mob/living/carbon/human/zombie, amount)
 	SIGNAL_HANDLER
+	zombie.add_modifier(/datum/modifier/zombie_stumble, 2 SECONDS)
 	return COMSIG_CANCEL_BRAIN_DAMAGE
+
+/datum/component/necromorph/proc/on_confuse(mob/living/carbon/human/zombie, amount, ignore_canstun)
+	SIGNAL_HANDLER
+	zombie.add_modifier(/datum/modifier/zombie_stumble, 2 SECONDS)
+	return COMPONENT_NO_STUN
+
+/datum/component/necromorph/proc/on_blind(mob/living/carbon/human/zombie, amount, ignore_canstun)
+	SIGNAL_HANDLER
+	zombie.add_modifier(/datum/modifier/zombie_stumble, 2 SECONDS)
+	return COMPONENT_NO_STUN
+
+/datum/component/necromorph/proc/on_sleep(mob/living/carbon/human/zombie, amount, ignore_canstun)
+	SIGNAL_HANDLER
+	zombie.add_modifier(/datum/modifier/zombie_stumble, 2 SECONDS)
+	return COMPONENT_NO_STUN
+
+/datum/modifier/zombie_stumble
+	name = "stumbling"
+	desc = "You've been knocked off balance!"
+	on_created_text = span_danger("You're knocked off balance! It's hard to move.")
+	stacks = MODIFIER_STACK_EXTEND
+	slowdown = 2
 
 /datum/component/necromorph/proc/on_oxygen_damage(mob/living/carbon/human/zombie, amount)
 	SIGNAL_HANDLER
