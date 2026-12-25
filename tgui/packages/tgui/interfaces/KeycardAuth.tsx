@@ -30,9 +30,11 @@ export const KeycardAuth = (props) => {
                       Select an event to trigger:
                     </Stack.Item>
                     <Stack.Item>
+                      {/* Outpost 21 edit begin - Delta alert from card slide console */}
                       <Button onClick={() => act('red_alert')}>
-                        Red alert
+                        Delta alert
                       </Button>
+                      {/* Outpost 21 edit end */}
                     </Stack.Item>
                     <Stack.Item>
                       <Button onClick={() => act('send_rteam')}>
