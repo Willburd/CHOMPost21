@@ -1,7 +1,7 @@
 /obj/machinery/computer/rdconsole_tg
 	var/filter_department = null
 	var/is_remote = FALSE
-
+	req_access = list(ACCESS_HEADS) // Needs command instead
 
 /obj/machinery/computer/rdconsole_tg/remote_locked
 	name = "Remote R&D Console"
