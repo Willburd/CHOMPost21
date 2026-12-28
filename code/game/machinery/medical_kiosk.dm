@@ -346,10 +346,9 @@
 	if(!user.mind)
 		return "<br>" + span_warning("Unable to perform full scan. Please see a medical professional.")
 
-	// Outpost 21 edit begin - VR kiosks tutorial
-	if(istype(get_area(src), /area/vr))
-		return "<br>" + span_warning("Backup simulation performed. Remember to backup when you leave virtual reality!")
-	// Outpost 21 edit end
+	if(isvrworld(get_area(src)))
+		return "<br>" + span_warning("Backup simulation performed. Remember to backup when you leave virtual reality!") // Outpost 21 edit - VR kiosks tutorial
+		// return "<br>" + span_danger("Incompatible database configuration error: A Transcore Mind and Body Resource Management server could not be detected.")
 
 	/* Outpost 21 edit - Nif removal
 	var/nif = user.nif

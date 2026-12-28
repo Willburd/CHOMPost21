@@ -1,4 +1,4 @@
-#define MAX_ENTRY_MESSAAGES 20
+#define MAX_ENTRY_MESSAGES 20
 #define ENTRY_MESSAGE_INTERVAL 1 SECOND
 
 //
@@ -91,7 +91,8 @@
 	var/count_items_for_sprite = FALSE
 	var/item_multiplier = 1
 	var/health_impacts_size = TRUE
-	var/resist_triggers_animation = TRUE
+	var/resist_triggers_animation = SQUIRM_NORMAL
+	var/tmp/static/list/resist_modes = list(SQUIRM_NONE,SQUIRM_NORMAL,SQUIRM_ABSORB,SQUIRM_BOTH)
 	var/size_factor_for_sprite = 1
 	var/belly_sprite_to_affect = "stomach"
 	var/datum/sprite_accessory/tail/tail_to_change_to = FALSE
@@ -276,6 +277,7 @@
 	var/last_transfer_log = 0				// Prevent server message spam!
 	var/next_transfer_log = 0				// Prevent server message spam!
 	var/entrance_log_count = 0				// Entrance count before spawm
+	var/vore_pref_type_flags = VORE_TYPE_FLAG_ORAL		// Vore type and special attributes for user flagging used for pref checking
 	flags = NOREACT|REMOTEVIEW_ON_ENTER		// We dont want bellies to start bubling nonstop due to people mixing when transfering and making different reagents
 
 //For serialization, keep this updated, required for bellies to save correctly.
@@ -284,6 +286,7 @@
 	"name",
 	"desc",
 	"display_name",
+	"vore_pref_type_flags",
 	"absorbed_desc",
 	"message_mode",
 	"vore_sound",
@@ -514,8 +517,13 @@
 		STOP_PROCESSING(SSobj, src)
 	else
 		STOP_PROCESSING(SSbellies, src)
-	owner?.vore_organs?.Remove(src)
-	owner = null
+	if(owner)
+		/* Outpost 21 edit - Disable soulgems
+		if(owner.soulgem?.linked_belly == src)
+			owner.soulgem.update_linked_belly(null)
+		*/
+		owner.vore_organs?.Remove(src)
+		owner = null
 	for(var/mob/observer/G in src)
 		G.forceMove(get_turf(src)) //ported from CHOMPStation PR#7132
 	return ..()
@@ -560,7 +568,7 @@
 			if(world.time >= next_transfer_log)
 				to_chat(owner,span_vnotice("[thing] slides into your [lowertext(get_belly_name())]."))
 				entrance_log_count++
-				if(entrance_log_count >= MAX_ENTRY_MESSAAGES)
+				if(entrance_log_count >= MAX_ENTRY_MESSAGES)
 					next_transfer_log = world.time + ENTRY_MESSAGE_INTERVAL
 					last_transfer_log = world.time
 
@@ -688,11 +696,12 @@
 		to_chat(M, span_notice("You slipped[ slipped_on ? " on the [slipped_on.name]" : ""]!"))
 		playsound(M.loc, 'sound/misc/slip.ogg', clamp(15 + (2.5 * weaken_amount), 25, 75), 1, -1) //Slip volume scales with slip strength
 
+	SEND_SIGNAL(M, COMSIG_ON_LIVING_SLIP, M, weaken_amount, slipped_on, lube, slip_dist)
+
 	//At this point, we're getting into doing the actual slip
 	if(force_drop)
 		M.drop_both_hands()
 
-	SEND_SIGNAL(M, COMSIG_ON_LIVING_SLIP, M, weaken_amount, slipped_on, lube, slip_dist)
 
 // Release all contents of this belly into the owning mob's location.
 // If that location is another mob, contents are transferred into whichever of its bellies the owning mob is in.
@@ -845,6 +854,9 @@
 		var/mob/mob_prey = prey
 		if(owner.stat == DEAD)
 			return
+		if(!((mob_prey.vore_pref_type_flags & vore_pref_type_flags) == vore_pref_type_flags))
+			to_chat(owner, span_vwarning("Vore type preferences do not align!"))
+			return
 		if(mob_prey.buckled)
 			mob_prey.buckled.unbuckle_mob()
 		if(mob_prey.ckey)
@@ -890,8 +902,7 @@
 		M.tf_mob_holder.enabled = TRUE
 		M.tf_mob_holder.loc = M.loc
 		M.tf_mob_holder.forceMove(M.loc)
-		QDEL_LIST_NULL(M.tf_mob_holder.vore_organs)
-		M.tf_mob_holder.vore_organs = list()
+		QDEL_LIST(M.tf_mob_holder.vore_organs)
 		M.tf_mob_holder.mob_belly_transfer(M)
 
 	if(M.tf_mob_holder)
@@ -1139,7 +1150,7 @@
 //Transfers contents from one belly to another
 /obj/belly/proc/transfer_contents(atom/movable/content, obj/belly/target, silent = FALSE)
 	if(!(content in src) || !istype(target))
-		return
+		return FALSE
 	content.belly_cycles = 0
 	var/old_entrance_logs = target.entrance_logs
 	if(silent)
@@ -1156,6 +1167,26 @@
 	items_preserved -= content
 	if(!silent)
 		handle_visual_update()
+	return TRUE
+
+//Transfers contents from one belly to the robot's sleeper
+/obj/belly/proc/transfer_to_sleeper(atom/movable/content, obj/item/dogborg/sleeper/target)
+	if(!(content in src) || !istype(target))
+		return FALSE
+	if(!ishuman(content) && (!isitem(content) || !target.compactor))
+		to_chat(owner, span_warning("Your [target.name] can't contain this."))
+		return FALSE
+	if(ishuman(content) && target.patient)
+		to_chat(owner, span_warning("Your [target.name] already contains a patient."))
+		return FALSE
+	if(length(target.contents) >= target.max_item_count)
+		to_chat(owner, span_warning("Your [target.name] is full. Eject or process contents to continue."))
+		return FALSE
+	content.belly_cycles = 0
+	content.forceMove(target)
+	items_preserved -= content
+	handle_visual_update()
+	return TRUE
 
 /obj/belly/proc/handle_visual_update()
 	owner.updateVRPanel()
@@ -1347,6 +1378,7 @@
 	dupe.name = name
 	dupe.desc = desc
 	dupe.display_name = display_name
+	dupe.vore_pref_type_flags = vore_pref_type_flags
 	dupe.message_mode = message_mode
 	dupe.absorbed_desc = absorbed_desc
 	dupe.vore_sound = vore_sound
@@ -1876,5 +1908,5 @@
 /obj/belly/proc/toggle_displayed_message_flags(flags_to_set)
 	displayed_message_flags ^= flags_to_set
 
-#undef MAX_ENTRY_MESSAAGES
+#undef MAX_ENTRY_MESSAGES
 #undef ENTRY_MESSAGE_INTERVAL

@@ -536,25 +536,29 @@
 /area/muriki/crew/bunker_deep/main)
 "abk" = (
 /obj/machinery/door/airlock/glass_command{
-	name = "Emergency Alerts"
+	name = "Emergency Alerts";
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/dark,
 /area/muriki/crew/bunker_deep/comm)
 "abl" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Emergency Treatment";
-	req_one_access = list(5,45,52)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/surgery,
 /turf/simulated/floor/tiled/techfloor,
 /area/muriki/crew/bunker_deep/med)
 "abm" = (
@@ -2881,6 +2885,12 @@
 	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)
+"agQ" = (
+/obj/effect/abstract/horror_cave_warp,
+/turf/simulated/mineral/floor/turfpack/muriki{
+	ignore_mapgen = 1
+	},
+/area/mine/unexplored/muriki/cave/deepdark)
 "agR" = (
 /turf/simulated/flesh/indestructable,
 /area/muriki/processor/depths)
@@ -3137,6 +3147,15 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/muriki/crew/bunker_deep/main)
+"ahI" = (
+/obj/random/aberration,
+/turf/simulated/mineral/alt/turfpack/muriki,
+/area/mine/unexplored/muriki/cave/deepdark)
+"ahJ" = (
+/obj/effect/zone_divider,
+/obj/random/aberration,
+/turf/simulated/mineral/alt/turfpack/muriki,
+/area/mine/unexplored/muriki/cave/deepdark)
 "amr" = (
 /obj/effect/map_effect/interval/atmogland/bodyheat,
 /obj/effect/mist,
@@ -6598,7 +6617,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -9153,7 +9172,7 @@ bHg
 bHg
 fMG
 fMG
-fMG
+agQ
 fMG
 fMG
 fMG
@@ -13043,7 +13062,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -13078,7 +13097,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -14206,7 +14225,7 @@ bHg
 bHg
 fMG
 fMG
-fMG
+agQ
 bHg
 bHg
 bHg
@@ -14793,7 +14812,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -18546,7 +18565,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -19967,7 +19986,7 @@ fMG
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -20122,7 +20141,7 @@ bHg
 bHg
 bHg
 fMG
-fMG
+agQ
 fMG
 fMG
 fMG
@@ -21300,7 +21319,7 @@ bHg
 bHg
 fMG
 fMG
-fMG
+agQ
 bHg
 bHg
 bHg
@@ -21392,7 +21411,7 @@ fMG
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -21494,7 +21513,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 fMG
@@ -22587,8 +22606,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -22748,10 +22767,10 @@ ahb
 ahb
 ahb
 ahb
-ahf
-ahf
-ahf
-ahf
+ahb
+ahb
+ahb
+ahb
 ahb
 ahb
 ahb
@@ -22910,10 +22929,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -23073,8 +23092,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -23092,7 +23111,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -23486,7 +23505,7 @@ bHg
 bHg
 bHg
 fMG
-fMG
+agQ
 fMG
 fMG
 bHg
@@ -24343,7 +24362,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -25556,7 +25575,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -26565,7 +26584,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -27004,7 +27023,7 @@ bHg
 bHg
 bHg
 fMG
-fMG
+agQ
 fMG
 fMG
 bHg
@@ -27159,7 +27178,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -28742,7 +28761,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -29840,7 +29859,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -30419,7 +30438,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -32485,7 +32504,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -32991,7 +33010,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -33879,7 +33898,7 @@ bHg
 bHg
 bHg
 bHg
-fMG
+agQ
 fMG
 fMG
 bHg
@@ -34363,7 +34382,7 @@ bHg
 ahb
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 fMG
@@ -35699,7 +35718,7 @@ ahb
 ahb
 ahb
 ahb
-ahb
+ahJ
 ahb
 ahb
 ahb
@@ -36644,7 +36663,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -37199,7 +37218,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -38186,7 +38205,7 @@ bHg
 bHg
 bHg
 fMG
-fMG
+agQ
 fMG
 fMG
 fMG
@@ -38903,7 +38922,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -39042,7 +39061,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -39649,7 +39668,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -39770,7 +39789,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -42678,7 +42697,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -43584,7 +43603,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -43961,7 +43980,7 @@ bHg
 ahb
 bHg
 fMG
-fMG
+agQ
 bHg
 bHg
 bHg
@@ -44009,7 +44028,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -44091,7 +44110,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -44833,7 +44852,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -45079,7 +45098,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -45440,7 +45459,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -46344,7 +46363,7 @@ fMG
 fMG
 fMG
 onp
-fMG
+agQ
 fMG
 bHg
 bHg
@@ -48340,7 +48359,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 fMG
@@ -51070,7 +51089,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -51384,8 +51403,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -51545,10 +51564,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -51707,10 +51726,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -51870,8 +51889,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -52610,7 +52629,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -52736,7 +52755,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -53969,7 +53988,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -54028,8 +54047,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -54189,10 +54208,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -54351,10 +54370,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -54430,7 +54449,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -54514,8 +54533,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -56458,8 +56477,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -56619,10 +56638,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -56781,10 +56800,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -56944,8 +56963,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -56981,7 +57000,7 @@ fMG
 fMG
 fMG
 fMG
-fMG
+agQ
 fMG
 fMG
 fMG
@@ -57083,7 +57102,7 @@ fMG
 ahe
 fMG
 fMG
-fMG
+agQ
 fMG
 fMG
 fMG
@@ -57437,7 +57456,7 @@ bHg
 bHg
 bHg
 fMG
-fMG
+agQ
 fMG
 bHg
 bHg
@@ -57869,7 +57888,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -57938,7 +57957,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -58512,8 +58531,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -58673,10 +58692,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -58835,10 +58854,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -58998,8 +59017,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -59212,8 +59231,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -59373,10 +59392,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -59535,10 +59554,10 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
-adS
-adS
+bHg
+bHg
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -59698,8 +59717,8 @@ bHg
 bHg
 bHg
 bHg
-adS
-adS
+bHg
+bHg
 bHg
 bHg
 bHg
@@ -60110,7 +60129,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg
@@ -60649,7 +60668,7 @@ bHg
 bHg
 bHg
 bHg
-bHg
+ahI
 bHg
 bHg
 bHg

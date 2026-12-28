@@ -58,7 +58,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/double{
 	name = "maintenance access";
-	stripe_color = "#454545"
+	stripe_color = "#454545";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -233,8 +235,7 @@
 "cL" = (
 /obj/structure/table/glass,
 /obj/machinery/door/window/southright{
-	dir = 1;
-	req_access = list(5)
+	dir = 1
 	},
 /turf/simulated/floor/tiled/eris/white/bluecorner/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -295,7 +296,8 @@
 	door_color = "#e6ab22";
 	locked = 1;
 	name = "maintenance access";
-	req_one_access = list(19);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#e6ab22"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -372,7 +374,8 @@
 	dir = 4;
 	door_color = "#ffffff";
 	name = "Gas Storage";
-	req_one_access = list(5);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -421,7 +424,8 @@
 	dir = 4;
 	door_color = "#e6ab22";
 	name = "Engineering Hard Storage";
-	req_access = list(11);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#913013"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -508,8 +512,7 @@
 /obj/structure/table/steel_reinforced,
 /obj/machinery/door/window/northright{
 	dir = 2;
-	name = "Cargo Ordering";
-	req_access = list(50)
+	name = "Cargo Ordering"
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/monotile/turfpack/airless,
@@ -621,7 +624,8 @@
 	dir = 4;
 	door_color = "#e6ab22";
 	name = "Engineering Substation";
-	req_one_access = list(10);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#e6ab22"
 	},
 /turf/simulated/floor/airless,
@@ -900,7 +904,8 @@
 /obj/machinery/door/airlock/angled_bay/hatch{
 	door_color = "#e6ab22";
 	name = "Engineering Substation";
-	req_one_access = list(10);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#e6ab22"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -935,7 +940,8 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#e6ab22";
 	name = "Engineering Workshop";
-	req_one_access = list(11,24);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#913013"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -1118,7 +1124,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	dir = 4;
-	name = "glass airlock"
+	name = "glass airlock";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -1342,7 +1350,8 @@
 	door_color = "#a6753d";
 	fill_color = "#75736f";
 	name = "Quartermaster";
-	req_access = list(41);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#3b2b1a"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -1540,8 +1549,7 @@
 	pixel_y = 7
 	},
 /obj/machinery/door/window/westright{
-	name = "Engineering Reception Desk";
-	req_access = list(10)
+	name = "Engineering Reception Desk"
 	},
 /obj/item/pen/blue{
 	pixel_x = 4;
@@ -1674,7 +1682,8 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#ffffff";
 	name = "Chemistry";
-	req_access = list(33);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -1707,7 +1716,8 @@
 	dir = 8;
 	door_color = "#ffffff";
 	name = "Operating Theatre 2";
-	req_access = list(45);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -1860,8 +1870,7 @@
 "xQ" = (
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/westleft{
-	name = "Engineering Reception Desk";
-	req_access = list(10)
+	name = "Engineering Reception Desk"
 	},
 /obj/item/folder/yellow,
 /turf/simulated/floor/tiled/eris/dark/gray_platform,
@@ -1899,7 +1908,8 @@
 	dir = 8;
 	door_color = "#ffffff";
 	name = "Mental Health";
-	req_access = list(64);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -1987,8 +1997,7 @@
 /obj/item/clothing/shoes/magboots,
 /obj/item/clothing/shoes/magboots,
 /obj/machinery/door/window/northleft{
-	name = "Engineering Hardsuits";
-	req_access = list(11)
+	name = "Engineering Hardsuits"
 	},
 /obj/structure/window/reinforced{
 	dir = 8
@@ -2046,8 +2055,7 @@
 	layer = 2.6
 	},
 /obj/machinery/door/window/northleft{
-	name = "Atmospherics Hardsuits";
-	req_access = list(24)
+	name = "Atmospherics Hardsuits"
 	},
 /obj/item/clothing/shoes/magboots,
 /obj/item/clothing/shoes/magboots,
@@ -2236,7 +2244,8 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#a6753d";
 	name = "Cargo Office";
-	req_access = list(31);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#3b2b1a"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -2265,7 +2274,8 @@
 /obj/machinery/door/airlock/angled_bay/hatch{
 	door_color = "#ffffff";
 	name = "Gas Storage";
-	req_one_access = list(5,24);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -2285,7 +2295,9 @@
 	frequency = 1379;
 	id_tag = "d2_starmaint_interior";
 	locked = 1;
-	name = "Exterior Airlock"
+	name = "Exterior Airlock";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/airless,
@@ -2313,7 +2325,8 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#ffffff";
 	name = "Medbay Storage";
-	req_access = list(5);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -2331,7 +2344,8 @@
 	dir = 8;
 	door_color = "#ffffff";
 	name = "Operating Theatre 1";
-	req_access = list(45);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -2592,7 +2606,8 @@
 	dir = 4;
 	door_color = "#ffffff";
 	name = "Medbay Foyer";
-	req_access = list(5);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -2658,8 +2673,7 @@
 "Jb" = (
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Jetpack Storage";
-	req_one_access = list(11,24)
+	name = "Jetpack Storage"
 	},
 /obj/structure/table/rack{
 	dir = 8;
@@ -2765,7 +2779,9 @@
 "Ke" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/angled_bay/hatch/engineering{
-	dir = 4
+	dir = 4;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
 /area/submap/outpost21/structure_generic/delight_ruins)
@@ -2935,7 +2951,8 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#e6ab22";
 	name = "Engineering Monitoring Room";
-	req_one_access = list(11,24);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#913013"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -3014,7 +3031,8 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#e6ab22";
 	name = "Engineering EVA Storage";
-	req_one_access = list(11,24);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#913013"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -3075,7 +3093,9 @@
 	frequency = 1379;
 	id_tag = "d2_starmaint_exterior";
 	locked = 1;
-	name = "Exterior Airlock"
+	name = "Exterior Airlock";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/airless,
@@ -3119,7 +3139,8 @@
 	dir = 4;
 	door_color = "#e6ab22";
 	name = "Engineering Glass";
-	req_access = list(10);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#913013"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -3170,8 +3191,7 @@
 	},
 /obj/machinery/door/window/westleft{
 	dir = 4;
-	name = "Chemistry";
-	req_one_access = list(33)
+	name = "Chemistry"
 	},
 /obj/structure/table/reinforced,
 /turf/simulated/floor/tiled/eris/white/bluecorner/turfpack/airless,
@@ -3190,7 +3210,8 @@
 /obj/machinery/door/airlock/angled_bay/hatch{
 	door_color = "#e6ab22";
 	name = "maintenance access";
-	req_access = list(11,24);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#e6ab22"
 	},
 /turf/simulated/floor/airless,
@@ -3542,7 +3563,8 @@
 	dir = 4;
 	door_color = "#a6753d";
 	name = "Cargo Office";
-	req_access = list(31);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#3b2b1a"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -3628,8 +3650,7 @@
 /obj/item/clothing/shoes/magboots,
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Engineering Hardsuits";
-	req_one_access = list(11)
+	name = "Engineering Hardsuits"
 	},
 /obj/structure/window/reinforced{
 	dir = 4
@@ -3834,8 +3855,8 @@
 	door_color = "#ffffff";
 	id_tag = "MedbayFoyer W";
 	name = "Medbay Foyer";
-	req_access = list(5);
-	req_one_access = list(5);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,
@@ -4054,7 +4075,8 @@
 /obj/machinery/door/airlock/angled_bay/standard/glass{
 	door_color = "#ffffff";
 	name = "Medbay Storage";
-	req_access = list(5);
+	req_access = null;
+	req_one_access = null;
 	stripe_color = "#5a96bb"
 	},
 /turf/simulated/floor/tiled/steel_ridged/turfpack/airless,

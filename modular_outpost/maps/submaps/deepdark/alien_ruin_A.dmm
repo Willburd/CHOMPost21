@@ -32,7 +32,10 @@
 	},
 /area/mine/explored/muriki/cave/deepdark)
 "D" = (
-/obj/machinery/door/airlock/science,
+/obj/machinery/door/airlock/science{
+	req_access = null;
+	req_one_access = null
+	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/explored/muriki/cave/deepdark)
 "E" = (

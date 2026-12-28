@@ -797,6 +797,7 @@ GLOBAL_LIST_INIT(device_ringtones, list("beep" = 'sound/machines/twobeep.ogg',
 										"peep" = 'sound/voice/peep.ogg',
 										"quack" = 'sound/voice/quack.ogg',
 										"ough" = 'sound/misc/ough.ogg', // Outpost 21 edit - Enable
+										"gorp" = 'modular_outpost/sound/voice/gorp.ogg', // Outpost 21 edit - Enable
 										"stamp" = 'sound/bureaucracy/stamp.ogg',
 										"gnome" = 'sound/items/hooh.ogg',
 										"ratchet" = 'sound/items/Ratchet.ogg',
@@ -1647,6 +1648,9 @@ GLOBAL_LIST_INIT(global_ammo_types, list(
 
 //Rad collectors in the world
 GLOBAL_LIST_EMPTY(rad_collectors)
+
+//READING RAINBOOOWWWWW
+GLOBAL_LIST_INIT(all_books, load_books())
 
 //NIF
 GLOBAL_LIST_INIT(nif_look_messages, list(

@@ -1,40 +1,39 @@
 export type Data = {
-  is_public: boolean;
+  is_public?: boolean;
   screenstate: string;
-  emagged: boolean;
+  emagged?: boolean;
+  max_page: number;
+  current_page: number;
   // database
-  admin_mode: boolean;
-  inventory: Book[];
-  inv_left: boolean;
-  inv_right: boolean;
+  admin_mode?: boolean;
+  inventory: Book[] | null;
   // scanner
-  scanned: Book | null;
-  scanner_error: string;
+  scanned?: Book | null;
+  scanner_error?: string;
+  categories?: string[];
   // checkout
-  checkoutperiod: number;
-  world_time: number;
-  checks: CheckedOut[];
-  buffer_book: string;
-  buffer_mob: string;
+  checkoutperiod?: number;
+  checks?: CheckedOut[] | null;
+  buffer_book?: string;
+  buffer_mob?: string;
 };
 
-type Book = {
+export type Book = {
   id: string;
   title: string;
   author: string;
   category: string;
-  deleted: boolean;
-  protected: boolean;
-  ref: string;
-  type: string;
-  unique: boolean;
+  protected?: boolean;
+  deleted?: boolean;
+  ref?: string;
+  type?: string;
+  unique?: boolean;
 };
 
-type CheckedOut = {
+export type CheckedOut = {
   bookname: string;
   mobname: string;
   timetaken: number;
   timedue: number;
-  overdue: boolean;
   ref: string;
 };

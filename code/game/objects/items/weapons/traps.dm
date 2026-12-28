@@ -74,7 +74,7 @@
 			user.drop_from_inventory(src)
 			update_icon()
 			anchored = TRUE
-			log_and_message_admins("has set up a [name] at \the [get_area(loc)]", user)
+			log_and_message_admins("has set up a [name] at [AREACOORD(loc)]", user)
 
 /obj/item/beartrap/attack_hand(mob/user as mob)
 	if(has_buckled_mobs() && can_use(user))
@@ -148,6 +148,8 @@
 	. = ..()
 	if(AM.is_incorporeal())
 		return
+	if(AM.throwing)
+		return
 	if(deployed && isliving(AM))
 		var/mob/living/L = AM
 		if(L.mob_size > MOB_TINY && L.m_intent == I_RUN)
@@ -162,7 +164,7 @@
 				anchored = FALSE
 			deployed = 0
 			update_icon()
-			log_and_message_admins("has sprung a [name] at \the [get_area(loc)], last touched by [forensic_data?.get_lastprint()]", L)
+			log_and_message_admins("has sprung a [name] at [AREACOORD(loc)], last touched by [forensic_data?.get_lastprint()]", L)
 
 /obj/item/beartrap/update_icon()
 	..()
@@ -265,6 +267,12 @@
 			playsound(src, 'sound/items/Wirecutter.ogg',70, 1)
 			spawn(2)
 				playsound(src, 'sound/items/Wirecutter.ogg',40, 1)
+			// Outpost 21 edit begin - Need gloves to safely remove this
+			var/mob/living/carbon/human/H = user
+			if(istype(H) && !(H?.gloves.item_flags & THICKMATERIAL))
+				if(H.apply_damage(force, BRUTE, pick(BP_R_HAND, BP_L_HAND), 0, 0, sharp, edge, src))
+					to_chat(H, span_danger("You cut your unprotected hands as you attempt to remove \the [src]!"))
+			// Outpost 21 edit end
 			user.drop_from_inventory(src)
 			forceMove(get_turf(src))
 			anchored = TRUE
@@ -287,7 +295,7 @@
 				inc_damage *= 3
 				// Outpost 21 edit begin - Need gloves to safely remove this
 				var/mob/living/carbon/human/H = user
-				if(istype(H) && !H.gloves)
+				if(istype(H) && !(H?.gloves.item_flags & THICKMATERIAL))
 					if(H.apply_damage(force, BRUTE, pick(BP_R_HAND, BP_L_HAND), 0, 0, sharp, edge, src))
 						to_chat(H, span_danger("You cut your unprotected hands as you attempt to remove \the [src]!"))
 				// Outpost 21 edit end

@@ -55,6 +55,8 @@
 	var/failures = 0
 
 	var/list/exempt_areas = typesof(/area/space,
+		/area/submap/event,
+		/area/submap/event/has_open_space,
 		/area/syndicate_station,
 		/area/skipjack_station,
 		/area/solar,
@@ -99,6 +101,7 @@
 		/area/ai_sat/solar_airlock,
 		/area/offworld/orbital/station/solar_control,
 		/area/offworld/orbital/station/port_airlock,
+		/area/offworld/orbital/station/north_civ_airlock,
 		/area/offworld/orbital/station/starboard_airlock,
 		/area/offworld/orbital/station/dockingarm,
 		/area/offworld/orbital/station/access_shaft,
@@ -284,6 +287,7 @@
 		/area/offworld/orbital/station/security/lockup,
 		/area/offworld/orbital/station/security/armory,
 		/area/offworld/orbital/station/halls/rust_tool_storage,
+		/area/offworld/orbital/station/orbital_gear_lockers,
 		/area/muriki/crew/bunker_deep/eng,
 		/area/muriki/crew/bunker_deep/main,
 		/area/muriki/crew/bunker_deep/comm,
@@ -463,6 +467,8 @@
 		var/area/A = get_area(P)
 		if(!A)
 			continue
+		if(istype(A,/area/submap/event))
+			continue
 		var/turf/T = get_turf(P)
 		if(!istype(A,/area/shuttle) && iswall(T))
 			TEST_NOTICE(src,"[T.x].[T.y].[T.z] - [A]: a disposal pipe runs under a wall.")
@@ -471,6 +477,8 @@
 	for(var/obj/machinery/atmospherics/pipe/P in world)
 		var/area/A = get_area(P)
 		if(!A)
+			continue
+		if(istype(A,/area/submap/event))
 			continue
 		if(A.type == /area/maintenance/incinerator || A.type == /area/rnd/research/phoronics/burn || A.type == /area/offworld/orbital/phoronics/burn_chamber) // Exempt
 			continue
@@ -482,6 +490,8 @@
 	for(var/obj/structure/cable/C in world)
 		var/area/A = get_area(C)
 		if(!A)
+			continue
+		if(istype(A,/area/submap/event))
 			continue
 		var/turf/T = get_turf(C)
 		if(!istype(A,/area/shuttle) && iswall(T))
@@ -753,6 +763,8 @@
 		// Ignore elevators
 		var/area/ar = get_area(L)
 		if(istype(ar,/area/turbolift))
+			continue
+		if(istype(ar,/area/submap/event))
 			continue
 
 		// Lights that don't need support

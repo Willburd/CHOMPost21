@@ -179,6 +179,9 @@
 /area/hangar/two)
 "aaw" = (
 /obj/effect/landmark/event_spawn/morphspawn,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "aax" = (
@@ -596,6 +599,12 @@
 	},
 /turf/simulated/shuttle/floor,
 /area/shuttle/large_escape_pod2/station)
+"abl" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/aftport)
 "abm" = (
 /turf/simulated/shuttle/wall,
 /area/shuttle/large_escape_pod2/station)
@@ -617,6 +626,13 @@
 /obj/random/powercell,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
+"abp" = (
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/aftport)
 "abq" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/green/border,
@@ -628,6 +644,13 @@
 	},
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
+"abr" = (
+/obj/effect/floor_decal/industrial/warning{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/aftport)
 "abs" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/green/bordercorner,
@@ -644,6 +667,47 @@
 /obj/machinery/shield_diffuser,
 /turf/simulated/floor/airless,
 /area/hallway/primary/firstdeck/auxdockfore)
+"abu" = (
+/obj/machinery/door/blast/regular{
+	density = 0;
+	icon_state = "pdoor0";
+	id = "crglockdown";
+	name = "Cargo Lockdown";
+	opacity = 0
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/aftport)
+"abv" = (
+/obj/structure/disposalpipe/segment,
+/turf/simulated/wall,
+/area/maintenance/substation/firstdeck/cargo)
+"abw" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/aftport)
+"abx" = (
+/obj/structure/catwalk,
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/aftport)
+"aby" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk,
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/aftport)
 "abz" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/effect/wingrille_spawn/reinforced,
@@ -654,6 +718,34 @@
 /obj/effect/wingrille_spawn/reinforced,
 /turf/simulated/floor/plating,
 /area/hallway/primary/firstdeck/auxdockfore)
+"abB" = (
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/foreport)
+"abC" = (
+/obj/structure/catwalk,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/foreport)
+"abD" = (
+/obj/structure/reagent_dispensers/watertank,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/foreport)
+"abE" = (
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/firstdeck/foreport)
 "abF" = (
 /obj/machinery/door/airlock/glass_external/public{
 	name = "Large Escape Pod 2";
@@ -662,6 +754,17 @@
 	},
 /turf/simulated/floor/plating,
 /area/hallway/secondary/escape/firstdeck/ep_port)
+"abG" = (
+/obj/machinery/door/airlock,
+/obj/machinery/door/firedoor/glass,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/white,
+/area/teleporter/firstdeck)
+"abH" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled,
+/area/teleporter/firstdeck)
 "abI" = (
 /turf/simulated/floor/tiled,
 /area/hangar/two)
@@ -1043,6 +1146,10 @@
 	},
 /obj/structure/catwalk,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "adt" = (
@@ -3721,7 +3828,6 @@
 /turf/simulated/floor/plating,
 /area/quartermaster/hallway)
 "aqX" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -3730,7 +3836,10 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/auxdockfore)
 "arc" = (
 /obj/machinery/door/firedoor/border_only,
@@ -4402,6 +4511,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/catwalk,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "avt" = (
@@ -4909,6 +5019,7 @@
 /obj/structure/cable/green{
 	icon_state = "16-0"
 	},
+/obj/structure/disposalpipe/up,
 /turf/simulated/floor/plating,
 /area/maintenance/substation/firstdeck/cargo)
 "ayN" = (
@@ -5473,6 +5584,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aCq" = (
@@ -5490,6 +5605,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/airlock/maintenance,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aCA" = (
@@ -5556,6 +5674,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fore)
 "aCL" = (
@@ -5571,6 +5692,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fore)
 "aCO" = (
@@ -5582,6 +5706,9 @@
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -5606,6 +5733,9 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -5649,6 +5779,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fore)
 "aDc" = (
@@ -5669,6 +5802,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fore)
 "aDe" = (
@@ -5685,6 +5821,9 @@
 	pixel_y = -30
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -5704,6 +5843,10 @@
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fore)
@@ -5993,6 +6136,7 @@
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/maintenance,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "aEE" = (
@@ -6413,11 +6557,13 @@
 /turf/simulated/floor/tiled/monotile,
 /area/hangar/two)
 "aHL" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/aft)
 "aHR" = (
 /obj/machinery/atmospherics/portables_connector{
@@ -6440,6 +6586,7 @@
 /obj/structure/catwalk,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aIa" = (
@@ -6452,6 +6599,9 @@
 "aIi" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/maintenance,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "aIk" = (
@@ -6690,6 +6840,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fore)
 "aJz" = (
@@ -7037,6 +7188,9 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 9
 	},
+/obj/structure/disposalpipe/junction{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/white,
 /area/teleporter/firstdeck)
 "aKO" = (
@@ -7156,6 +7310,7 @@
 /obj/structure/catwalk,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aLm" = (
@@ -7247,6 +7402,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/crew_quarters/toilet/firstdeck)
 "aLM" = (
@@ -7441,6 +7597,7 @@
 /obj/machinery/light/small{
 	dir = 1
 	},
+/obj/structure/disposalpipe/trunk,
 /turf/simulated/floor/tiled/white,
 /area/teleporter/firstdeck)
 "aMP" = (
@@ -7561,6 +7718,7 @@
 /obj/random/maintenance/cargo,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aNr" = (
@@ -7601,6 +7759,10 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 9
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
 "aNC" = (
@@ -7622,6 +7784,9 @@
 /obj/structure/sink{
 	pixel_y = 16
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
 "aNE" = (
@@ -7635,6 +7800,10 @@
 	dir = 4;
 	name = "Station Intercom (General)";
 	pixel_x = 21
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
@@ -7887,6 +8056,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "aPz" = (
@@ -8496,6 +8666,7 @@
 /obj/random/maintenance/clean,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aTG" = (
@@ -8549,6 +8720,7 @@
 	dir = 8;
 	pixel_x = 22
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
 "aTN" = (
@@ -8923,6 +9095,7 @@
 	icon_state = "1-4"
 	},
 /obj/random/trash,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "aVB" = (
@@ -9180,6 +9353,9 @@
 /obj/structure/cable{
 	icon_state = "2-4"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aXT" = (
@@ -9197,6 +9373,9 @@
 	pixel_y = -22
 	},
 /obj/random/junk,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aXZ" = (
@@ -9242,6 +9421,9 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aZK" = (
@@ -9276,6 +9458,9 @@
 /obj/structure/cable{
 	icon_state = "2-8"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "aZQ" = (
@@ -9286,6 +9471,9 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/simulated/floor/plating,
@@ -9305,6 +9493,10 @@
 /obj/random/contraband,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
@@ -9418,6 +9610,7 @@
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
 "bdG" = (
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
 "beg" = (
@@ -9428,12 +9621,14 @@
 /turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/fore)
 "bek" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/fore)
 "beG" = (
 /obj/structure/bed/chair{
@@ -9953,6 +10148,10 @@
 /area/maintenance/firstdeck/aftport)
 "bFS" = (
 /obj/machinery/light/small,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "bFU" = (
@@ -10098,6 +10297,7 @@
 /obj/machinery/door/airlock{
 	name = "Unit 1"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
 "bJY" = (
@@ -10613,6 +10813,7 @@
 /obj/machinery/door/airlock{
 	name = "Unisex Restrooms"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/teleporter/firstdeck)
 "chO" = (
@@ -10660,16 +10861,6 @@
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/steel_grid,
 /area/hallway/secondary/escape/firstdeck/ep_aftstarboard)
-"ciy" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/cable{
-	icon_state = "1-2"
-	},
-/obj/machinery/door/firedoor/border_only,
-/obj/machinery/door/airlock/maintenance,
-/turf/simulated/floor/plating,
-/area/maintenance/firstdeck/foreport)
 "cji" = (
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 1
@@ -10834,6 +11025,9 @@
 	dir = 1
 	},
 /obj/machinery/light/small,
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet/firstdeck)
 "crG" = (
@@ -11176,6 +11370,7 @@
 /obj/machinery/hologram/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/dark,
 /area/teleporter/firstdeck)
 "cHi" = (
@@ -11247,6 +11442,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
 "cJx" = (
@@ -11309,6 +11505,9 @@
 "cRu" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 8
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
 /area/teleporter/firstdeck)
@@ -11968,9 +12167,6 @@
 	id = "gatewaycheckpointflash";
 	name = "Gateway Checkpoint Mounted flash"
 	},
-/obj/structure/cable{
-	icon_state = "1-2"
-	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 4
 	},
@@ -12344,6 +12540,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "dVs" = (
@@ -13936,6 +14133,7 @@
 /obj/effect/floor_decal/corner/green/border{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
 "dZz" = (
@@ -14080,7 +14278,6 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fpcenter)
 "dZQ" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -14091,7 +14288,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/fpcenter)
 "dZR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -14280,7 +14480,6 @@
 /turf/space,
 /area/space)
 "eao" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -14288,7 +14487,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/fscenter)
 "eap" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -14615,6 +14817,10 @@
 /obj/effect/floor_decal/corner/green/border{
 	dir = 6
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
 "efN" = (
@@ -14856,7 +15062,6 @@
 "ezu" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -14866,8 +15071,10 @@
 	name = "Checkpoint Lockdown";
 	opacity = 0
 	},
-/obj/structure/cable{
-	icon_state = "0-2"
+/obj/machinery/door/airlock/glass{
+	id_tag = "qpdoorout";
+	name = "Outer Checkpoint Airlock";
+	normalspeed = 0
 	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/teleporter/firstdeck)
@@ -15009,14 +15216,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/elevator)
-"eKA" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/cable{
-	icon_state = "1-2"
-	},
-/turf/simulated/floor/tiled,
-/area/teleporter/firstdeck)
 "eKQ" = (
 /obj/structure/table/glass,
 /obj/item/storage/box/beakers{
@@ -15930,6 +16129,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "fMR" = (
@@ -16004,6 +16204,7 @@
 /obj/structure/cable{
 	icon_state = "2-4"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "fQT" = (
@@ -17253,6 +17454,9 @@
 /obj/effect/landmark{
 	name = "maint_pred"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "hpl" = (
@@ -17350,6 +17554,7 @@
 	},
 /obj/structure/catwalk,
 /obj/random/trash,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "hvg" = (
@@ -18331,16 +18536,14 @@
 	name = "Checkpoint Lockdown";
 	opacity = 0
 	},
-/obj/structure/cable{
-	icon_state = "1-2"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/cable{
-	icon_state = "0-2"
-	},
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/glass{
+	id_tag = "qpdoorin";
+	name = "Inner Checkpoint Airlock";
+	normalspeed = 0
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/teleporter/firstdeck)
 "iFn" = (
@@ -18679,7 +18882,6 @@
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/centralport)
 "iXQ" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -18687,7 +18889,10 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/apcenter)
 "iZh" = (
 /obj/structure/closet/crate,
@@ -18726,14 +18931,16 @@
 /turf/simulated/floor/tiled,
 /area/hangar/three)
 "jcS" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Auxiliary Dock"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/auxdockaft)
 "jdd" = (
 /obj/effect/floor_decal/borderfloor/corner{
@@ -19533,6 +19740,7 @@
 "jTA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
 "jUm" = (
@@ -20109,7 +20317,6 @@
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/escape/firstdeck/ep_aftstarboard)
 "kAD" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -20117,7 +20324,10 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/ascenter)
 "kCm" = (
 /obj/structure/table/steel,
@@ -20811,8 +21021,10 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/glass{
+	name = "Quantum Checkpoint Access"
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/teleporter/firstdeck)
 "lvp" = (
@@ -21303,9 +21515,6 @@
 	dir = 4;
 	id = "QMDelivery"
 	},
-/obj/structure/window/reinforced{
-	dir = 8
-	},
 /turf/simulated/floor/plating,
 /area/quartermaster/delivery)
 "lZZ" = (
@@ -21392,8 +21601,10 @@
 /area/hallway/primary/firstdeck/fscenter)
 "mdN" = (
 /obj/machinery/door/firedoor/glass,
-/obj/effect/wingrille_spawn/reinforced,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/elevator)
 "mfj" = (
 /obj/structure/cable/green{
@@ -22026,6 +22237,7 @@
 /area/hangar/lockerroomone)
 "mNn" = (
 /obj/item/clothing/suit/caution,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor,
 /area/maintenance/firstdeck/foreport)
 "mNM" = (
@@ -22876,7 +23088,6 @@
 /turf/simulated/floor,
 /area/shuttle/spacebus)
 "nJP" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -22884,7 +23095,10 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/apcenter)
 "nKr" = (
 /obj/effect/floor_decal/borderfloorwhite/corner,
@@ -23239,6 +23453,7 @@
 	icon_state = "1-4"
 	},
 /obj/structure/catwalk,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "ojg" = (
@@ -23620,6 +23835,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/foreport)
 "oET" = (
@@ -24407,6 +24623,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/white,
 /area/teleporter/firstdeck)
 "pAY" = (
@@ -25065,6 +25282,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
 "qiR" = (
@@ -25293,7 +25511,6 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/elevator)
 "qvR" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -25301,7 +25518,10 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/fpcenter)
 "qwb" = (
 /turf/simulated/shuttle/wall/hard_corner,
@@ -25375,14 +25595,16 @@
 /turf/simulated/wall/r_wall,
 /area/tcomm/computer)
 "qAY" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/fscenter)
 "qBU" = (
 /obj/machinery/light{
@@ -26677,18 +26899,13 @@
 /turf/simulated/floor/tiled/white,
 /area/teleporter/firstdeck)
 "saD" = (
-/obj/structure/closet/crate,
-/obj/item/storage/belt/champion,
-/obj/item/stack/material/gold{
-	amount = 6
-	},
-/obj/item/stack/material/silver{
-	amount = 6
+/obj/structure/filingcabinet/medical{
+	desc = "A large cabinet with hard copy medical records.";
+	name = "Medical Records"
 	},
 /obj/machinery/light{
 	dir = 8
 	},
-/obj/item/instrument/violin/golden,
 /turf/simulated/floor/tiled/dark,
 /area/security/nuke_storage)
 "sbb" = (
@@ -26928,10 +27145,15 @@
 /turf/simulated/floor/tiled,
 /area/hangar/two)
 "svz" = (
-/obj/structure/filingcabinet/medical{
-	desc = "A large cabinet with hard copy medical records.";
-	name = "Medical Records"
+/obj/structure/closet/crate,
+/obj/item/storage/belt/champion,
+/obj/item/stack/material/gold{
+	amount = 6
 	},
+/obj/item/stack/material/silver{
+	amount = 6
+	},
+/obj/item/instrument/violin/golden,
 /obj/machinery/light{
 	dir = 4
 	},
@@ -27253,6 +27475,9 @@
 	pixel_y = -21
 	},
 /obj/machinery/papershredder,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/quartermaster/delivery)
 "sJC" = (
@@ -27447,6 +27672,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/port)
 "sWo" = (
@@ -28765,8 +28991,6 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/port)
 "umi" = (
-/obj/effect/wingrille_spawn/reinforced,
-/obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -28779,7 +29003,11 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/obj/machinery/door/firedoor/border_only,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/port)
 "umm" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -28837,6 +29065,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/monotile,
 /area/hallway/primary/firstdeck/port)
 "upc" = (
@@ -29227,7 +29456,6 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/starboard)
 "uIn" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
@@ -29238,7 +29466,10 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/starboard)
 "uJo" = (
 /obj/machinery/power/smes/buildable/point_of_interest,
@@ -29375,14 +29606,16 @@
 /turf/simulated/floor/tiled/monotile,
 /area/hallway/primary/firstdeck/starboard)
 "uMO" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/firstdeck/ascenter)
 "uMU" = (
 /obj/structure/cable{
@@ -29587,6 +29820,7 @@
 /obj/effect/floor_decal/corner/green/border{
 	dir = 4
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
 "uYj" = (
@@ -30210,6 +30444,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 8
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/port)
 "vBi" = (
@@ -32046,6 +32281,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
+/obj/structure/disposalpipe/junction{
+	dir = 2;
+	icon_state = "pipe-j2"
+	},
 /turf/simulated/floor/tiled/white,
 /area/teleporter/firstdeck)
 "xGs" = (
@@ -32097,6 +32336,7 @@
 	dir = 6
 	},
 /obj/machinery/meter,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/aftport)
 "xME" = (
@@ -58310,11 +58550,11 @@ aSm
 dZB
 brQ
 ezu
-eKA
+abH
 dDr
-vpN
+abH
 iEp
-vpN
+abH
 aaF
 gnl
 agZ
@@ -59121,9 +59361,9 @@ aGd
 aCC
 avo
 ayK
-aGd
-cOQ
-aVv
+abv
+abu
+abr
 bFS
 dWo
 dWo
@@ -59382,7 +59622,7 @@ aGd
 aGd
 aVy
 aVx
-ddh
+abl
 dWo
 aaa
 aaa
@@ -59640,7 +59880,7 @@ ddh
 aGe
 aVy
 aJM
-ddh
+abl
 dWo
 aaa
 aaa
@@ -59854,7 +60094,7 @@ aaa
 aaa
 aiY
 aMO
-brx
+abG
 xFC
 pAv
 chC
@@ -60122,7 +60362,7 @@ ipW
 nCB
 aiY
 aiY
-aiY
+kdp
 aiY
 aiY
 aiY
@@ -60156,7 +60396,7 @@ ddh
 aEc
 aVy
 aHD
-ddh
+abl
 dWo
 aaf
 aaf
@@ -60370,7 +60610,7 @@ aaa
 aaa
 aiY
 aMO
-brx
+abG
 aKL
 elz
 aiY
@@ -60380,7 +60620,7 @@ dVV
 aiY
 aiY
 aah
-afN
+abD
 aMJ
 gwv
 aEn
@@ -60629,7 +60869,7 @@ aaa
 aiY
 aiY
 aiY
-aiY
+kdp
 kdp
 aiY
 aiY
@@ -60638,16 +60878,16 @@ aiY
 aiY
 ajn
 aTE
-ajn
-ajn
-ajn
-ajn
-ajn
-ajn
-ajn
+abE
+adk
+adk
+adk
+adk
+adk
+adk
 mNn
 oEy
-ajn
+abB
 aFf
 vys
 umi
@@ -60905,14 +61145,14 @@ aiI
 aiZ
 acp
 adl
-aVW
+abC
 aFf
 sTT
 unF
 vyL
 aVy
-tTG
-vtO
+abx
+abw
 xJP
 fQH
 dVi
@@ -60930,7 +61170,7 @@ aPr
 aED
 aPr
 aVA
-ddh
+abp
 dYJ
 aaa
 aaa
@@ -61164,12 +61404,12 @@ lxM
 acq
 acN
 adn
-ciy
+uQd
 sVZ
 unM
 vBh
 aED
-avs
+aby
 cBw
 pFU
 vbP
@@ -68093,7 +68333,7 @@ aaa
 aaa
 aOh
 aOh
-uad
+jmu
 saD
 agk
 tTb
@@ -69125,7 +69365,7 @@ aaa
 aaa
 aOh
 aOh
-jmu
+uad
 svz
 gBk
 qMs

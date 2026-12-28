@@ -201,7 +201,7 @@
 
 	if(!isnull(CC))
 		// transfer contents of prey to new body
-		QDEL_LIST_NULL(CC.vore_organs)
+		QDEL_LIST(CC.vore_organs)
 		CC.vore_organs = list()
 		for(var/obj/belly/PB as anything in foundprey.vore_organs)
 			PB.loc = CC
@@ -312,6 +312,14 @@
 	outmatched_threshold = 100
 	max_home_distance = 50
 	var/obj/machinery/atmospherics/unary/vent_pump/vent_found = null
+
+/datum/ai_holder/simple_mob/melee/evasive/chu/handle_wander_movement()
+	if(!holder)
+		return
+	if(isturf(holder.loc) && can_act())
+		if((wander_delay - 1) <= 0 && attempt_mouse_hole_warp(holder))
+			return
+	. = ..()
 
 /datum/ai_holder/simple_mob/melee/evasive/chu/handle_special_strategical()
 	if(!isnull(vent_found))

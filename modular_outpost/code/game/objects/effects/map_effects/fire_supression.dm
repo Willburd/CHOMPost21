@@ -51,7 +51,7 @@
 		mist_list -= mist
 		qdel(mist)
 		return
-	QDEL_LIST_NULL(mist_list)
+	QDEL_LIST(mist_list)
 
 /obj/effect/mist/fire_suppression
 	icon = 'modular_chomp/icons/effects/weather.dmi'

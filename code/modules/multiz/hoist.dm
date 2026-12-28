@@ -36,7 +36,7 @@
 	if (use_check(user, 0))
 		return
 
-	if (!AM.simulated || AM.anchored)
+	if (!AM.simulated || (AM.anchored && !ismecha(AM))) // Outpost 21 edit- Allow mech movement
 		to_chat(user, span_notice("You can't do that."))
 		return
 	if (source_hoist.hoistee)
@@ -132,7 +132,8 @@
 	if(ismob(hoistee))
 		source_hook.unbuckle_mob(hoistee)
 	else
-		hoistee.anchored = FALSE
+		if(!ismecha(hoistee)) // Outpost 21 edit- Allow mech movement
+			hoistee.anchored = FALSE
 	hoistee = null
 	layer = NORMAL_LAYER
 

@@ -296,8 +296,12 @@ emp_act
 			switch(hit_zone)
 				if(BP_HEAD)//Harder to score a stun but if you do it lasts a bit longer
 					if(prob(effective_force))
-						apply_effect(20, PARALYZE, blocked)
-						visible_message(span_danger("\The [src] has been knocked unconscious!"))
+						// Outpost 21 edit begin - Rebalanced melee hit effects
+						Confuse(5)
+						visible_message(span_danger("\The [src] has been dazed!"))
+						//apply_effect(20, PARALYZE, blocked)
+						//visible_message(span_danger("\The [src] has been knocked unconscious!"))
+						// Outpost 21 edit end
 					if(bloody)//Apply blood
 						if(wear_mask)
 							wear_mask.add_blood(src)
@@ -451,6 +455,10 @@ emp_act
 
 /mob/living/carbon/human/can_slip(lube)
 	if(lube & PUZZLE_ICE) //Skip the gear checks for puzzle ice.
+		// Outpost 21 edit begin - Snowshoes block ice slips
+		if(istype(shoes, /obj/item/clothing/shoes/boots/winter))
+			return FALSE
+		// Outpost 21 edit end
 		return ..()
 	if(!(lube & GALOSHES_DONT_HELP))	//normal slip checks here.
 		if(shoes && ((shoes.item_flags & NOSLIP) || (shoes.item_flags & NOSLIP_LUBE)))

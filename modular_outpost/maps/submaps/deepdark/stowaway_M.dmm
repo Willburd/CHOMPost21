@@ -162,8 +162,9 @@
 	opacity = 0
 	},
 /obj/machinery/door/airlock/research{
-	req_one_access = list(7,47);
-	name = "Telescience Chamber"
+	name = "Telescience Chamber";
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/reinforced,
 /area/mine/explored/muriki/cave/deepdark)
@@ -233,7 +234,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_research{
 	name = "Telescience";
-	req_one_access = list(7,47)
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/steel_ridged,
 /area/mine/explored/muriki/cave/deepdark)

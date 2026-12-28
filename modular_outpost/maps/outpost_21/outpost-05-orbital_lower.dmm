@@ -74,6 +74,10 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 5
 	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "aj" = (
@@ -148,6 +152,9 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/broken{
+	dir = 1
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "ar" = (
@@ -212,6 +219,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/door/airlock/maintenance/common,
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/aft)
 "ay" = (
@@ -248,10 +256,13 @@
 	icon_state = "6-9"
 	},
 /obj/effect/floor_decal/eshui/emblem/eshui_l,
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/rust_entry)
 "aB" = (
 /obj/random/cutout,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/starboard)
 "aC" = (
@@ -259,7 +270,7 @@
 /turf/simulated/floor/reinforced/airless,
 /area/offworld/orbital/station/halls/lower/port)
 "aD" = (
-/obj/effect/floorbreak,
+/obj/random/maintenance,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "aE" = (
@@ -364,6 +375,9 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 5
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
 "aO" = (
@@ -379,6 +393,9 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/effect/floor_decal/corner/orange{
 	dir = 5
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
@@ -436,14 +453,14 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "aV" = (
-/obj/machinery/light/small{
-	dir = 4
+/obj/structure/cable/green{
+	icon_state = "1-2"
 	},
-/obj/structure/disposalpipe/broken{
-	dir = 1
-	},
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "aW" = (
 /obj/machinery/computer/fusion_fuel_control{
 	id_tag = "Rust Fuel Injectors"
@@ -453,6 +470,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "1-4"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
@@ -510,23 +530,9 @@
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "bb" = (
-/obj/structure/disposalpipe/segment{
-	dir = 8;
-	icon_state = "pipe-c"
-	},
-/obj/machinery/light/small,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
-"bc" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4;
-	icon_state = "pipe-c"
-	},
-/obj/machinery/light/small{
-	dir = 1
-	},
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/obj/machinery/hologram/holopad,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
 "bd" = (
 /obj/machinery/computer/fusion_core_control{
 	id_tag = "Rust Fusion Core"
@@ -536,6 +542,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "1-8"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
@@ -594,7 +603,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "bi" = (
 /obj/effect/floor_decal/corner/orange{
@@ -617,6 +629,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-8"
 	},
+/obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "bk" = (
@@ -651,27 +664,39 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "bo" = (
 /turf/simulated/wall/r_wall,
 /area/maintenance/orbital/lower/aft)
 "bp" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/xenoarcheology/blackhole)
+/obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/machinery/shield_diffuser,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/emitter_cooling)
 "bq" = (
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "br" = (
 /obj/structure/anomaly_container,
 /obj/effect/floor_decal/industrial/outline/yellow,
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "bs" = (
 /turf/simulated/floor/plating,
@@ -837,7 +862,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "bL" = (
 /obj/machinery/embedded_controller/radio/airlock/airlock_controller{
@@ -855,7 +880,11 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "bM" = (
@@ -863,9 +892,13 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/central)
 "bN" = (
@@ -897,7 +930,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/airlock_sensor/airlock_interior/shuttle{
@@ -908,6 +942,9 @@
 /obj/effect/map_helper/airlock/sensor/int_sensor,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/central)
@@ -1174,7 +1211,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "cx" = (
 /obj/effect/floor_decal/borderfloor{
@@ -1391,16 +1428,19 @@
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/starboard)
 "cX" = (
-/obj/machinery/door/airlock/maintenance/int,
-/obj/effect/landmark/step_trap,
-/turf/simulated/floor/tiled/techmaint,
-/area/maintenance/orbital/lower/fore)
+/obj/structure/sign/directions/engineering/gravgen{
+	dir = 5;
+	pixel_y = 10
+	},
+/turf/simulated/wall,
+/area/offworld/orbital/station/beam_emitter)
 "cY" = (
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/effect/map_helper/airlock/sensor/int_sensor,
@@ -1409,10 +1449,16 @@
 	dir = 4;
 	pixel_x = 10
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/aux{
+	dir = 4
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/port_airlock)
 "cZ" = (
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/aux_equipment)
 "da" = (
 /obj/random/flashlight,
@@ -1423,13 +1469,14 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
+/obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
@@ -1453,6 +1500,9 @@
 	},
 /obj/machinery/door/airlock/maintenance/common,
 /obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/offworld/orbital/station/halls/lower/central)
 "dh" = (
@@ -1499,10 +1549,18 @@
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/fore)
 "do" = (
-/obj/machinery/door/airlock/maintenance/int,
-/obj/item/assembly/mousetrap/armed,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/obj/effect/floor_decal/corner/orange{
+	dir = 6
+	},
+/obj/machinery/light_switch/breaker{
+	pixel_x = 32;
+	pixel_y = 5
+	},
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/beam_emitter)
 "dp" = (
 /obj/random/maintenance/misc,
 /turf/simulated/floor/plating,
@@ -1610,8 +1668,10 @@
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 4
 	},
-/obj/structure/lattice,
-/turf/space,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
 "dC" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -1619,6 +1679,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "dD" = (
@@ -1683,6 +1744,11 @@
 "dK" = (
 /obj/machinery/light,
 /obj/effect/floor_decal/corner/orange/full,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "dL" = (
@@ -1701,6 +1767,11 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "dM" = (
@@ -1756,7 +1827,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "dS" = (
 /obj/structure/cable/green{
@@ -1782,9 +1853,13 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/port_airlock)
 "dW" = (
@@ -1806,7 +1881,7 @@
 "dY" = (
 /obj/machinery/door/airlock/maintenance/int,
 /obj/effect/landmark/electrify_door/ten,
-/turf/simulated/floor/tiled/techmaint,
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/fore)
 "dZ" = (
 /turf/simulated/wall/r_wall,
@@ -1838,6 +1913,10 @@
 /area/offworld/orbital/station/rust_backup_power)
 "ec" = (
 /obj/item/assembly/mousetrap/armed,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "ed" = (
@@ -1865,6 +1944,9 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/solar_control)
 "ei" = (
@@ -1877,8 +1959,12 @@
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "ek" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/station/rust_backup_power)
+/obj/machinery/atmospherics/pipe/simple/visible/red{
+	dir = 8
+	},
+/obj/machinery/shield_diffuser,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/emitter_cooling)
 "el" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/industrial/danger,
@@ -1905,6 +1991,9 @@
 	},
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/solar_control)
@@ -1972,7 +2061,6 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_tool_storage)
 "ex" = (
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
@@ -1982,6 +2070,11 @@
 	},
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_tool_storage)
 "ey" = (
@@ -2077,7 +2170,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
@@ -2087,6 +2181,9 @@
 	dir = 8
 	},
 /obj/effect/map_helper/airlock/sensor/ext_sensor,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/port_airlock)
 "eI" = (
@@ -2097,14 +2194,6 @@
 /obj/structure/sign/signnew/canisters,
 /turf/simulated/wall/r_lead,
 /area/offworld/orbital/station/rust_core)
-"eK" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/wood/alt/broken,
-/area/maintenance/orbital/lower/aft)
-"eL" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/wood/alt,
-/area/maintenance/orbital/lower/aft)
 "eM" = (
 /mob/living/simple_mob/vore/alienanimals/jil,
 /obj/random/junk,
@@ -2170,11 +2259,6 @@
 "eW" = (
 /turf/simulated/mineral/ignore_cavegen,
 /area/offworld/orbital/exterior)
-"eX" = (
-/mob/living/simple_mob/vore/alienanimals/jil,
-/obj/effect/floorbreak,
-/turf/simulated/floor/wood/alt/broken,
-/area/maintenance/orbital/lower/starboard)
 "eY" = (
 /obj/structure/bed/chair/comfy/green{
 	dir = 4
@@ -2262,6 +2346,9 @@
 /obj/effect/floor_decal/corner/orange/full{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "fi" = (
@@ -2295,7 +2382,6 @@
 /area/offworld/orbital/station/rust_core)
 "fk" = (
 /obj/random/maintenance/misc,
-/obj/effect/floorbreak,
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/starboard)
 "fl" = (
@@ -2360,7 +2446,6 @@
 /obj/structure/table/woodentable,
 /obj/random/maintenance/engineering,
 /obj/random/maintenance/medical,
-/obj/effect/floorbreak,
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/starboard)
 "fv" = (
@@ -2396,7 +2481,6 @@
 "fB" = (
 /obj/structure/table/woodentable,
 /obj/random/maintenance,
-/obj/effect/floorbreak,
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/starboard)
 "fC" = (
@@ -2414,7 +2498,6 @@
 "fE" = (
 /obj/structure/table/woodentable,
 /obj/random/maintenance,
-/obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/starboard)
 "fF" = (
@@ -2451,9 +2534,11 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/random/junk,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "fL" = (
 /obj/effect/floor_decal/industrial/outline/purple,
 /obj/machinery/atmospherics/portables_connector,
@@ -2478,6 +2563,9 @@
 /obj/structure/bed/padded,
 /obj/item/bedsheet/yellow,
 /obj/effect/landmark/redspaceexit,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/starboard)
 "fQ" = (
@@ -2643,7 +2731,6 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
 "gh" = (
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
@@ -2654,11 +2741,18 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "gi" = (
 /obj/structure/sign/department/engine,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/halls/lower/fore)
 "gj" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -2692,10 +2786,14 @@
 	icon_state = "2-4"
 	},
 /obj/effect/floor_decal/corner/orange,
-/obj/machinery/atmospherics/pipe/manifold/hidden/aux,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "gn" = (
@@ -2736,6 +2834,9 @@
 	pump_direction = 0;
 	use_power = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/reinforced/airless,
 /area/offworld/orbital/station/atmos_primary)
 "gs" = (
@@ -2756,6 +2857,9 @@
 "gt" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/cyan{
 	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
@@ -2812,6 +2916,9 @@
 	id_tag = "orb_air_sensor";
 	output = 7
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/reinforced/airless,
 /area/offworld/orbital/station/atmos_primary)
 "gD" = (
@@ -2856,6 +2963,9 @@
 	pressure_setting = 2000;
 	sensors = list("orb_air_sensor" = "Tank")
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "gH" = (
@@ -2873,6 +2983,9 @@
 	frequency = 1443;
 	id = "orb_mix_in";
 	use_power = 1;
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 4
 	},
 /turf/simulated/floor/reinforced/airless,
@@ -2929,6 +3042,9 @@
 	use_power = 1;
 	dir = 4
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/reinforced/airmix,
 /area/offworld/orbital/station/atmos_primary)
 "gQ" = (
@@ -2949,6 +3065,9 @@
 "gR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/blue{
 	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
@@ -2973,8 +3092,15 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "gV" = (
@@ -3046,6 +3172,9 @@
 	id_tag = "orb_air_sensor";
 	output = 7
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/reinforced/airmix,
 /area/offworld/orbital/station/atmos_primary)
 "hc" = (
@@ -3059,6 +3188,9 @@
 	pressure_setting = 2000;
 	sensors = list("orb_air_sensor" = "Tank")
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "hd" = (
@@ -3066,7 +3198,6 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "he" = (
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
@@ -3076,6 +3207,11 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "hf" = (
@@ -3083,6 +3219,9 @@
 	frequency = 1443;
 	id = "orb_air_in";
 	use_power = 1;
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 4
 	},
 /turf/simulated/floor/reinforced/airmix,
@@ -3121,8 +3260,12 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "hj" = (
@@ -3176,6 +3319,9 @@
 	tag_north = 3;
 	tag_west = 2
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "hq" = (
@@ -3198,7 +3344,6 @@
 /turf/simulated/wall/r_wall,
 /area/offworld/orbital/station/halls/rust_tool_storage)
 "ht" = (
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
@@ -3208,6 +3353,11 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_gas_storage)
 "hu" = (
@@ -3228,6 +3378,9 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/glass,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "hv" = (
@@ -3252,6 +3405,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/blue{
 	dir = 6
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "hy" = (
@@ -3264,6 +3420,7 @@
 /obj/structure/table/reinforced,
 /obj/item/storage/firstaid/vox,
 /obj/effect/floor_decal/corner/blue/full,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "hA" = (
@@ -3297,6 +3454,9 @@
 /area/offworld/orbital/station/beam_emitter)
 "hE" = (
 /obj/machinery/pipedispenser,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
 "hF" = (
@@ -3360,6 +3520,9 @@
 "hM" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/blue{
 	dir = 5
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/atmos_primary)
@@ -3497,12 +3660,19 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "hY" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4;
-	icon_state = "pipe-c"
+/obj/structure/cable/green{
+	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/obj/structure/disposalpipe/junction{
+	dir = 2;
+	icon_state = "pipe-j2"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "hZ" = (
 /obj/machinery/light{
 	dir = 4
@@ -3522,9 +3692,16 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
+/obj/machinery/atmospherics/pipe/simple/hidden/aux{
+	dir = 4
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/south_power_airlock)
 "ib" = (
@@ -3653,12 +3830,18 @@
 /turf/simulated/floor/tiled/monotile,
 /area/offworld/orbital/xenoarcheology)
 "in" = (
-/obj/machinery/door/airlock/glass_engineeringatmos,
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/glass_engineeringatmos{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/atmos_primary)
 "io" = (
-/obj/machinery/door/airlock/glass_engineeringatmos,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
@@ -3667,6 +3850,14 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/glass_engineeringatmos{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/atmos_primary)
 "ip" = (
@@ -3703,11 +3894,15 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Wheel Of Shame";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/backup_power)
 "is" = (
@@ -3796,6 +3991,9 @@
 "iB" = (
 /obj/machinery/door/airlock/maintenance/common,
 /obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/starboard)
 "iC" = (
@@ -3821,9 +4019,17 @@
 /area/offworld/orbital/station/halls/lower/port)
 "iE" = (
 /obj/machinery/door/airlock/glass_external/public{
-	req_one_access = list(1,5,10,19,31,47,48,52)
+	req_one_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "iF" = (
@@ -3838,6 +4044,9 @@
 	icon_state = "0-4"
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "iG" = (
@@ -3939,6 +4148,10 @@
 /obj/structure/sign/warning/airlock{
 	pixel_x = 32
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "iR" = (
@@ -3952,10 +4165,12 @@
 	c_tag = "REX - Docking Arm Lower Airlock";
 	dir = 4
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor,
 /area/offworld/orbital/station/access_shaft/lower)
 "iS" = (
 /obj/structure/closet/emcloset,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor,
 /area/offworld/orbital/station/access_shaft/lower)
 "iT" = (
@@ -3974,6 +4189,7 @@
 "iV" = (
 /obj/machinery/light,
 /obj/effect/floor_decal/corner/orange/full,
+/obj/structure/closet/emcloset,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "iW" = (
@@ -4001,9 +4217,17 @@
 	dir = 4
 	},
 /obj/machinery/door/airlock/glass_external/public{
-	req_one_access = list(1,5,10,19,31,47,48,52)
+	req_one_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "ja" = (
@@ -4071,6 +4295,9 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "jg" = (
@@ -4087,7 +4314,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/industrial/danger,
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "ji" = (
 /obj/structure/cable/green{
@@ -4121,10 +4348,14 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "yardciv_bay_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -4172,6 +4403,11 @@
 	name = "Station Intercom (General)";
 	pixel_y = -22
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "jq" = (
@@ -4223,6 +4459,9 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "jt" = (
@@ -4241,7 +4480,7 @@
 /obj/effect/floor_decal/corner/lightgrey/bordercorner{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "ju" = (
 /obj/machinery/door/firedoor,
@@ -4250,6 +4489,9 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
@@ -4356,9 +4598,10 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/aux{
-	dir = 1
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
 	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "jB" = (
@@ -4367,7 +4610,11 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "yardciv_bay_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -4525,7 +4772,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "jR" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -4537,7 +4787,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "jS" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -4564,6 +4817,9 @@
 	flags = null
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/access_shaft/lower)
 "jV" = (
@@ -4751,6 +5007,7 @@
 /obj/structure/sign/secure_eshui_facility{
 	pixel_x = -32
 	},
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "ko" = (
@@ -4772,6 +5029,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "kq" = (
@@ -4854,20 +5112,6 @@
 /obj/structure/window/reinforced,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
-"ky" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/access_shaft/lower)
 "kz" = (
 /obj/structure/table/rack/shelf/steel,
 /obj/machinery/light{
@@ -4900,6 +5144,9 @@
 	name = "Station Intercom (General)";
 	pixel_y = 24
 	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "kB" = (
@@ -4911,6 +5158,9 @@
 	},
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -4938,14 +5188,13 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/cable/green{
+	icon_state = "1-6"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "kE" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	dir = 1
-	},
-/obj/effect/map_helper/airlock/atmos/chamber_pump,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "kF" = (
@@ -4977,6 +5226,9 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "kH" = (
@@ -4991,11 +5243,17 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "kI" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "kJ" = (
@@ -5008,6 +5266,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "kK" = (
@@ -5020,7 +5279,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "kL" = (
 /obj/structure/cable/yellow{
@@ -5058,7 +5320,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/milspec,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "kP" = (
 /obj/structure/cable/green{
@@ -5309,6 +5574,7 @@
 	},
 /obj/machinery/door/airlock/glass,
 /obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "li" = (
@@ -5422,7 +5688,8 @@
 /obj/machinery/light,
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
-/turf/simulated/floor/tiled/milspec,
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "lt" = (
 /obj/effect/floor_decal/corner/orange{
@@ -5439,6 +5706,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/lightgrey/border,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "lv" = (
@@ -5472,6 +5740,9 @@
 /obj/machinery/door/firedoor/multi_tile/glass{
 	dir = 1
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "ly" = (
@@ -5502,7 +5773,6 @@
 /obj/machinery/door/window/westleft{
 	name = "Server Room";
 	opacity = 1;
-	req_access = list(30);
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden{
@@ -5510,6 +5780,9 @@
 	},
 /obj/effect/floor_decal/industrial/warning/full,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/offworld/orbital/station/telecomms)
 "lB" = (
@@ -5614,6 +5887,9 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "lH" = (
@@ -5644,6 +5920,10 @@
 /obj/item/clothing/head/radiation/teshari,
 /obj/item/clothing/head/radiation/teshari,
 /obj/item/clothing/head/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "lK" = (
@@ -5705,11 +5985,18 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "lP" = (
@@ -5724,6 +6011,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "1-8"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
@@ -5804,10 +6094,12 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "lZ" = (
-/obj/machinery/door/airlock/maintenance/int,
-/obj/effect/landmark/step_trap,
-/turf/simulated/floor/tiled/techmaint,
-/area/maintenance/orbital/lower/starboard)
+/obj/structure/sign/directions/engineering/gravgen{
+	dir = 1;
+	pixel_y = -5
+	},
+/turf/simulated/wall,
+/area/offworld/orbital/station/beam_emitter)
 "ma" = (
 /obj/structure/catwalk,
 /obj/machinery/power/apc{
@@ -5831,13 +6123,11 @@
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
 "md" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	id_tag = "orbyard_vent"
-	},
-/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /obj/effect/floor_decal/corner/orange{
 	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/aux{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
@@ -5856,19 +6146,18 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "mf" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	id_tag = "orbyard_vent"
-	},
-/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /obj/effect/floor_decal/corner/orange{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "mg" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/aux{
+	dir = 10
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -5915,6 +6204,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "mm" = (
@@ -5924,7 +6214,8 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "mn" = (
-/obj/machinery/atmospherics/pipe/manifold/hidden/aux,
+/obj/machinery/hologram/holopad,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "mo" = (
@@ -5976,13 +6267,12 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "ms" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	id_tag = "orbyard_vent"
-	},
 /obj/effect/map_helper/airlock/atmos/chamber_pump,
 /obj/effect/floor_decal/corner/orange/full{
 	dir = 1
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
@@ -5995,6 +6285,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "mu" = (
@@ -6020,6 +6311,9 @@
 	desc = "An adorable stuffed toy of a familiar robot!"
 	},
 /obj/structure/table/reinforced,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "mx" = (
@@ -6038,6 +6332,9 @@
 /obj/structure/table/reinforced,
 /obj/item/binoculars{
 	pixel_y = 6
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
@@ -6097,7 +6394,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 1
 	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/aux,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "mG" = (
@@ -6141,8 +6438,8 @@
 /obj/structure/confinement_beam_generator/lens/inner_lens{
 	dir = 4
 	},
-/obj/structure/lattice,
-/turf/space,
+/obj/machinery/shield_diffuser,
+/turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
 "mK" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
@@ -6175,23 +6472,17 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/aux_equipment)
 "mO" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	dir = 1
-	},
-/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /obj/effect/floor_decal/corner/orange{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/aux{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "mP" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	dir = 1
-	},
-/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /obj/effect/floor_decal/corner/orange,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "mQ" = (
@@ -6204,6 +6495,9 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 8
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/aux{
+	dir = 9
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "mS" = (
@@ -6213,9 +6507,10 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/aux{
-	dir = 1
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
 	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "mT" = (
@@ -6305,11 +6600,13 @@
 /area/maintenance/orbital/lower/fore)
 "na" = (
 /obj/machinery/door/airlock/maintenance_hatch{
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor/glass,
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "nb" = (
@@ -6431,6 +6728,9 @@
 /obj/effect/floor_decal/corner/orange/full{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "np" = (
@@ -6479,7 +6779,7 @@
 "nu" = (
 /obj/machinery/door/airlock/maintenance/int,
 /obj/effect/landmark/electrify_door/twentyfive,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/starboard)
 "nv" = (
 /obj/effect/shuttle_landmark/premade/generic/beltmine{
@@ -6799,13 +7099,15 @@
 "ob" = (
 /obj/machinery/door/airlock/highsecurity{
 	name = "AI Backup Generator";
-	req_one_access = list(16,52,56)
+	req_one_access = null
 	},
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/command/ai_upload,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/ce,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/telecomms)
 "oc" = (
@@ -6937,16 +7239,15 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "on" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	id_tag = "orbyard_vent"
-	},
 /obj/effect/map_helper/airlock/atmos/chamber_pump,
 /obj/machinery/light{
 	dir = 1
 	},
 /obj/effect/floor_decal/corner/orange/full{
 	dir = 8
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
@@ -7077,20 +7378,21 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/effect/map_helper/airlock/sensor/int_sensor,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 4
-	},
 /obj/machinery/airlock_sensor/airlock_interior/shuttle{
 	pixel_y = -27;
 	dir = 4;
 	pixel_x = 10
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/south_power_airlock)
@@ -7110,10 +7412,13 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "oB" = (
-/obj/random/trash,
-/obj/structure/disposalpipe/segment,
+/obj/structure/cable/green,
+/obj/machinery/power/smes/buildable/max_charge_max_input{
+	RCon_tag = "PTL - XenoArch";
+	name = "SMES - XenoArch"
+	},
 /turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/area/maintenance/orbital/lower/aft)
 "oC" = (
 /obj/item/radio/intercom{
 	dir = 8;
@@ -7369,10 +7674,14 @@
 /turf/simulated/wall/r_wall,
 /area/offworld/orbital/station/telecomms)
 "pb" = (
-/obj/machinery/atmospherics/pipe/manifold/hidden/aux,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "pc" = (
@@ -7602,7 +7911,6 @@
 "pw" = (
 /obj/random/maintenance,
 /obj/machinery/light/small,
-/obj/effect/floorbreak,
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/starboard)
 "px" = (
@@ -7647,6 +7955,11 @@
 	dir = 1;
 	c_tag = "REX - Beam Fore Airlock"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "pC" = (
@@ -7726,12 +8039,14 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/rust_cooling)
 "pO" = (
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/rust_cooling)
 "pP" = (
@@ -7823,6 +8138,7 @@
 /obj/machinery/light/small{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights,
 /turf/space,
 /area/space)
 "pZ" = (
@@ -7860,11 +8176,15 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "qc" = (
@@ -7880,8 +8200,13 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "qe" = (
@@ -8048,7 +8373,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/kafel_full,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/spelunker)
 "qu" = (
 /obj/machinery/atmospherics/pipe/simple/visible/green{
@@ -8062,6 +8390,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "1-10"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
@@ -8299,13 +8630,15 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hazmat Suit Storage";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "qO" = (
@@ -8371,7 +8704,7 @@
 /obj/machinery/ai_status_display{
 	pixel_y = 32
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "qU" = (
 /obj/structure/disposalpipe/segment,
@@ -8420,7 +8753,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/kafel_full,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/spelunker)
 "qZ" = (
 /obj/structure/toilet{
@@ -8538,7 +8874,10 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/kafel_full,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/spelunker)
 "ri" = (
 /obj/machinery/atmospherics/binary/pump/high_power{
@@ -8620,6 +8959,12 @@
 /obj/machinery/vending/fitness{
 	dir = 8;
 	pixel_x = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
@@ -8709,9 +9054,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "rx" = (
@@ -8728,10 +9070,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 10
 	},
-/obj/structure/cable/green{
-	icon_state = "2-8"
-	},
 /obj/effect/catwalk_plated,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "ry" = (
@@ -8755,7 +9097,7 @@
 "rz" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/structure/anomaly_container,
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "rA" = (
 /obj/structure/window/maintenance_panel{
@@ -8806,7 +9148,15 @@
 /area/offworld/orbital/station/rust_core)
 "rE" = (
 /obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/maintenance/common,
+/obj/structure/sign/christmas/wreath,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation";
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/offworld/orbital/station/halls/lower/port)
 "rF" = (
@@ -8895,14 +9245,16 @@
 /obj/machinery/status_display{
 	pixel_y = 32
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "rP" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hazmat Suit Storage";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
 "rQ" = (
@@ -8952,6 +9304,11 @@
 	dir = 1;
 	c_tag = "REX - Starboard Solar Airlock"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "rW" = (
@@ -8983,6 +9340,9 @@
 /obj/machinery/camera/network/engineering_outpost{
 	dir = 4;
 	c_tag = "REX - Starboard Solars"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/starboard_solars)
@@ -9096,6 +9456,9 @@
 /obj/machinery/camera/network/engineering_outpost{
 	c_tag = "REX - Reserve Wheel Generator"
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
 "sj" = (
@@ -9105,6 +9468,7 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 10
 	},
+/obj/structure/closet/emcloset,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "sk" = (
@@ -9276,6 +9640,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-4"
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_core)
 "sC" = (
@@ -9784,7 +10149,7 @@
 /obj/machinery/computer/rdconsole_tg/cargo_remote{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "tA" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
@@ -9875,7 +10240,6 @@
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "tJ" = (
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
@@ -9886,6 +10250,10 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
 "tK" = (
@@ -9957,6 +10325,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
@@ -10141,11 +10512,12 @@
 /area/offworld/orbital/exterior/starboard_solars)
 "um" = (
 /obj/structure/sign/warning/nosmoking_2,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "un" = (
 /obj/machinery/door/airlock/glass,
 /obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "uo" = (
@@ -10212,8 +10584,13 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "uu" = (
@@ -10335,10 +10712,11 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
 "uF" = (
-/obj/machinery/door/airlock/maintenance/int,
-/obj/item/assembly/mousetrap/armed,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/starboard)
+/obj/structure/sign/directions/engineering/gravgen{
+	dir = 1
+	},
+/turf/simulated/wall,
+/area/offworld/orbital/station/halls/lower/fore)
 "uG" = (
 /obj/machinery/light,
 /obj/effect/floor_decal/corner/orange{
@@ -10456,7 +10834,10 @@
 	icon_state = "9-10"
 	},
 /obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/maintenance/engi,
+/obj/machinery/door/airlock/maintenance/engi{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/offworld/orbital/station/rust_backup_power)
 "uU" = (
@@ -10539,8 +10920,14 @@
 /obj/structure/cable/green{
 	icon_state = "5-6"
 	},
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_backup_power)
 "vc" = (
@@ -10608,6 +10995,7 @@
 	dir = 1
 	},
 /obj/machinery/meter,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "vk" = (
@@ -10660,7 +11048,11 @@
 /obj/structure/sign/directions/evac{
 	pixel_y = -2
 	},
-/turf/simulated/wall/r_wall,
+/obj/structure/sign/directions/engineering/gravgen{
+	dir = 1;
+	pixel_y = 6
+	},
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "vp" = (
 /obj/structure/sign/directions/evac{
@@ -10718,6 +11110,9 @@
 	dir = 9
 	},
 /obj/effect/floor_decal/industrial/rad_floor/yellow,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "vv" = (
@@ -10729,6 +11124,7 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 10
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "vw" = (
@@ -10759,20 +11155,15 @@
 	dir = 10
 	},
 /obj/structure/sign/poster,
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
 "vz" = (
-/obj/effect/floor_decal/corner/orange{
-	dir = 5
+/obj/structure/cable/green,
+/obj/machinery/power/terminal{
+	dir = 8
 	},
-/obj/structure/cable/yellow{
-	icon_state = "4-8"
-	},
-/obj/structure/sign/warning/nosmoking_2{
-	pixel_y = 32
-	},
-/turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/lower/fore)
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "vA" = (
 /obj/structure/window/phoronreinforced,
 /obj/structure/window/phoronreinforced{
@@ -10928,6 +11319,9 @@
 	},
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -11085,6 +11479,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-4"
 	},
+/obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "wm" = (
@@ -11127,12 +11522,13 @@
 /area/offworld/orbital/station/rust_core)
 "wr" = (
 /obj/structure/sign/warning/deathsposal,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/xenoarcheology/blackhole)
 "ws" = (
 /obj/machinery/atmospherics/binary/pump{
 	dir = 4
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "wt" = (
@@ -11140,7 +11536,6 @@
 /obj/machinery/light/small{
 	dir = 1
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/starboard)
 "wu" = (
@@ -11352,11 +11747,13 @@
 	dir = 8
 	},
 /obj/machinery/door/window/southleft{
-	name = "Hazmat Storage";
-	req_one_access = list(11,24)
+	name = "Hazmat Storage"
 	},
 /obj/structure/window/reinforced{
 	dir = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
@@ -11373,11 +11770,13 @@
 	dir = 4
 	},
 /obj/machinery/door/window/southright{
-	name = "Hazmat Storage";
-	req_one_access = list(11,24)
+	name = "Hazmat Storage"
 	},
 /obj/structure/window/reinforced{
 	dir = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/fore)
@@ -11873,6 +12272,9 @@
 	},
 /obj/machinery/light,
 /obj/effect/floor_decal/corner/black,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/burn_chamber)
 "xP" = (
@@ -11926,6 +12328,12 @@
 	dir = 4
 	},
 /obj/machinery/light,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/phoronics/burn_chamber)
 "xS" = (
@@ -12030,10 +12438,14 @@
 	},
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Supply";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/tiled/steel_ridged,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/overflow_storage)
 "ye" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red,
@@ -12156,8 +12568,16 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Burn Chamber";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/burn_chamber)
 "yo" = (
@@ -12187,8 +12607,16 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Burn Chamber";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/burn_chamber)
 "yq" = (
@@ -12206,6 +12634,9 @@
 /obj/structure/catwalk,
 /obj/structure/cable/yellow{
 	icon_state = "1-4"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/starboard_solars)
@@ -12323,7 +12754,7 @@
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/white,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "yF" = (
 /obj/effect/floor_decal/industrial/outline/cut_corners/blue,
@@ -12363,6 +12794,9 @@
 	dir = 2
 	},
 /obj/effect/floor_decal/corner/purple{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
@@ -12413,6 +12847,12 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/warning/color/red{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 8
 	},
 /turf/simulated/floor/reinforced,
@@ -12469,8 +12909,9 @@
 /turf/simulated/floor/airless,
 /area/space)
 "yS" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/phoronics/pressure_release)
+/obj/machinery/shield_diffuser,
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/emitter_cooling)
 "yT" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 8
@@ -12626,7 +13067,7 @@
 /obj/effect/floor_decal/industrial/warning/color/red{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/white,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics)
 "zh" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow,
@@ -12680,7 +13121,7 @@
 /area/offworld/orbital/phoronics/burn_chamber)
 "zk" = (
 /obj/structure/sign/warning/deathsposal,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/phoronics/pressure_release)
 "zl" = (
 /obj/structure/sink{
@@ -12725,6 +13166,7 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 10
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
 "zp" = (
@@ -12972,6 +13414,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/pressure_release)
@@ -13292,7 +13737,7 @@
 /obj/item/tool/screwdriver{
 	pixel_y = 15
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "Ad" = (
 /obj/machinery/firealarm{
@@ -13332,7 +13777,7 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 4
+	dir = 5
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -13417,8 +13862,15 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Break Room";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "At" = (
@@ -13599,6 +14051,7 @@
 	dir = 1
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/pressure_release)
 "AO" = (
@@ -13649,6 +14102,9 @@
 	pixel_y = 24;
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "AU" = (
@@ -13664,8 +14120,15 @@
 	},
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Break Room";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "AV" = (
@@ -13747,6 +14210,10 @@
 /obj/machinery/camera/network/engineering_outpost{
 	c_tag = "REX - Beam Aft Airlock"
 	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "Bd" = (
@@ -13787,7 +14254,7 @@
 "Bf" = (
 /obj/machinery/door/airlock/glass_external{
 	name = "Bomb Range Access";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
@@ -13802,6 +14269,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/bomb_test_range)
 "Bg" = (
@@ -13849,8 +14320,11 @@
 	},
 /obj/effect/floor_decal/industrial/hatch/red,
 /obj/machinery/door/window/brigdoor{
-	req_access = list(8);
+	req_access = null;
 	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/phoronics/bomb_test_range)
@@ -13910,6 +14384,9 @@
 	icon_state = "0-2"
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "Bs" = (
@@ -13985,6 +14462,12 @@
 /area/offworld/orbital/phoronics/breakroom)
 "Bz" = (
 /obj/effect/landmark/holiday_event_spawn,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "BA" = (
@@ -14246,6 +14729,9 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/corner/purple,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "BZ" = (
@@ -14414,6 +14900,9 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "Ci" = (
@@ -14511,6 +15000,9 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 5
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
 "Cq" = (
@@ -14580,6 +15072,9 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/warning,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "Cu" = (
@@ -14613,6 +15108,12 @@
 	dir = 10
 	},
 /obj/machinery/hologram/holopad,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "Cy" = (
@@ -14706,8 +15207,12 @@
 /area/offworld/orbital/phoronics)
 "CH" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/maintenance/engi,
-/turf/simulated/floor/tiled/techfloor/grid,
+/obj/machinery/door/airlock/maintenance/engi{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/turf/simulated/floor/tiled/techfloor,
 /area/maintenance/orbital/lower/starboard)
 "CI" = (
 /turf/simulated/wall/r_wall,
@@ -14736,8 +15241,10 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics EVA";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/airlock)
 "CL" = (
@@ -14792,7 +15299,7 @@
 	dir = 5
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 4
+	dir = 6
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -15031,12 +15538,14 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 8
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 5
-	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "Dh" = (
@@ -15057,6 +15566,11 @@
 /obj/effect/floor_decal/corner/black{
 	dir = 1
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "Di" = (
@@ -15067,6 +15581,9 @@
 /obj/effect/floor_decal/industrial/warning/color/red,
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
@@ -15090,6 +15607,11 @@
 	dir = 10
 	},
 /obj/effect/floor_decal/corner/black,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "Dl" = (
@@ -15117,6 +15639,11 @@
 	dir = 6
 	},
 /obj/effect/floor_decal/corner/black,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381;
+	dir = 1
+	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "Dn" = (
@@ -15126,9 +15653,11 @@
 	locked = 1;
 	name = "Reactor Core";
 	rad_insulation = 0;
-	req_access = list(11)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/reinforced,
 /area/offworld/orbital/station/rust_core)
 "Do" = (
@@ -15219,6 +15748,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/solar_control)
 "Dv" = (
@@ -15237,6 +15769,9 @@
 "Dx" = (
 /obj/machinery/vending/foodfast,
 /obj/item/geiger/wall/north,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/wood,
 /area/offworld/orbital/phoronics/breakroom)
 "Dy" = (
@@ -15374,6 +15909,9 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "DL" = (
@@ -15418,7 +15956,9 @@
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "DP" = (
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
@@ -15430,15 +15970,18 @@
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/effect/map_helper/airlock/sensor/int_sensor,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/airlock)
 "DQ" = (
-/obj/machinery/atmospherics/pipe/manifold/hidden/aux,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "DR" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 9
+/obj/machinery/atmospherics/pipe/manifold/hidden/aux{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
@@ -15449,7 +15992,9 @@
 /turf/space,
 /area/space)
 "DT" = (
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
 	pixel_x = 9;
 	dir = 4;
@@ -15458,6 +16003,9 @@
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/effect/map_helper/airlock/sensor/ext_sensor,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/airlock)
 "DU" = (
@@ -15472,8 +16020,13 @@
 	},
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics Break Room";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/breakroom)
 "DW" = (
@@ -15692,11 +16245,18 @@
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics/airlock)
 "Ej" = (
+/obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
-/obj/machinery/door/firedoor/glass,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics)
 "Ek" = (
@@ -15760,9 +16320,6 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 5
 	},
@@ -15775,6 +16332,9 @@
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "2-8"
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
@@ -15818,11 +16378,18 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_atmos{
 	name = "Phoronics";
-	req_one_access = list(24,40)
+	req_one_access = null
 	},
-/obj/machinery/door/firedoor/glass,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics)
 "Es" = (
@@ -16035,6 +16602,10 @@
 /obj/effect/floor_decal/corner/orange/full{
 	dir = 1
 	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "EG" = (
@@ -16085,7 +16656,7 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/milspec,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/station/access_shaft/lower)
 "EK" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -16219,17 +16790,16 @@
 /area/offworld/orbital/phoronics/gas_storage)
 "EZ" = (
 /obj/machinery/door/airlock/highsecurity{
-	req_one_access = list(24,40);
+	req_one_access = null;
 	name = "Gas Storage"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "Fa" = (
-/obj/machinery/door/airlock/highsecurity{
-	req_one_access = list(24,40);
-	name = "Gas Storage"
-	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -16239,6 +16809,13 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/highsecurity{
+	req_one_access = null;
+	name = "Gas Storage"
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/phoronics/gas_storage)
 "Fb" = (
@@ -16331,6 +16908,10 @@
 /obj/effect/floor_decal/corner/lightgrey/border{
 	dir = 10
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "Fl" = (
@@ -16546,6 +17127,10 @@
 /obj/machinery/light/small{
 	dir = 1
 	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "FK" = (
@@ -16572,10 +17157,17 @@
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/phoronics)
 "FP" = (
-/obj/machinery/door/airlock/maintenance/int,
-/obj/effect/landmark/electrify_door/ten,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/starboard)
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/obj/structure/cable/green{
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/fore)
 "FQ" = (
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 4
@@ -16620,6 +17212,7 @@
 "FU" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/maintenance/common,
+/obj/structure/sign/christmas/wreath,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/aft)
 "FV" = (
@@ -16632,6 +17225,9 @@
 /obj/machinery/camera/network/engineering_outpost{
 	c_tag = "REX - Research Hallway South";
 	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "6-9"
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -16720,7 +17316,7 @@
 /area/offworld/orbital/station/halls/lower/port)
 "Ge" = (
 /obj/structure/sign/explosive,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/phoronics/breakroom)
 "Gf" = (
 /obj/machinery/camera/network/ai_sat{
@@ -16918,13 +17514,18 @@
 /obj/effect/floor_decal/corner/orange/full{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/backup_power)
 "GF" = (
-/obj/structure/table/reinforced,
-/obj/structure/candybowl/engineering,
+/obj/effect/floor_decal/corner/orange{
+	dir = 9
+	},
+/obj/structure/closet/emcloset,
 /turf/simulated/floor/tiled/milspec,
-/area/offworld/orbital/station/halls/stairs_lower)
+/area/offworld/orbital/station/beam_emitter)
 "GG" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -17034,6 +17635,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "GQ" = (
@@ -17080,6 +17682,9 @@
 /obj/machinery/atmospherics/pipe/simple/visible/green{
 	dir = 5
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "GY" = (
@@ -17115,12 +17720,18 @@
 "Hb" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/machinery/atmospherics/pipe/simple/visible/green,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "Hc" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/machinery/atmospherics/pipe/manifold/visible/green{
 	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
@@ -17194,6 +17805,9 @@
 "Hk" = (
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/solar_control)
@@ -17317,7 +17931,7 @@
 /turf/space,
 /area/space)
 "Hz" = (
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "HA" = (
 /obj/machinery/power/thermoregulator,
@@ -17612,11 +18226,15 @@
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/aft)
 "HU" = (
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "HV" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/maintenance/cargo,
+/obj/machinery/door/airlock/maintenance/cargo{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/aft)
 "HW" = (
@@ -17670,6 +18288,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable/green{
 	icon_state = "1-2"
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/blackhole)
@@ -17773,7 +18394,7 @@
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "Ij" = (
 /obj/structure/sign/department/engine,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "Ik" = (
 /obj/machinery/disposal,
@@ -17800,11 +18421,6 @@
 /obj/random/maintenance,
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/aft)
-"In" = (
-/obj/effect/floorbreak,
-/obj/machinery/light/small,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/aft)
 "Io" = (
 /obj/machinery/light{
 	dir = 8
@@ -17812,12 +18428,8 @@
 /turf/simulated/floor/tiled/monotile,
 /area/offworld/orbital/xenoarcheology)
 "Ip" = (
-/obj/structure/window/reinforced{
-	dir = 1
-	},
 /obj/machinery/door/window{
-	dir = 8;
-	req_one_access = list(31,48)
+	dir = 8
 	},
 /obj/machinery/conveyor{
 	dir = 8;
@@ -17837,15 +18449,11 @@
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "Ir" = (
-/obj/structure/window/reinforced{
-	dir = 1
+/obj/structure/sign/levels/engineering/gravgen{
+	pixel_y = -5
 	},
-/obj/machinery/conveyor{
-	dir = 8;
-	id = "orbanom"
-	},
-/turf/simulated/floor/tiled,
-/area/offworld/orbital/xenoarcheology)
+/turf/simulated/wall,
+/area/offworld/orbital/station/halls/lower/fore)
 "Is" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 8
@@ -17882,6 +18490,10 @@
 /obj/item/clothing/head/radiation/teshari,
 /obj/item/clothing/head/radiation/teshari,
 /obj/item/clothing/head/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "Iw" = (
@@ -18032,7 +18644,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "IH" = (
 /obj/machinery/light{
@@ -18085,7 +18697,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/plating,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "IK" = (
 /obj/structure/disposalpipe/segment,
@@ -18133,6 +18745,7 @@
 "IO" = (
 /obj/effect/floor_decal/industrial/warning,
 /obj/effect/floor_decal/industrial/stand_clear/yellow,
+/obj/structure/window/reinforced,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "IP" = (
@@ -18145,6 +18758,7 @@
 "IQ" = (
 /obj/effect/floor_decal/industrial/warning,
 /obj/machinery/hologram/holopad,
+/obj/structure/window/reinforced,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "IR" = (
@@ -18200,13 +18814,16 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/solar_control)
 "IW" = (
 /obj/structure/anomaly_container,
 /obj/structure/anomaly_container,
 /obj/effect/floor_decal/industrial/outline/yellow,
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "IX" = (
 /obj/structure/table/rack,
@@ -18259,8 +18876,13 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "Jb" = (
@@ -18350,7 +18972,7 @@
 	pixel_x = 12;
 	pixel_y = -8
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "Jl" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -18508,9 +19130,10 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 1
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 6
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
 	},
+/obj/effect/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/port_airlock)
 "Jz" = (
@@ -18589,6 +19212,9 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/access_shaft/lower)
 "JG" = (
@@ -18624,9 +19250,15 @@
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/aft)
 "JJ" = (
-/obj/machinery/door/airlock/maintenance/engi,
+/obj/machinery/door/airlock/maintenance/engi{
+	req_one_access = null
+	},
 /obj/machinery/door/firedoor,
-/turf/simulated/floor/tiled/techfloor/grid,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_backup_power)
 "JK" = (
 /obj/structure/cable/yellow{
@@ -18662,9 +19294,11 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
 "JN" = (
-/obj/structure/disposalpipe/segment,
+/obj/structure/cable/green{
+	icon_state = "2-9"
+	},
 /turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/area/maintenance/orbital/lower/aft)
 "JO" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 2
@@ -18698,14 +19332,14 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "JT" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "JU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -18777,8 +19411,8 @@
 /obj/effect/floor_decal/corner/orange{
 	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/aux{
-	dir = 9
+/obj/machinery/atmospherics/pipe/manifold/hidden/aux{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
@@ -18856,7 +19490,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
@@ -18866,6 +19501,9 @@
 	dir = 4
 	},
 /obj/effect/map_helper/airlock/sensor/ext_sensor,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/central)
 "Kg" = (
@@ -19024,7 +19662,6 @@
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "Kt" = (
-/obj/effect/floorbreak,
 /obj/structure/trash_pile,
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/aft)
@@ -19103,9 +19740,13 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/central)
 "KD" = (
@@ -19142,17 +19783,21 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/south_power_airlock)
 "KH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "KI" = (
 /obj/structure/cable/cyan{
@@ -19210,6 +19855,9 @@
 /obj/structure/sign/warning/deathsposal{
 	pixel_x = -32
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "KO" = (
@@ -19220,6 +19868,9 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/white,
@@ -19251,6 +19902,9 @@
 /obj/effect/floor_decal/corner/purple{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "KR" = (
@@ -19264,6 +19918,9 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/white,
@@ -19282,6 +19939,9 @@
 /obj/structure/extinguisher_cabinet{
 	dir = 8;
 	pixel_x = 30
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/tank_storage)
@@ -19321,6 +19981,9 @@
 /obj/effect/floor_decal/corner/purple{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "KX" = (
@@ -19355,6 +20018,9 @@
 /obj/effect/floor_decal/corner/purple{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "KZ" = (
@@ -19374,6 +20040,9 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/white,
@@ -19431,6 +20100,9 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/white,
@@ -19531,7 +20203,7 @@
 	monitored_alarm_ids = list("orbital_isolation_one","orbital_isolation_two","orbital_isolation_three");
 	req_one_access = list(47,24,11)
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "Lp" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -19551,7 +20223,7 @@
 	},
 /obj/effect/floor_decal/industrial/outline/blue,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "Ls" = (
 /obj/effect/floor_decal/corner/orange{
@@ -19646,9 +20318,22 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/door/airlock/glass_mining{
-	name = "Xenoarcheology Tank Storage"
+	name = "Xenoarcheology Tank Storage";
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/sign/christmas/wreath,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "LA" = (
@@ -19666,6 +20351,9 @@
 	},
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -19789,8 +20477,21 @@
 "LK" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/glass_mining{
-	name = "Xenoarcheology Equipment Storage"
+	name = "Xenoarcheology Equipment Storage";
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "LL" = (
@@ -19853,8 +20554,21 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/door/airlock/glass_mining{
-	name = "Xenoarcheology Equipment Storage"
+	name = "Xenoarcheology Equipment Storage";
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "LP" = (
@@ -19911,14 +20625,9 @@
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "LT" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/turf/simulated/floor/tiled,
-/area/offworld/orbital/xenoarcheology)
+/obj/structure/sign/warning/radioactive,
+/turf/simulated/wall,
+/area/offworld/orbital/station/halls/lower/fore)
 "LU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
@@ -19930,7 +20639,7 @@
 /obj/structure/bed/chair/office/dark{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "LV" = (
 /obj/random/maintenance/misc,
@@ -20022,9 +20731,18 @@
 	pixel_y = -26
 	},
 /obj/machinery/door/airlock/glass_mining{
-	name = "Xenoarcheology"
+	name = "Xenoarcheology";
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/xenoarcheology)
 "Mb" = (
@@ -20042,6 +20760,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/purple/border,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Mc" = (
@@ -20066,6 +20785,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/brown/border,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Me" = (
@@ -20140,6 +20860,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/purple/border,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Mj" = (
@@ -20205,6 +20926,7 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/purple/border,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Mn" = (
@@ -20254,12 +20976,10 @@
 	},
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/purple/border,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Mq" = (
-/obj/structure/cable/green{
-	icon_state = "1-8"
-	},
 /obj/structure/disposalpipe/junction{
 	dir = 1;
 	icon_state = "pipe-j2"
@@ -20271,9 +20991,12 @@
 	dir = 4
 	},
 /obj/structure/cable/green{
-	icon_state = "1-2"
+	icon_state = "4-8"
 	},
 /obj/effect/catwalk_plated,
+/obj/structure/cable/green{
+	icon_state = "2-4"
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "Mr" = (
@@ -20284,6 +21007,10 @@
 	dir = 6
 	},
 /obj/effect/landmark/holiday_event_spawn,
+/obj/structure/sign/christmas/lights,
+/obj/structure/cable/green{
+	icon_state = "5-8"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Ms" = (
@@ -20307,6 +21034,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "0-5"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology/isolation_a)
@@ -20341,6 +21071,13 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/sign/christmas/wreath,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/lower_medical_treatment)
 "Mx" = (
@@ -20355,6 +21092,9 @@
 	},
 /obj/effect/floor_decal/corner/purple{
 	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
@@ -20380,7 +21120,7 @@
 /area/offworld/orbital/station/rust_core)
 "MA" = (
 /obj/machinery/chem_master,
-/turf/simulated/floor/tiled/monotile,
+/turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "MB" = (
 /obj/machinery/light/small{
@@ -20420,10 +21160,19 @@
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "MG" = (
-/obj/machinery/door/airlock/glass_mining{
-	name = "Xenoarcheology"
-	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/glass_mining{
+	name = "Xenoarcheology";
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/offworld/orbital/xenoarcheology)
 "MH" = (
@@ -20450,9 +21199,16 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
 "MJ" = (
@@ -20597,9 +21353,6 @@
 "MX" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
@@ -20610,6 +21363,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 5
 	},
+/obj/structure/closet/emcloset,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
 "MZ" = (
@@ -20625,8 +21379,21 @@
 /area/offworld/orbital/station/halls/lower/port)
 "Na" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/maintenance/common,
-/turf/simulated/floor/tiled/techfloor/grid,
+/obj/structure/cable/green{
+	icon_state = "5-9"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-10"
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation";
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "Nb" = (
 /obj/machinery/hologram/holopad,
@@ -20675,8 +21442,18 @@
 	icon_state = "4-10"
 	},
 /obj/machinery/door/airlock/glass_mining{
-	name = "Isolation A"
+	name = "Isolation A";
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights,
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_a)
 "Nh" = (
@@ -20753,6 +21530,11 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
+"No" = (
+/obj/structure/table/reinforced,
+/obj/structure/candybowl/engineering,
+/turf/simulated/floor/wood/alt,
+/area/maintenance/orbital/lower/starboard)
 "Np" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable/green{
@@ -20801,7 +21583,8 @@
 	icon_state = "0-2"
 	},
 /obj/machinery/power/smes/buildable/max_charge_max_output{
-	RCon_tag = "Power - Solars Orbital"
+	RCon_tag = "Power - Solars Orbital";
+	name = "PTL - Solar's"
 	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/solar_control)
@@ -20837,6 +21620,9 @@
 	rcon_setting = 3;
 	pixel_y = 26
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology/isolation_a)
 "Ny" = (
@@ -20859,6 +21645,9 @@
 /obj/effect/floor_decal/corner/purple{
 	dir = 1
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology)
 "Nz" = (
@@ -20869,6 +21658,9 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/floor/tiled,
@@ -20895,6 +21687,9 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
 	dir = 1
 	},
 /turf/simulated/floor/tiled,
@@ -20983,6 +21778,9 @@
 	dir = 8
 	},
 /obj/machinery/hologram/holopad,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
 "NI" = (
@@ -21008,13 +21806,23 @@
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/beam_emitter)
+"NL" = (
+/obj/structure/table/reinforced,
+/obj/structure/candybowl/engineering,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "NM" = (
 /obj/structure/table/standard,
 /obj/item/radio/intercom{
@@ -21085,8 +21893,18 @@
 	icon_state = "2-9"
 	},
 /obj/machinery/door/airlock/glass_mining{
-	name = "Isolation B"
+	name = "Isolation B";
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_b)
 "NR" = (
@@ -21118,8 +21936,18 @@
 	icon_state = "2-9"
 	},
 /obj/machinery/door/airlock/glass_mining{
-	name = "Isolation C"
+	name = "Isolation C";
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/xenoarcheology/isolation_c)
 "NU" = (
@@ -21173,6 +22001,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology/isolation_b)
 "NZ" = (
@@ -21183,7 +22012,7 @@
 "Oa" = (
 /obj/machinery/door/airlock/maintenance/int,
 /obj/effect/landmark/electrify_door/five,
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/starboard)
 "Ob" = (
 /obj/machinery/alarm/monitor/isolation{
@@ -21192,6 +22021,7 @@
 	pixel_x = 26;
 	rcon_setting = 3
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology/isolation_b)
 "Oc" = (
@@ -21201,6 +22031,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology/isolation_c)
 "Od" = (
@@ -21215,6 +22046,7 @@
 	pixel_x = 26;
 	rcon_setting = 3
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/xenoarcheology/isolation_c)
 "Of" = (
@@ -21234,10 +22066,6 @@
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
 /obj/machinery/atmospherics/pipe/manifold/hidden/aux,
 /obj/effect/catwalk_plated,
-/obj/structure/disposalpipe/segment{
-	dir = 8;
-	icon_state = "pipe-c"
-	},
 /obj/structure/disposalpipe/junction{
 	dir = 4;
 	icon_state = "pipe-j2"
@@ -21504,6 +22332,21 @@
 /obj/item/flashlight/lamp,
 /turf/simulated/floor/tiled/dark,
 /area/offworld/orbital/xenoarcheology/isolation_c)
+"OF" = (
+/obj/machinery/light{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 9
+	},
+/obj/structure/closet/emcloset,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/beam_emitter)
+"OG" = (
+/turf/simulated/wall{
+	can_open = 1
+	},
+/area/maintenance/orbital/lower/aft)
 "OH" = (
 /turf/simulated/wall/r_wall,
 /area/maintenance/orbital/lower/starboard)
@@ -21555,10 +22398,6 @@
 "OO" = (
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/starboard)
-"OP" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/starboard)
 "OQ" = (
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
@@ -21573,6 +22412,9 @@
 /area/offworld/orbital/station/halls/rust_entry)
 "OR" = (
 /obj/random/maintenance,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/starboard)
 "OS" = (
@@ -21589,6 +22431,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "0-1"
+	},
+/obj/structure/cable/green{
+	icon_state = "0-2"
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
@@ -21615,12 +22460,20 @@
 /area/offworld/orbital/station/rust_core)
 "OW" = (
 /obj/structure/sign/warning/high_voltage,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
-"OY" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/wood/alt/broken,
-/area/maintenance/orbital/lower/starboard)
+"OX" = (
+/obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/maintenance/cargo{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
+/turf/simulated/floor/tiled/techfloor,
+/area/maintenance/orbital/lower/aft)
 "OZ" = (
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/starboard)
@@ -21637,10 +22490,6 @@
 /obj/machinery/atmospherics/unary/heat_exchanger,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
-"Pc" = (
-/obj/effect/floorbreak,
-/turf/simulated/floor/wood/alt,
-/area/maintenance/orbital/lower/starboard)
 "Pd" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -21689,9 +22538,6 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
@@ -21764,9 +22610,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
-"Pv" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/phoronics/gas_storage)
 "Pw" = (
 /turf/simulated/wall,
 /area/muriki/elevator/yardlower)
@@ -21805,6 +22648,9 @@
 	},
 /obj/effect/floor_decal/corner/orange{
 	dir = 9
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
@@ -21869,12 +22715,59 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
+"Qn" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/atmos_primary)
+"Qr" = (
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/wood,
+/area/offworld/orbital/phoronics/breakroom)
+"Qt" = (
+/obj/effect/floor_decal/corner/black{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/purple,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/tiled/white,
+/area/offworld/orbital/phoronics)
+"Qv" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/blue{
+	dir = 9
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/atmos_primary)
 "Qx" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 6
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
+"QA" = (
+/obj/machinery/atmospherics/pipe/simple/visible/red{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/airless,
+/area/offworld/orbital/station/atmos_primary)
 "QB" = (
 /obj/random/trash,
 /obj/structure/cable/green{
@@ -21882,6 +22775,49 @@
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
+"QC" = (
+/obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/glass_atmos{
+	name = "Phoronics Break Room";
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/phoronics/breakroom)
+"QD" = (
+/obj/effect/floor_decal/corner/black{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/purple{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/purple,
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/tiled/white,
+/area/offworld/orbital/phoronics)
+"QE" = (
+/obj/structure/lattice,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/space,
+/area/space)
+"QF" = (
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/space,
+/area/space)
+"QH" = (
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/wood/alt,
+/area/maintenance/orbital/lower/starboard)
 "QI" = (
 /obj/machinery/light/small{
 	dir = 8
@@ -21905,8 +22841,34 @@
 /obj/effect/floor_decal/corner/blue/full{
 	dir = 4
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
+"QL" = (
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"QM" = (
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/space,
+/area/space)
+"QO" = (
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/space,
+/area/space)
+"QP" = (
+/obj/structure/flora/tree/pine/xmas/presents,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "QQ" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
@@ -21919,6 +22881,46 @@
 /obj/effect/floor_decal/eshui/emblem/eshui_r,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
+"QR" = (
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/space,
+/area/space)
+"QT" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/aux{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"QW" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/access_shaft/lower)
+"QY" = (
+/obj/structure/closet/emcloset,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor,
+/area/offworld/orbital/station/access_shaft/lower)
 "QZ" = (
 /obj/machinery/alarm{
 	dir = 4;
@@ -21929,6 +22931,30 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/aux_equipment)
+"Ra" = (
+/obj/structure/table/woodentable,
+/obj/random/maintenance/foodstuff,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/wood/alt,
+/area/maintenance/orbital/lower/starboard)
+"Rc" = (
+/obj/structure/sign/christmas/lights,
+/turf/space,
+/area/space)
+"Re" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
 "Rg" = (
 /obj/random/trash,
 /turf/simulated/floor/plating,
@@ -21946,6 +22972,21 @@
 /obj/effect/floor_decal/industrial/warning,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
+"Ri" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
 "Rj" = (
 /obj/item/geiger/wall/east,
 /obj/effect/floor_decal/corner/orange{
@@ -21975,6 +23016,19 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
+"Rm" = (
+/obj/structure/lattice,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/space,
+/area/space)
+"Rn" = (
+/obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/glass,
+/obj/structure/sign/christmas/wreath,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/halls/lower/port)
 "Ro" = (
 /obj/structure/catwalk,
 /obj/structure/cable/yellow{
@@ -21985,6 +23039,23 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/starboard_solars)
+"Rs" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 4
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
 "Rx" = (
 /obj/structure/cable/green{
 	icon_state = "1-8"
@@ -21998,6 +23069,12 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"Rz" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/access_shaft/lower)
 "RA" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
@@ -22011,14 +23088,29 @@
 /obj/effect/floor_decal/industrial/warning,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
+"RB" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
 "RC" = (
-/obj/random/trash,
-/obj/structure/disposalpipe/segment{
-	dir = 8;
-	icon_state = "pipe-c"
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/light_switch{
+	dir = 4;
+	pixel_x = -28;
+	pixel_y = -4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"RD" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/lightgrey/border,
 /turf/simulated/floor/plating,
-/area/maintenance/orbital/lower/fore)
+/area/offworld/orbital/station/access_shaft/lower)
 "RE" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -22039,20 +23131,98 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
-"RL" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	id_tag = "orbyard_vent"
+"RI" = (
+/obj/machinery/door/airlock/glass,
+/obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
 	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/access_shaft/lower)
+"RK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/access_shaft/lower)
+"RL" = (
 /obj/effect/map_helper/airlock/atmos/chamber_pump,
 /obj/effect/floor_decal/corner/orange{
 	dir = 5
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume{
+	frequency = 1381
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"RO" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 1
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/access_shaft/lower)
+"RP" = (
+/obj/structure/grille,
+/obj/machinery/door/firedoor/border_only,
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/obj/structure/window/reinforced,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/access_shaft/lower)
+"RQ" = (
+/obj/structure/sign/christmas/lights,
+/turf/space,
+/area/offworld/orbital/exterior/emitter_cooling)
 "RS" = (
 /turf/simulated/mineral/vacuum,
 /area/offworld/orbital/exterior)
+"RY" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/flora/tree/pine/xmas/presents,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/beam_emitter)
 "Sa" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
@@ -22062,6 +23232,16 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/access_shaft/lower)
+"Sb" = (
+/obj/structure/lattice,
+/obj/machinery/atmospherics/pipe/simple/visible/red{
+	dir = 6
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/space,
+/area/offworld/orbital/exterior/emitter_cooling)
 "Sc" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -22083,7 +23263,8 @@
 	frequency = 1381;
 	icon_state = "door_locked";
 	id_tag = "beam_sat_door";
-	locked = 1
+	locked = 1;
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
@@ -22093,6 +23274,9 @@
 	dir = 8
 	},
 /obj/effect/map_helper/airlock/sensor/ext_sensor,
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/south_power_airlock)
 "Sm" = (
@@ -22111,6 +23295,59 @@
 /obj/effect/floor_decal/eshui/emblem/eshui_l,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
+"Sn" = (
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/emitter_cooling)
+"So" = (
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/beam_emitter)
+"Sr" = (
+/obj/structure/catwalk,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/starboard_solars)
+"Sw" = (
+/obj/machinery/door/firedoor,
+/obj/machinery/door/airlock/glass_engineering{
+	name = "Engineering Hallway";
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/beam_emitter)
+"Sy" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/maintenance/common,
+/obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/halls/lower/central)
+"Sz" = (
+/obj/structure/catwalk,
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/airless,
+/area/offworld/orbital/exterior/starboard_solars)
 "SB" = (
 /obj/machinery/fusion_fuel_injector{
 	dir = 1;
@@ -22120,8 +23357,25 @@
 	icon_state = "0-2"
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"SC" = (
+/obj/structure/sign/christmas/lights,
+/turf/simulated/wall,
+/area/offworld/orbital/station/lower_medical_treatment)
+"SF" = (
+/obj/structure/lattice,
+/obj/machinery/atmospherics/pipe/simple/visible/red{
+	dir = 5
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
+/turf/space,
+/area/offworld/orbital/exterior/emitter_cooling)
 "SI" = (
 /obj/effect/floor_decal/steeldecal/steel_decals10{
 	dir = 5
@@ -22162,7 +23416,6 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "SP" = (
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -22173,8 +23426,38 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_core)
+"SR" = (
+/obj/structure/flora/tree/pine/xmas/presents,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/beam_emitter)
+"SU" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 9
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/fore)
+"SW" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/fore)
 "SX" = (
 /obj/structure/grille,
 /obj/machinery/door/firedoor/glass,
@@ -22192,7 +23475,9 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/beam_emitter)
 "Tb" = (
-/obj/machinery/door/airlock/maintenance_hatch,
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
@@ -22202,6 +23487,8 @@
 	},
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment,
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "Tg" = (
@@ -22213,6 +23500,11 @@
 	},
 /turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
+"Ti" = (
+/turf/simulated/wall{
+	can_open = 1
+	},
+/area/maintenance/orbital/lower/fore)
 "Tk" = (
 /obj/structure/disposalpipe/junction{
 	dir = 4;
@@ -22235,6 +23527,41 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/stairs_lower)
+"Tl" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
+"Tm" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/obj/effect/floor_decal/industrial/warning{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/rust_core)
 "Tn" = (
 /obj/structure/cable/green{
 	icon_state = "1-8"
@@ -22244,6 +23571,23 @@
 	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/solar_control)
+"Tq" = (
+/obj/machinery/atmospherics/pipe/simple/visible/cyan,
+/obj/structure/sign/christmas/lights,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
+"Tx" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 5
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/rust_core)
 "Ty" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -22253,8 +23597,30 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
+"Tz" = (
+/obj/machinery/atmospherics/pipe/simple/heat_exchanging{
+	dir = 8
+	},
+/obj/structure/sign/christmas/lights,
+/turf/simulated/mineral/floor/ignore_cavegen/turfpack/airless,
+/area/offworld/orbital/exterior/rust_cooling)
+"TA" = (
+/obj/structure/sign/directions/engineering/gravgen{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/simulated/wall,
+/area/offworld/orbital/station/halls/lower/fore)
+"TB" = (
+/obj/structure/closet/radiation,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/suit/radiation/teshari,
+/obj/item/clothing/head/radiation/teshari,
+/obj/item/clothing/head/radiation/teshari,
+/obj/effect/floor_decal/corner/orange/full,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "TC" = (
-/obj/machinery/door/airlock/maintenance_hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
@@ -22268,8 +23634,29 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
+"TD" = (
+/obj/item/radio/intercom{
+	name = "Station Intercom (General)";
+	pixel_y = -21
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/obj/machinery/camera/network/engineering_outpost{
+	c_tag = "REX - Grav Gen Entry";
+	dir = 10
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "TE" = (
 /obj/machinery/power/terminal{
 	dir = 4
@@ -22282,6 +23669,29 @@
 	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/solar_control)
+"TF" = (
+/obj/machinery/light,
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"TG" = (
+/obj/structure/table/reinforced,
+/obj/item/storage/firstaid/toxin{
+	pixel_x = 4;
+	pixel_y = 6
+	},
+/obj/item/storage/firstaid/toxin,
+/obj/item/geiger/wall/east,
+/obj/effect/floor_decal/corner/orange/full{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"TH" = (
+/turf/simulated/wall/r_lead,
+/area/offworld/orbital/station/grav_gen)
 "TI" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -22292,8 +23702,15 @@
 	},
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/maintenance/common,
+/obj/structure/sign/christmas/wreath{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/orbital/lower/starboard)
+"TJ" = (
+/obj/structure/sign/warning/radioactive,
+/turf/simulated/wall/r_lead,
+/area/offworld/orbital/station/grav_gen)
 "TK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
@@ -22306,6 +23723,19 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
+"TL" = (
+/turf/simulated/wall,
+/area/offworld/orbital/station/grav_gen)
+"TM" = (
+/obj/machinery/power/port_gen/pacman/super,
+/obj/machinery/light{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "TN" = (
 /obj/machinery/atmospherics/binary/pump{
 	dir = 1
@@ -22321,6 +23751,35 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"TP" = (
+/obj/machinery/hologram/holopad,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"TQ" = (
+/obj/machinery/firealarm{
+	dir = 4;
+	pixel_x = 26;
+	pixel_y = 0
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 6
+	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"TR" = (
+/obj/machinery/light,
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
 "TS" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 5
@@ -22329,6 +23788,9 @@
 /area/offworld/orbital/station/beam_emitter)
 "TT" = (
 /obj/structure/table/woodentable,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/simulated/floor/wood/alt,
 /area/maintenance/orbital/lower/starboard)
 "TU" = (
@@ -22336,6 +23798,28 @@
 /obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_gas_storage)
+"TV" = (
+/obj/structure/extinguisher_cabinet{
+	pixel_y = -30;
+	dir = 1
+	},
+/obj/structure/cable/cyan{
+	icon_state = "4-9"
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"TW" = (
+/obj/structure/cable/cyan{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"TX" = (
+/obj/structure/cable/cyan{
+	icon_state = "5-8"
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
 "TY" = (
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 8
@@ -22343,9 +23827,28 @@
 /obj/structure/confinement_beam_generator/lens/outer_lens{
 	dir = 1
 	},
-/obj/structure/lattice,
-/turf/space,
+/obj/machinery/shield_diffuser,
+/turf/simulated/floor/airless,
 /area/offworld/orbital/exterior/emitter_cooling)
+"TZ" = (
+/obj/machinery/light,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"Ua" = (
+/obj/structure/sign/warning/radioactive,
+/turf/simulated/wall,
+/area/offworld/orbital/station/halls/rust_entry)
+"Ub" = (
+/obj/structure/table/rack,
+/obj/fiftyspawner/uranium,
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/obj/effect/floor_decal/corner/orange/full{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "Uc" = (
 /obj/machinery/firealarm{
 	dir = 1;
@@ -22353,6 +23856,57 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_backup_power)
+"Ud" = (
+/obj/structure/extinguisher_cabinet{
+	pixel_x = 7;
+	pixel_y = 30
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 5
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"Ue" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/cable/green{
+	icon_state = "2-4"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/light_switch{
+	pixel_x = 22;
+	pixel_y = 28
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"Uf" = (
+/obj/machinery/power/apc{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24
+	},
+/obj/structure/cable/green{
+	icon_state = "0-8"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"Ug" = (
+/obj/machinery/disposal,
+/obj/effect/floor_decal/steeldecal/monofloor,
+/obj/structure/disposalpipe/trunk,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/grav_gen_entry)
 "Uh" = (
 /obj/structure/cable/yellow{
 	icon_state = "1-8"
@@ -22373,11 +23927,88 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_backup_power)
-"Ul" = (
-/obj/machinery/door/airlock/maintenance/common,
-/obj/machinery/door/firedoor,
+"Ui" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/cyan{
+	icon_state = "1-6"
+	},
+/obj/item/radio/intercom{
+	dir = 8;
+	name = "Station Intercom (General)";
+	pixel_x = -26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"Uj" = (
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 10
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 10
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
-/area/offworld/orbital/station/halls/lower/fore)
+/area/offworld/orbital/station/grav_gen)
+"Uk" = (
+/obj/effect/floor_decal/borderfloorblack,
+/obj/effect/floor_decal/industrial/danger,
+/obj/machinery/gravity_generator/main/station,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
+"Ul" = (
+/obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath,
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen_entry)
+"Um" = (
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 6
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
+"Un" = (
+/obj/machinery/power/apc{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24
+	},
+/obj/structure/cable/cyan{
+	icon_state = "0-10"
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"Uo" = (
+/turf/simulated/wall,
+/area/offworld/orbital/station/grav_gen_entry)
+"Up" = (
+/turf/simulated/wall/r_lead,
+/area/offworld/orbital/station/grav_gen_entry)
+"Uq" = (
+/obj/structure/cable/green{
+	icon_state = "2-9"
+	},
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/sign/christmas/wreath,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen_entry)
 "Ur" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -22396,6 +24027,68 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
+"Us" = (
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
+"Ut" = (
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
+"Uu" = (
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
+"Uv" = (
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"Uw" = (
+/obj/machinery/light,
+/obj/effect/floor_decal/corner/orange/full,
+/obj/structure/extinguisher_cabinet{
+	dir = 4;
+	pixel_x = -30;
+	pixel_y = 6
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"Ux" = (
+/obj/structure/cable/green{
+	icon_state = "6-9"
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 10
+	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"Uy" = (
+/obj/item/radio/intercom{
+	dir = 4;
+	name = "Station Intercom (General)";
+	pixel_x = 22
+	},
+/obj/structure/disposalpipe/segment,
+/obj/effect/floor_decal/corner/orange{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "Uz" = (
 /obj/machinery/medical_kiosk{
 	pixel_y = 2
@@ -22412,9 +24105,74 @@
 	},
 /turf/simulated/floor/tiled,
 /area/offworld/orbital/station/lower_medical_treatment)
+"UA" = (
+/obj/structure/cable/cyan{
+	icon_state = "1-4"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/light/small{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
 "UB" = (
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
+"UC" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/cable/cyan{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"UD" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 9
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
+"UE" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
 "UF" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -22429,12 +24187,172 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
+"UG" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 5
+	},
+/obj/effect/floor_decal/industrial/danger{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/offworld/orbital/station/grav_gen)
+"UH" = (
+/obj/item/geiger/wall/east,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
 "UI" = (
 /obj/machinery/atmospherics/pipe/simple/visible/cyan{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
+"UJ" = (
+/obj/structure/cable/green{
+	icon_state = "0-6"
+	},
+/obj/machinery/power/terminal{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 9
+	},
+/obj/item/geiger/wall/west,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"UK" = (
+/obj/machinery/hologram/holopad,
+/obj/structure/cable/cyan{
+	icon_state = "5-9"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"UL" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/obj/structure/table/reinforced,
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = 5
+	},
+/obj/item/paper/guide/gravity{
+	pixel_y = -4;
+	pixel_x = 5
+	},
+/obj/structure/disposalpipe/segment,
+/obj/effect/floor_decal/corner/orange{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"UM" = (
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"UN" = (
+/obj/machinery/disposal,
+/obj/effect/floor_decal/steeldecal/monofloor,
+/obj/structure/disposalpipe/trunk,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/grav_gen)
+"UO" = (
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"UP" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/machinery/camera/network/engineering_outpost{
+	c_tag = "REX - Grav Gen"
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"UQ" = (
+/obj/machinery/light{
+	dir = 1
+	},
+/obj/machinery/firealarm{
+	dir = 4;
+	layer = 3.3;
+	pixel_x = 26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"UR" = (
+/obj/machinery/power/smes/buildable/max_charge_max_input{
+	RCon_tag = "PTL- Gravity Generator";
+	name = "SMES - PTL Gravity Generator"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "0-6"
+	},
+/obj/item/smes_coil/super_capacity,
+/obj/item/smes_coil/super_io,
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"US" = (
+/obj/effect/floor_decal/corner/orange{
+	dir = 5
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/obj/machinery/camera/network/engineering_outpost{
+	c_tag = "REX - Grav Gen SMES"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"UT" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/orange{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/structure/cable/cyan{
+	icon_state = "4-10"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"UU" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
+/obj/structure/cable/cyan{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen_entry)
 "UV" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "1-8"
@@ -22466,6 +24384,28 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"UX" = (
+/obj/structure/cable/cyan{
+	icon_state = "2-8"
+	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 2
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/machinery/light/small{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/grav_gen_entry)
+"UY" = (
+/turf/simulated/wall/r_wall/turfpack/station,
+/area/maintenance/orbital/lower/fore)
 "UZ" = (
 /obj/structure/grille,
 /obj/structure/cable/green{
@@ -22487,6 +24427,37 @@
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"Va" = (
+/obj/structure/sign/warning/radioactive,
+/turf/simulated/wall,
+/area/offworld/orbital/station/grav_gen_entry)
+"Vc" = (
+/turf/simulated/wall,
+/area/offworld/orbital/phoronics)
+"Vd" = (
+/turf/simulated/mineral/ignore_cavegen,
+/area/space)
+"Ve" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
+"Vf" = (
+/obj/structure/cable/green{
+	icon_state = "6-9"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
+"Vh" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "6-10"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "Vi" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -22500,6 +24471,41 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
+"Vj" = (
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation";
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/aft)
+"Vk" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/green{
+	icon_state = "1-6"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vl" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vm" = (
+/obj/random/junk,
+/obj/structure/cable/green{
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "Vn" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/machinery/light{
@@ -22510,6 +24516,52 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"Vo" = (
+/obj/structure/window/maintenance_panel{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
+"Vp" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/black/border{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vr" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vs" = (
+/obj/structure/cable/green{
+	icon_state = "0-4"
+	},
+/obj/machinery/power/smes/buildable/max_charge_max_input{
+	name = "PTL - Phronics";
+	RCon_tag = "PTL - Phoronics"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"Vt" = (
+/obj/structure/cable/green{
+	icon_state = "5-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "Vu" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 5;
@@ -22529,21 +24581,114 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 5
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"Vw" = (
+/obj/structure/cable/green{
+	icon_state = "0-5"
+	},
+/obj/machinery/power/terminal,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "Vx" = (
 /obj/structure/lattice,
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction{
 	dir = 8
 	},
 /obj/structure/confinement_beam_generator/lens/outer_lens,
+/obj/structure/sign/christmas/lights{
+	dir = 4
+	},
 /turf/space,
 /area/offworld/orbital/exterior/emitter_cooling)
+"Vy" = (
+/obj/machinery/light/small,
+/obj/structure/cable/green{
+	icon_state = "4-10"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "Vz" = (
-/obj/random/trash,
+/obj/structure/cable/cyan{
+	icon_state = "2-8"
+	},
 /obj/structure/disposalpipe/segment{
-	dir = 4;
+	dir = 8;
 	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/offworld/orbital/station/grav_gen)
+"VA" = (
+/obj/structure/cable/green{
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VB" = (
+/obj/structure/cable/green{
+	icon_state = "1-10"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VC" = (
+/obj/structure/cable/green{
+	icon_state = "2-9"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VD" = (
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation";
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/starboard)
+"VE" = (
+/obj/effect/floor_decal/borderfloor/corner{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/lightgrey/bordercorner{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-9"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"VF" = (
+/obj/structure/window/maintenance_panel{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/lower/port)
+"VG" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VH" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VI" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
@@ -22556,6 +24701,14 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
+"VK" = (
+/obj/machinery/light/small,
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
 "VL" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
@@ -22589,12 +24742,42 @@
 /obj/effect/floor_decal/industrial/outline/purple,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
-"VU" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	frequency = 1381;
-	id_tag = "orbyard_vent"
+"VP" = (
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VQ" = (
+/obj/random/junk,
+/obj/structure/disposalpipe/segment{
+	dir = 4
 	},
-/obj/effect/map_helper/airlock/atmos/chamber_pump,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VR" = (
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 2
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VS" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VT" = (
+/obj/machinery/door/airlock/maintenance/int,
+/obj/item/assembly/mousetrap/armed,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/fore)
+"VU" = (
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/south_power_airlock)
 "VV" = (
@@ -22630,12 +24813,100 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_aux_tool_storage)
+"VW" = (
+/obj/machinery/light/small{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VX" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VY" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VZ" = (
+/obj/random/junk,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"Wa" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
 "Wb" = (
 /obj/structure/cable/yellow{
 	icon_state = "6-8"
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"Wc" = (
+/obj/machinery/door/airlock/maintenance/int,
+/obj/effect/landmark/step_trap,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/fore)
+"Wd" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"We" = (
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"Wf" = (
+/obj/machinery/door/airlock/maintenance/int,
+/obj/item/beartrap{
+	anchored = 1;
+	deployed = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/fore)
+"Wg" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"Wh" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
 "Wj" = (
 /obj/item/assembly/mousetrap/armed,
 /turf/simulated/floor/plating,
@@ -22653,8 +24924,12 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering Hallway";
-	req_one_access = list(10,24,29,40)
+	req_one_access = null
 	},
+/obj/structure/sign/christmas/wreath{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/rust_entry)
 "Ws" = (
@@ -22679,17 +24954,16 @@
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "Wv" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 8
+/obj/structure/cable/green{
+	icon_state = "1-2"
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
+/obj/structure/disposalpipe/junction{
+	dir = 4;
+	icon_state = "pipe-j2"
 	},
-/obj/effect/catwalk_plated,
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/simulated/floor/plating,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "Ww" = (
 /obj/structure/cable/green{
@@ -22937,6 +25211,12 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
 "YB" = (
@@ -22944,6 +25224,7 @@
 	dir = 8
 	},
 /obj/machinery/portable_atmospherics/canister,
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "YD" = (
@@ -23029,6 +25310,9 @@
 /obj/machinery/atmospherics/tvalve/digital{
 	name = "R-UST chamber cooling valve"
 	},
+/obj/structure/sign/christmas/lights{
+	dir = 1
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "Zv" = (
@@ -23054,6 +25338,7 @@
 	tag_north = 5;
 	use_power = 0
 	},
+/obj/structure/sign/christmas/lights,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 "ZG" = (
@@ -23070,6 +25355,9 @@
 /obj/structure/lattice,
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction{
 	dir = 8
+	},
+/obj/structure/sign/christmas/lights{
+	dir = 4
 	},
 /turf/space,
 /area/offworld/orbital/exterior/emitter_cooling)
@@ -23090,6 +25378,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor,
+/obj/structure/sign/christmas/wreath{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/stairs_lower)
 "ZO" = (
@@ -23134,6 +25425,9 @@
 	icon_state = "0-4"
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/structure/sign/christmas/lights{
+	dir = 8
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
 
@@ -33428,20 +35722,20 @@ jP
 xM
 xM
 xM
-xM
-xM
-xM
-xM
-xM
-xM
-xM
+QR
+QR
+QR
+QR
+QR
+QR
+QR
 xM
 jP
-xM
-xM
-xM
-xM
-xM
+QR
+QR
+QR
+QR
+QR
 xM
 xM
 xM
@@ -33599,12 +35893,12 @@ ad
 kx
 it
 it
-ad
+kU
 ad
 ad
 ad
 ip
-xM
+QO
 xM
 xM
 xM
@@ -33752,22 +36046,22 @@ fa
 xA
 un
 Sa
-Sa
-Sa
+Re
+QW
 kK
-Sa
-jR
-Sa
-Sa
+Re
+Ri
+Re
+Re
 kn
 kf
 NH
 jR
-Sa
+QW
 Fk
 iN
 ip
-xM
+QM
 xM
 xM
 xM
@@ -33914,13 +36208,13 @@ bA
 lp
 lh
 lc
-ky
-ky
+Rs
+Rs
 kO
 kH
 kG
-ky
-ky
+Rs
+Rs
 kp
 ki
 jZ
@@ -33929,7 +36223,7 @@ jt
 jd
 iQ
 iq
-xM
+QM
 xM
 xM
 xM
@@ -34238,13 +36532,13 @@ tf
 FW
 it
 Il
-dG
-dG
-dG
-dG
-dG
-xM
-xM
+Rm
+Rm
+Rm
+Rm
+Rm
+QF
+QF
 dG
 pY
 iv
@@ -34253,7 +36547,7 @@ jv
 jh
 iR
 iv
-xM
+QM
 xM
 xM
 xM
@@ -34408,14 +36702,14 @@ xM
 xM
 xM
 xM
-xM
+Rc
 iq
-iS
+QY
 jx
 ji
 iS
 iq
-xM
+QM
 xM
 xM
 xM
@@ -34559,9 +36853,9 @@ bQ
 by
 it
 EJ
-lq
+Rz
 iv
-xM
+QM
 xM
 xM
 xM
@@ -34721,9 +37015,9 @@ bQ
 by
 lM
 dR
-lq
+Rz
 ll
-xM
+QM
 xM
 xM
 xM
@@ -34883,9 +37177,9 @@ cE
 by
 it
 bK
-lq
+Rz
 ll
-xM
+QM
 xM
 xM
 xM
@@ -35042,12 +37336,12 @@ pC
 pC
 pC
 dl
-by
+RQ
 iv
 bh
-lq
+Rz
 ll
-xM
+QM
 xM
 xM
 xM
@@ -35204,12 +37498,12 @@ pC
 pC
 dl
 bQ
-by
+RQ
 ll
-tf
+RK
 ls
 ll
-xM
+QM
 xM
 xM
 xM
@@ -35366,12 +37660,12 @@ pC
 pC
 cE
 bQ
-by
+RQ
 ll
 DK
 dC
 ll
-xM
+QM
 xM
 xM
 xM
@@ -35528,12 +37822,12 @@ pC
 pC
 pC
 cE
-by
+RQ
 lj
-tf
-lq
+RK
+RB
 ll
-xM
+QM
 xM
 xM
 xM
@@ -35695,7 +37989,7 @@ it
 KX
 lu
 lj
-xM
+QM
 xM
 xM
 xM
@@ -35892,13 +38186,13 @@ Lg
 Lg
 Lg
 Lg
-bo
-bo
+iL
+iL
 HV
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
 iL
 iL
 LM
@@ -36060,7 +38354,7 @@ Ix
 Je
 IN
 Io
-bo
+iL
 eO
 iL
 iL
@@ -36222,7 +38516,7 @@ JL
 Jf
 IO
 Ip
-bo
+iL
 LH
 eO
 iL
@@ -36371,7 +38665,7 @@ bo
 bo
 bq
 LH
-bo
+iL
 Lg
 Lg
 Nx
@@ -36384,7 +38678,7 @@ JO
 Jg
 IP
 Iq
-bo
+iL
 LH
 LH
 ab
@@ -36545,8 +38839,8 @@ Kz
 JP
 Jh
 IQ
-Ir
-bo
+It
+iL
 LV
 iL
 iL
@@ -36665,7 +38959,7 @@ bQ
 by
 it
 aY
-lq
+RD
 it
 xM
 xM
@@ -36708,7 +39002,7 @@ JQ
 Ji
 bv
 It
-bo
+iL
 LV
 iL
 bq
@@ -36777,7 +39071,7 @@ fX
 Dn
 ei
 sG
-Wt
+Tl
 Qe
 no
 NF
@@ -36824,12 +39118,12 @@ pC
 pC
 pC
 cE
-by
+RQ
 iv
 js
-lq
+Rz
 iv
-xM
+QM
 xM
 xM
 xM
@@ -36986,12 +39280,12 @@ pC
 pC
 pC
 dl
-by
+RQ
 ll
 lG
-lq
+Rz
 ll
-xM
+QM
 xM
 xM
 xM
@@ -37148,12 +39442,12 @@ pC
 pC
 dl
 bQ
-by
+RQ
 ll
 lG
-lq
+Rz
 ll
-xM
+QM
 xM
 xM
 xM
@@ -37194,7 +39488,7 @@ JR
 tz
 KJ
 Ix
-HV
+OX
 bq
 iL
 iL
@@ -37310,12 +39604,12 @@ pC
 pC
 cE
 bQ
-by
+RQ
 ll
 lG
-lq
+RB
 ll
-xM
+QM
 xM
 xM
 xM
@@ -37356,7 +39650,7 @@ JS
 Jk
 Jj
 Iy
-bo
+iL
 bq
 bq
 rA
@@ -37415,7 +39709,7 @@ tV
 tV
 fz
 tO
-tV
+Tq
 je
 gW
 Hh
@@ -37425,7 +39719,7 @@ ga
 eg
 oU
 sK
-sC
+Tm
 Gt
 fh
 mr
@@ -37472,12 +39766,12 @@ pC
 pC
 pC
 cE
-by
+RQ
 lj
 lG
-lq
+RB
 lj
-xM
+QM
 xM
 xM
 xM
@@ -37518,7 +39812,7 @@ JT
 Jm
 rl
 Iz
-bo
+iL
 HB
 wG
 iL
@@ -37673,19 +39967,19 @@ NR
 NG
 JP
 Ix
-LT
+cw
 Lm
 Ix
 JU
 Ix
 Ix
 IA
-bp
-bp
-bp
+pG
+pG
+pG
 wr
-bp
-bo
+pG
+iL
 bq
 bo
 eW
@@ -37796,12 +40090,12 @@ pC
 pC
 dl
 bQ
-by
+RQ
 iv
-lG
-lq
+RO
+RB
 iv
-xM
+QM
 xM
 xM
 xM
@@ -37847,7 +40141,7 @@ HC
 wH
 wx
 jz
-bo
+iL
 bq
 bo
 eW
@@ -37958,12 +40252,12 @@ pC
 pC
 cE
 bQ
-by
+RQ
 ll
-lG
-lq
+RO
+RB
 ll
-xM
+QM
 xM
 xM
 xM
@@ -38055,9 +40349,9 @@ wX
 pH
 vN
 pH
-pL
+Tz
 Hx
-Ym
+Tx
 ei
 ei
 ei
@@ -38120,12 +40414,12 @@ pC
 pC
 pC
 cE
-by
+RQ
 ll
-lG
-lq
+RO
+RB
 ll
-xM
+QM
 xM
 xM
 xM
@@ -38171,7 +40465,7 @@ HF
 pG
 wE
 pG
-bo
+iL
 LH
 bo
 bo
@@ -38217,7 +40511,7 @@ Hy
 pH
 pI
 pE
-pL
+Tz
 ij
 lQ
 cJ
@@ -38282,12 +40576,12 @@ pC
 pC
 pC
 dl
-by
+RQ
 ll
-lG
-lq
+RO
+RB
 ll
-xM
+QM
 xM
 xM
 xM
@@ -38333,7 +40627,7 @@ HG
 pG
 wF
 pW
-bo
+iL
 LM
 bq
 bo
@@ -38444,12 +40738,12 @@ pC
 pC
 dl
 bQ
-by
+RQ
 lj
 jQ
 dC
 lj
-xM
+QM
 xM
 xM
 xM
@@ -38488,14 +40782,14 @@ HU
 HU
 HU
 HU
-bo
-bo
-bo
-bo
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
+iL
+iL
+iL
+iL
 iL
 LH
 po
@@ -38560,15 +40854,15 @@ Uc
 uS
 ej
 Yh
-qs
-qs
-qs
-qs
-qs
-fA
-fA
-fA
-fA
+Uo
+Uo
+Uo
+Uo
+Uo
+Ua
+sw
+sw
+sw
 qb
 Wl
 hi
@@ -38629,10 +40923,10 @@ aC
 iw
 pT
 dG
-dG
-dG
-dG
-hn
+QE
+QE
+QE
+QA
 gn
 iL
 iL
@@ -38650,7 +40944,7 @@ Lv
 KN
 Kb
 Jr
-bo
+iL
 ag
 bq
 bq
@@ -38722,14 +41016,14 @@ mE
 uS
 aQ
 Yh
-qs
-cF
-cF
-cF
-cF
-cF
-cF
-cF
+Uo
+UR
+UJ
+Uw
+Up
+Ub
+TM
+TB
 gi
 yu
 fF
@@ -38812,7 +41106,7 @@ Lx
 KO
 Kc
 Js
-bo
+iL
 gv
 iL
 iL
@@ -38884,16 +41178,16 @@ Am
 uS
 QB
 tK
-qs
-cF
-cF
-cF
-cF
-sx
-sx
-sx
-fw
-vz
+Uo
+US
+UK
+Ux
+Up
+Ud
+TP
+TD
+Ir
+yu
 fF
 Ty
 fw
@@ -38930,7 +41224,7 @@ pC
 pC
 pC
 dl
-by
+RQ
 iv
 lG
 rM
@@ -38974,7 +41268,7 @@ Lz
 KP
 Kd
 Jt
-bo
+iL
 ab
 bq
 iL
@@ -39046,18 +41340,18 @@ Jn
 uT
 uR
 SM
-qs
-cF
-cF
-cF
-cF
-sx
+Va
+UT
+UL
+Uy
+Uq
+Ue
 hY
 aV
 Ul
 Yu
 Wv
-Ty
+FP
 vt
 eW
 eW
@@ -39092,7 +41386,7 @@ pC
 pC
 dl
 bQ
-by
+RQ
 ll
 lG
 lq
@@ -39136,7 +41430,7 @@ LC
 KQ
 Ke
 Ju
-bo
+iL
 iL
 bq
 iL
@@ -39201,22 +41495,22 @@ Xb
 ex
 Ya
 Lh
-ek
-ek
+uS
+uS
 JJ
-ek
-ek
-qs
-qs
-qs
-cF
-cF
-cF
-cF
+uS
+uS
 sx
+sx
+Uo
+UU
+Up
+Up
+Up
+Uf
 fK
-sx
-fw
+TF
+LT
 vB
 fF
 vx
@@ -39254,7 +41548,7 @@ pC
 pC
 cE
 bQ
-by
+RQ
 ll
 lG
 lq
@@ -39298,7 +41592,7 @@ LD
 KS
 Ke
 Jv
-bo
+iL
 iL
 LH
 Lq
@@ -39363,22 +41657,22 @@ sR
 sP
 pt
 nM
-qs
+sx
 sx
 ep
 sx
 cF
 cF
 cF
-cF
-cF
-cF
-sx
-sx
-sx
-Nv
-sx
-fw
+Uo
+UX
+UM
+UA
+Up
+Ug
+TQ
+TG
+GU
 ne
 fF
 Ww
@@ -39400,11 +41694,11 @@ ee
 bJ
 bH
 mJ
-ND
-by
-by
-by
-ND
+ek
+yS
+yS
+yS
+ek
 TY
 GZ
 es
@@ -39416,8 +41710,8 @@ mb
 mb
 lU
 cE
-by
-ll
+RQ
+RP
 lG
 lq
 pZ
@@ -39460,7 +41754,7 @@ LF
 KT
 Kh
 Jx
-bo
+iL
 iL
 iL
 LH
@@ -39525,22 +41819,22 @@ CS
 sP
 yi
 nN
-qs
+sx
 sx
 cN
 sx
 sx
 cF
 cF
-cF
-cF
-sx
-sx
-hY
-JN
-RC
-sx
-fw
+TL
+TH
+TH
+UC
+TH
+TH
+TH
+TH
+GU
 sl
 fF
 vy
@@ -39558,19 +41852,19 @@ di
 dy
 DG
 bz
-vg
+SF
 Vx
 bH
-ZI
+bp
 dB
-by
-by
-by
+Sn
+Sn
+Sn
 dB
-ZI
+bp
 bH
 ZI
-Rk
+Sb
 bz
 ym
 mj
@@ -39579,9 +41873,9 @@ mc
 lX
 kM
 by
-lj
+it
 JF
-un
+RI
 it
 Pw
 Pw
@@ -39606,7 +41900,7 @@ hG
 hd
 dM
 hk
-gV
+Qv
 hc
 gR
 gy
@@ -39622,11 +41916,11 @@ HU
 HU
 HU
 HU
-bo
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
+iL
 bq
 bo
 bo
@@ -39694,15 +41988,15 @@ fJ
 sx
 sx
 cF
-cF
-sx
-sx
+TL
+TH
+UN
 Vz
 RC
-sx
-sx
-sx
-fw
+Ui
+TR
+TH
+GU
 wa
 fF
 Ty
@@ -39788,7 +42082,7 @@ IU
 IE
 HZ
 HI
-bo
+rA
 bq
 eO
 bo
@@ -39849,22 +42143,22 @@ qk
 qk
 Dr
 Ne
-qs
-qs
-qs
-cR
-cR
 sx
 sx
+Wh
+VH
+VX
 sx
 sx
-hY
-SM
-sx
-sx
-cF
-cF
-fw
+TL
+TH
+UO
+UD
+Us
+Uj
+TV
+TH
+GU
 CJ
 fF
 lY
@@ -39887,9 +42181,9 @@ vT
 cH
 LB
 Di
-ca
-ca
-ca
+So
+So
+So
 Ct
 PD
 Rl
@@ -39911,7 +42205,7 @@ ci
 ci
 gg
 bu
-kI
+Rn
 jO
 kC
 ff
@@ -39934,7 +42228,7 @@ hd
 hd
 gV
 gy
-gt
+Qn
 gy
 iM
 gn
@@ -39950,7 +42244,7 @@ If
 Kl
 Ia
 HJ
-bo
+iL
 iL
 bq
 bo
@@ -40011,22 +42305,22 @@ et
 ht
 eZ
 nQ
-qs
-cF
-qs
 sx
-bc
-JN
-JN
-oB
-oB
+VI
+SM
+sx
+We
+cN
+sx
+TL
+TJ
 bb
-sx
-sx
-cF
-cF
-cF
-fw
+UE
+Ut
+Uk
+TW
+TJ
+GU
 yu
 Ll
 Vi
@@ -40112,7 +42406,7 @@ IW
 IG
 Ia
 HK
-bo
+iL
 iL
 bq
 bo
@@ -40173,21 +42467,21 @@ sq
 rj
 hs
 hs
-qs
-cF
-qs
+sx
+Nv
+sx
 sx
 qG
 sx
 sx
-sx
-sx
-IR
-sx
-cF
-cF
-cF
-cF
+TL
+TH
+UP
+UG
+Uu
+Um
+TX
+TH
 fw
 Ye
 ph
@@ -40235,10 +42529,10 @@ ci
 kY
 ci
 bV
-kI
+Rn
 pX
 kF
-jq
+VE
 ff
 ff
 kc
@@ -40274,7 +42568,7 @@ rz
 IG
 Ia
 HL
-bo
+iL
 iL
 ab
 bq
@@ -40334,22 +42628,22 @@ iz
 tM
 rj
 eW
-eW
-eW
-eW
-qs
+UY
+Wh
+SM
+sx
 fJ
 Nv
 cN
 cN
-fJ
-sx
-ba
-sx
-cF
-cF
-cF
-cF
+TL
+TH
+UQ
+UH
+Uv
+Un
+TZ
+TH
 fw
 PC
 iI
@@ -40388,8 +42682,8 @@ ia
 ox
 bx
 bx
-cB
-cB
+rS
+rS
 jw
 ci
 ci
@@ -40436,7 +42730,7 @@ If
 Kq
 Id
 HM
-bo
+iL
 iL
 iL
 gv
@@ -40496,23 +42790,23 @@ tS
 tN
 rj
 eW
-eW
-eW
-eW
-qs
+UY
+Nv
+sx
+sx
 fU
 DJ
 lo
 fU
-fJ
-sx
-cN
-sx
-sx
-cF
-cF
-cF
-fw
+TL
+TH
+TH
+TH
+TJ
+TH
+TH
+TH
+GU
 yu
 fF
 nc
@@ -40528,7 +42822,7 @@ rS
 CP
 mR
 KR
-au
+OF
 mK
 tE
 yI
@@ -40545,7 +42839,7 @@ yI
 tE
 ww
 mk
-KR
+GF
 mg
 Ai
 au
@@ -40554,7 +42848,7 @@ KR
 qd
 yP
 Kj
-GF
+ci
 GD
 la
 Kj
@@ -40562,7 +42856,7 @@ Sm
 bs
 gA
 rK
-rG
+VF
 rG
 rG
 rG
@@ -40598,7 +42892,7 @@ IX
 II
 If
 HM
-bo
+iL
 iL
 bq
 ac
@@ -40657,27 +42951,27 @@ rj
 rj
 rj
 rj
-eW
-eW
-eW
-eW
-qs
+UY
+UY
+Nv
+cN
+sx
 fJ
 cN
 yX
 cN
-fS
-sx
-dp
-cN
-sx
-sx
-sx
-sx
-fw
+TL
+TL
+TL
+TL
+TL
+TL
+TL
+TL
+GU
 aS
 fF
-Ty
+SW
 KZ
 GE
 Ak
@@ -40724,11 +43018,11 @@ SI
 bs
 gA
 rK
+VG
 OI
 OI
-OI
-OI
-OI
+Vw
+Vs
 rG
 fR
 Pl
@@ -40736,7 +43030,7 @@ tw
 ax
 Pd
 OT
-eO
+Vm
 iL
 iL
 iL
@@ -40760,7 +43054,7 @@ IY
 IJ
 If
 HO
-bo
+iL
 iL
 LH
 bo
@@ -40819,27 +43113,27 @@ eW
 eW
 eW
 eW
-eW
-eW
-eW
-eW
-qs
+UY
+Wh
+SM
+cN
+sx
 fU
 cN
 cN
 cN
 fU
 sx
-sx
-cN
-fJ
-cN
+VI
+VP
+VZ
+VP
 ec
-qs
-fw
+sx
+TA
 yu
 fF
-Ty
+SW
 KZ
 aN
 dD
@@ -40887,18 +43181,18 @@ bs
 gA
 rK
 OI
+VC
+VB
 OI
-OI
-OI
-OI
+Vt
 rG
 id
-hU
+QT
 tm
 iL
 iL
 iL
-iL
+Vo
 iL
 iL
 Gb
@@ -40922,7 +43216,7 @@ If
 Km
 If
 HQ
-bo
+iL
 LH
 LM
 bo
@@ -40981,27 +43275,27 @@ eW
 eW
 eW
 eW
-eW
-eW
-eW
-eW
-qs
+UY
+Nv
+sx
+sx
+sx
 cN
 fS
 fU
 fJ
 cN
-qs
-qs
-qs
-qs
-qs
-ba
+sx
+Nv
+sx
+sx
+sx
+We
 qs
 XW
 so
 sk
-Ty
+SW
 KZ
 Cp
 dE
@@ -41036,7 +43330,7 @@ uc
 cL
 Of
 OW
-cB
+rS
 Ij
 lL
 ci
@@ -41051,7 +43345,7 @@ rK
 rH
 rH
 OI
-Po
+Vy
 rG
 rG
 Gc
@@ -41060,7 +43354,7 @@ rs
 ro
 FX
 ic
-FX
+Vp
 FX
 FX
 Pu
@@ -41072,8 +43366,8 @@ AL
 Np
 Np
 Np
-Np
-Np
+Vk
+MX
 MX
 Mq
 LO
@@ -41084,7 +43378,7 @@ Jb
 IK
 Ig
 HR
-bo
+iL
 ac
 iL
 bo
@@ -41143,27 +43437,27 @@ xM
 eW
 eW
 eW
-eW
-eW
-eW
-eW
-qs
+UY
+Nv
+sx
+sx
+sx
 ba
 fJ
 cN
 cN
 cN
-qs
+sx
+Nv
 cF
 cF
-cF
-qs
-dA
-qs
-fw
+sx
+Wf
+sx
+GU
 dQ
 fF
-Ty
+SW
 KZ
 si
 dE
@@ -41175,7 +43469,7 @@ rS
 dh
 Xk
 aR
-uc
+SR
 cg
 uK
 uc
@@ -41192,12 +43486,12 @@ uc
 UI
 bG
 uc
-ui
+RY
 cg
 uc
 cL
 tq
-cB
+cX
 fC
 rK
 af
@@ -41213,17 +43507,17 @@ bC
 kh
 rH
 OK
-OI
+VA
 rE
-ff
-ff
+Vr
+Vr
 rx
 rt
 EE
 EE
 EE
 Ep
-Ds
+Vl
 Ds
 Ds
 CQ
@@ -41246,7 +43540,7 @@ If
 IL
 Ii
 HJ
-bo
+iL
 gv
 iL
 bo
@@ -41305,27 +43599,27 @@ xM
 xM
 xM
 eW
-eW
-eW
-eW
-eW
-qs
+UY
+DJ
+VP
+lo
+sx
 cN
 fJ
 cN
 cN
 cN
-qs
-cF
-cF
-qs
-qs
-ba
 sx
-fw
+Nv
+cF
+sx
+sx
+We
+sx
+GU
 aT
 em
-Ty
+SW
 KZ
 aP
 vi
@@ -41373,7 +43667,7 @@ rH
 rH
 rH
 OK
-hl
+VD
 OI
 OI
 rG
@@ -41390,13 +43684,13 @@ Ga
 NX
 Nq
 FY
-yS
-yS
-yS
-yS
-yS
+Ag
+Ag
+Ag
+Ag
+Ag
 zk
-yS
+Ag
 rG
 Na
 rG
@@ -41408,7 +43702,7 @@ Jd
 IM
 Ik
 HS
-bo
+iL
 EB
 bq
 bo
@@ -41467,27 +43761,27 @@ xM
 xM
 xM
 xM
-xM
-xM
-eW
-eW
-qs
+UY
+UY
+UY
+Nv
+sx
 fS
 cN
 fU
 cN
 fJ
-qs
-cF
-qs
-qs
-cN
-cN
 sx
-fw
+Nv
+sx
+sx
+VI
+VS
+sx
+GU
 sp
 em
-Ty
+SW
 KZ
 rp
 li
@@ -41521,7 +43815,7 @@ uc
 ch
 cL
 jo
-cB
+rS
 rS
 rK
 rK
@@ -41532,45 +43826,45 @@ rK
 rK
 rK
 rH
-Pn
+NL
 rH
 OI
 rH
 rH
 rH
-OH
-Pv
-Pv
-Pv
-Pv
-Pv
-jc
-jc
+rH
+EY
+EY
+EY
+EY
+EY
+Vc
+Vc
 Er
 Ej
 Ge
-zq
-zq
-zq
-yS
+FM
+FM
+FM
+Ag
 Bq
 Ag
 Ad
 zC
 zl
-yS
-MD
-eO
+Ag
+Vh
+Ve
 iL
-bo
-bo
-bo
-bo
-bo
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
+iL
+iL
+iL
+iL
+iL
 iL
 bq
 bo
@@ -41630,26 +43924,26 @@ xM
 xM
 xM
 xM
-xM
-xM
-eW
-qs
-qs
-qs
-qs
-qs
-qs
-qs
-cF
-qs
-cN
-cN
+Vd
+UY
+Nv
 sx
 sx
-fw
+sx
+sx
+sx
+sx
+sx
+Nv
+sx
+VI
+VS
+sx
+sx
+GU
 eF
 em
-Ty
+SW
 KZ
 KZ
 sd
@@ -41683,7 +43977,7 @@ jF
 uc
 cL
 Of
-cB
+rS
 rc
 ra
 qP
@@ -41694,13 +43988,13 @@ qg
 qa
 kR
 rH
-Pn
-rH
+OI
+Pi
 Rg
 OI
 Pf
 OI
-OH
+rH
 Fr
 lf
 Fl
@@ -41720,16 +44014,16 @@ AN
 Ae
 zD
 zn
-yS
-LM
-Lq
-iL
+Ag
 bq
-XC
+Vf
+JN
+oB
+iL
 aD
 an
 ag
-eK
+XD
 bq
 an
 iL
@@ -41792,28 +44086,28 @@ xM
 xM
 xM
 xM
-xM
-xM
-xM
-eW
-eW
-eW
-eW
-eW
-eW
-eW
-eW
-qs
-cR
-fw
-fw
-fw
-fw
+Vd
+UY
+DJ
+VP
+VP
+VP
+VP
+VP
+VP
+VP
+SM
+sx
+Wg
+GU
+GU
+GU
+GU
 wa
 em
 Pm
 vu
-dr
+SU
 vM
 De
 dr
@@ -41845,7 +44139,7 @@ jJ
 qE
 xw
 vO
-cB
+rS
 rT
 qw
 qw
@@ -41856,13 +44150,13 @@ qp
 qc
 kR
 rH
-Pn
+OI
 rH
 rH
 rH
 rH
 hl
-OH
+rH
 Fx
 Fr
 Fm
@@ -41882,13 +44176,13 @@ Ag
 Af
 zE
 zl
-yS
-LH
+Ag
+bq
 ab
+JN
+vz
 iL
-eK
-eO
-eL
+eN
 XD
 df
 eR
@@ -41955,19 +44249,19 @@ xM
 xM
 xM
 xM
-xM
-xM
-eW
-eW
-eW
-eW
-eW
-eW
-eW
-qs
-qs
-cR
-fw
+UY
+UY
+UY
+UY
+UY
+UY
+UY
+UY
+UY
+sx
+sx
+Wg
+GU
 XW
 vd
 qN
@@ -42007,7 +44301,7 @@ ql
 mh
 cz
 vW
-cB
+rS
 re
 qW
 qW
@@ -42018,13 +44312,13 @@ qq
 qc
 kR
 rH
-rH
+Pi
 rH
 rH
 OK
 Rg
 Pf
-OH
+rH
 Fz
 Fs
 Fo
@@ -42034,7 +44328,7 @@ ES
 EK
 Eu
 Cz
-As
+QC
 BV
 CW
 Cu
@@ -42044,17 +44338,17 @@ AN
 Ae
 zF
 zp
-yS
-gv
+Ag
+Vj
 iL
 iL
 iL
 iL
 da
 JI
-eL
+df
 eO
-In
+ac
 iL
 eO
 LH
@@ -42126,10 +44420,10 @@ eW
 eW
 eW
 qs
-qs
-cN
-cN
-fw
+sx
+VI
+VS
+GU
 wN
 wJ
 rP
@@ -42142,7 +44436,7 @@ nq
 vr
 sg
 NK
-rQ
+do
 xu
 rU
 aX
@@ -42169,7 +44463,7 @@ nP
 tQ
 rU
 AM
-cB
+rS
 rf
 qq
 qq
@@ -42186,7 +44480,7 @@ rH
 kS
 rH
 rH
-OH
+rH
 FA
 Fu
 GA
@@ -42205,8 +44499,8 @@ Ag
 Ag
 Ag
 zG
-yS
-yS
+Ag
+Ag
 bq
 LH
 MB
@@ -42215,9 +44509,9 @@ iL
 Kt
 lR
 bq
-eL
+df
 XD
-iL
+OG
 eO
 bq
 bo
@@ -42288,50 +44582,50 @@ eW
 eW
 eW
 qs
-cN
-cN
-fw
-fw
+VI
+VS
+GU
+GU
 wP
 wK
 GU
 GU
-fw
-fw
-fw
-fw
-fw
-fw
-fw
+GU
+GU
+GU
+GU
+GU
+uF
+GU
 Ij
-cB
+lZ
 MI
-cB
-cB
-cB
+rS
+rS
+rS
 sf
-cB
-cB
-cB
-cB
-cB
-cB
-cB
-qd
+rS
+rS
+rS
+rS
+rS
+rS
+rS
+Sw
 lO
 gU
-cB
-cB
+rS
+rS
 vo
-cB
-cB
-cB
+rS
+rS
+rS
 sf
-cB
-cB
-cB
-cB
-cB
+rS
+rS
+rS
+rS
+rS
 rg
 rb
 qX
@@ -42348,7 +44642,7 @@ rH
 Pf
 Ph
 OI
-OH
+rH
 FD
 Fe
 Fp
@@ -42360,14 +44654,14 @@ Ex
 En
 FM
 Dy
-BV
+Qr
 Cw
 BT
 Bw
 AP
 Ah
 zI
-zq
+FM
 iL
 iL
 iL
@@ -42376,7 +44670,7 @@ gv
 iL
 iL
 iL
-eL
+df
 bq
 eN
 iL
@@ -42450,15 +44744,15 @@ eW
 eW
 eW
 qs
-fJ
+VQ
 sx
-fw
+GU
 wR
 wQ
 wL
 th
 pk
-fw
+GU
 cF
 cF
 cF
@@ -42472,12 +44766,12 @@ QZ
 as
 cZ
 cB
-cB
+rS
 dk
 dk
 dk
 sb
-dk
+SC
 aO
 Vv
 FB
@@ -42487,9 +44781,9 @@ Pn
 Pn
 rH
 rH
-OH
-OH
-OH
+rH
+rH
+rH
 rH
 rH
 rH
@@ -42510,7 +44804,7 @@ rH
 rH
 rH
 Oa
-OH
+rH
 FE
 Fv
 Fq
@@ -42520,7 +44814,7 @@ EV
 EM
 Ey
 BZ
-BY
+QD
 BX
 BW
 Cx
@@ -42540,7 +44834,7 @@ LH
 iL
 EB
 eR
-eL
+df
 bq
 iL
 gv
@@ -42612,15 +44906,15 @@ eW
 eW
 eW
 qs
-ba
+We
 sx
-fw
+GU
 wS
 jg
 wM
 tX
 pk
-fw
+GU
 sx
 sx
 sx
@@ -42666,13 +44960,13 @@ qv
 qz
 OI
 OI
-OH
+rH
 lW
 rH
 rH
 rH
 OI
-OH
+rH
 Gm
 Fw
 Fj
@@ -42683,26 +44977,26 @@ EM
 Ez
 CX
 DX
-BY
+Qt
 BX
 BW
-BV
+Qr
 By
 AR
 An
 zK
 zq
-xd
-xd
-xd
-xd
-xd
-xd
+FL
+FL
+FL
+FL
+FL
+FL
 EB
 iL
 XC
 XD
-eK
+XD
 HT
 iL
 EB
@@ -42774,19 +45068,19 @@ eW
 eW
 eW
 qs
-cN
-cN
-fw
-fw
-fw
-fw
-fw
-fw
-fw
-cN
-fJ
-cN
-cR
+DJ
+lo
+GU
+GU
+GU
+GU
+GU
+GU
+GU
+VI
+VZ
+VP
+VX
 sx
 cF
 cZ
@@ -42816,7 +45110,7 @@ rH
 rH
 rH
 rH
-lZ
+cU
 rH
 rH
 rH
@@ -42828,13 +45122,13 @@ rH
 rH
 rH
 OI
-OH
+Pi
 Pf
 OI
 OI
 OI
 Rg
-OH
+rH
 Fw
 Fw
 Fj
@@ -42846,7 +45140,7 @@ EA
 Eo
 DY
 BZ
-BY
+Qt
 BX
 BW
 Bz
@@ -42859,13 +45153,13 @@ yx
 xY
 xv
 xk
-xd
+FL
 gv
 iL
 an
-eL
+df
 Im
-eK
+XD
 iL
 LH
 LM
@@ -42937,26 +45231,26 @@ eW
 eW
 qs
 qs
-cN
-cN
-cN
+DJ
+VP
+lo
 sx
 sx
-dU
-cX
-dU
-cN
+Wd
+Wc
+Wa
+SM
 sx
 sx
-cN
+Nv
 sx
 sx
-qs
-qs
-qs
-qs
-qs
-qs
+sx
+sx
+sx
+sx
+sx
+sx
 sx
 sx
 dk
@@ -42992,24 +45286,24 @@ OI
 Ph
 rH
 rH
+Pi
 rH
 rH
 rH
 rH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
+rH
+rH
+rH
+rH
+rH
+rH
+rH
+rH
+rH
 DZ
 CX
 BZ
-BY
+Qt
 BX
 BA
 AT
@@ -43021,13 +45315,13 @@ yy
 xZ
 xx
 xl
-xd
+FL
 EB
 iL
 iL
 XD
 ab
-eK
+XD
 iL
 iL
 bq
@@ -43101,25 +45395,25 @@ eW
 qs
 qs
 qs
-cN
-cR
-cR
-cN
+DJ
+VH
+VH
+SM
 sx
 sx
 sx
 sx
 sx
-cR
-cN
+VY
+lo
 sx
 sx
 sx
-cN
-cR
-cR
-cN
-cN
+VI
+VH
+VH
+VP
+lo
 sx
 dk
 SJ
@@ -43138,7 +45432,7 @@ rH
 rH
 eW
 eW
-OH
+rH
 OI
 Ph
 OI
@@ -43156,10 +45450,10 @@ rH
 rH
 OI
 rH
-Pc
+No
 fc
 fc
-Pc
+OZ
 eY
 rH
 rH
@@ -43167,8 +45461,8 @@ Ph
 OI
 EP
 OI
-OH
-OH
+rH
+rH
 DB
 CX
 BZ
@@ -43183,7 +45477,7 @@ yz
 ya
 xy
 xm
-xd
+FL
 LH
 LH
 iL
@@ -43265,7 +45559,7 @@ eW
 qs
 qs
 sx
-sx
+Ti
 sx
 sx
 cF
@@ -43273,15 +45567,15 @@ cF
 cF
 sx
 sx
-cN
-cN
+DJ
+lo
 sx
 FJ
-cN
-qs
+VS
 sx
 sx
-cN
+sx
+Nv
 sx
 dk
 mT
@@ -43300,8 +45594,8 @@ eW
 eW
 eW
 eW
-OH
 rH
+Pi
 rH
 rH
 OI
@@ -43312,7 +45606,7 @@ rH
 OI
 fs
 OI
-FP
+qe
 rH
 Pn
 rH
@@ -43330,7 +45624,7 @@ rH
 rH
 OK
 Rg
-OH
+rH
 DC
 CY
 CB
@@ -43345,7 +45639,7 @@ yA
 yb
 xz
 xn
-xd
+FL
 bq
 bq
 iL
@@ -43436,14 +45730,14 @@ cF
 cF
 sx
 sx
-dz
-mZ
-cN
+VW
+VT
+VS
 sx
 sx
 cF
 sx
-cN
+Nv
 sx
 sx
 sx
@@ -43461,15 +45755,15 @@ eW
 eW
 eW
 eW
-OH
-OH
+rH
+rH
 Rg
 rH
 rH
 rH
 rH
 rH
-rH
+Pi
 rH
 rH
 rH
@@ -43484,7 +45778,7 @@ fl
 fc
 fc
 fc
-Pc
+OZ
 rH
 OI
 rH
@@ -43492,7 +45786,7 @@ rH
 rH
 rH
 cU
-OH
+rH
 DD
 CZ
 CD
@@ -43605,14 +45899,14 @@ sx
 cF
 cF
 sx
-fJ
+VQ
 sx
-cN
-cR
+VI
+VH
 mt
 ml
 aq
-dg
+Sy
 lP
 lN
 mm
@@ -43623,12 +45917,12 @@ eW
 eW
 eW
 eW
-OH
+rH
 OI
 OI
 Pi
 OO
-OY
+OO
 fB
 rH
 OI
@@ -43636,7 +45930,7 @@ rH
 cU
 ft
 OI
-vR
+cU
 rH
 rH
 rH
@@ -43654,7 +45948,7 @@ rH
 rH
 EC
 OI
-OH
+rH
 DE
 Da
 CE
@@ -43767,9 +46061,9 @@ cF
 cF
 cF
 sx
-ba
-cN
-ep
+VR
+VP
+VK
 qs
 qs
 qs
@@ -43784,14 +46078,14 @@ eW
 eW
 eW
 eW
-OH
-OH
+rH
+rH
 OI
 rH
 rH
 fE
-OY
-OY
+OO
+OO
 Pi
 OI
 rH
@@ -43816,7 +46110,7 @@ Pe
 Rg
 OI
 rH
-OH
+rH
 DF
 Da
 CF
@@ -43946,7 +46240,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 Ph
 cW
 rH
@@ -43955,7 +46249,7 @@ rH
 rH
 rH
 rH
-rH
+Pi
 rH
 qe
 OI
@@ -43978,7 +46272,7 @@ OI
 rH
 rH
 rH
-OH
+rH
 DL
 Db
 CG
@@ -44108,7 +46402,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 OI
 rH
 rH
@@ -44140,10 +46434,10 @@ PP
 rH
 Gg
 Rg
-OH
-OH
-OH
-OH
+rH
+rH
+rH
+rH
 Cf
 BH
 Cz
@@ -44270,7 +46564,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 OI
 rH
 Pn
@@ -44280,8 +46574,8 @@ rH
 rH
 rH
 OI
-rH
-OY
+Pi
+OO
 fu
 rH
 OK
@@ -44432,7 +46726,7 @@ Px
 Px
 Px
 eW
-OH
+rH
 Qf
 rH
 Pn
@@ -44453,8 +46747,8 @@ OI
 rH
 rH
 Wj
-rH
-Pn
+Pi
+OI
 rH
 rH
 rH
@@ -44594,17 +46888,17 @@ MY
 iV
 Px
 eW
-OH
-OI
-rH
-rH
 rH
 OI
-OI
+rH
 rH
 rH
 OI
-uF
+OI
+rH
+rH
+OI
+kS
 Pf
 OI
 OI
@@ -44616,14 +46910,14 @@ qe
 OI
 Rg
 rH
-rH
-rH
-rH
-rH
-rH
-rH
-rH
 hl
+rH
+rH
+rH
+rH
+rH
+rH
+Pi
 rH
 OH
 Eb
@@ -44756,7 +47050,7 @@ Ls
 mm
 Px
 eW
-OH
+rH
 OI
 OI
 rH
@@ -44778,13 +47072,13 @@ OH
 OH
 OH
 OH
+OO
 ON
-OY
 OI
 aa
 Pj
 OI
-OY
+OO
 OI
 ON
 OH
@@ -44943,11 +47237,11 @@ OH
 kd
 OI
 Ph
-OY
 OO
-OP
+OO
+OI
 eM
-OY
+OO
 kd
 OH
 Ef
@@ -45063,7 +47357,7 @@ dz
 sx
 sx
 dz
-cX
+IR
 FI
 qs
 eW
@@ -45103,12 +47397,12 @@ eW
 eW
 OH
 OO
-OP
-eX
+OI
+Pk
 OO
 Pk
 OO
-OP
+OI
 OO
 OO
 OH
@@ -45209,7 +47503,7 @@ eW
 eW
 qs
 dz
-do
+mZ
 dz
 cN
 qs
@@ -45266,10 +47560,10 @@ eW
 OH
 wt
 OO
-Pc
+OZ
 Pg
-OI
-Pc
+QP
+OZ
 OZ
 OI
 pw
@@ -45426,15 +47720,15 @@ eW
 eW
 eW
 OH
-OY
-OP
+OO
+OI
 OI
 eT
 OZ
-OY
+OO
 Pg
 OZ
-OP
+OI
 OH
 Eh
 DQ
@@ -45588,14 +47882,14 @@ eW
 eW
 eW
 OH
-zS
+Ra
 fP
 TT
-Pc
+QH
 aB
-Pc
-OI
-Pc
+QH
+QL
+QH
 OR
 OH
 Ei
@@ -45880,10 +48174,10 @@ xM
 eW
 eW
 ma
-bB
+Sz
 yr
 rZ
-Ok
+Sr
 QI
 Ok
 Ok
@@ -45912,15 +48206,15 @@ xM
 xM
 xM
 FG
-xM
-xM
-xM
-xM
-xM
-xM
-xM
-xM
-xM
+QF
+QF
+QF
+QF
+QF
+QF
+QF
+QF
+QF
 CL
 Dw
 Dw

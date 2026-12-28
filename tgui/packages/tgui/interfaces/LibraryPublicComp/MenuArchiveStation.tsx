@@ -1,24 +1,25 @@
 import { useBackend } from 'tgui/backend';
-import { Box, Button, Divider, Section } from 'tgui-core/components';
+import { Button, Stack } from 'tgui-core/components';
 
-import { MenuPageChanger } from './MenuParts';
+import { ArchiveList } from './LibraryComponents/ArchiveList';
 import type { Data } from './types';
 
 export const MenuArchiveStation = (props) => {
   const { act, data } = useBackend<Data>();
 
-  const { inventory } = data;
+  const { inventory, max_page, current_page, admin_mode } = data;
 
   return (
-    <Section title="Station Archive">
-      {inventory.length > 0 ? (
-        inventory.map((book) => (
-          <Section
-            title={book.deleted ? `DELETED - ${book.title}` : book.title}
-            key={book.id}
-          >
-            {book.author} - {book.category}
-            <br />
+    <ArchiveList
+      inventory={inventory}
+      title="Station Archive"
+      errorTitle="ARCHIVE EMPTY"
+      errorBody="Use linked scanner to upload new titles."
+      max_page={max_page}
+      current_page={current_page}
+      buttonActions={(book) => (
+        <Stack>
+          <Stack.Item>
             <Button
               icon="eye"
               disabled={book.deleted}
@@ -28,6 +29,8 @@ export const MenuArchiveStation = (props) => {
             >
               Print
             </Button>
+          </Stack.Item>
+          <Stack.Item>
             <Button.Confirm
               icon="eye"
               color="red"
@@ -38,12 +41,22 @@ export const MenuArchiveStation = (props) => {
             >
               {book.protected ? 'Protected' : 'Delete'}
             </Button.Confirm>
-            {data.admin_mode ? (
+          </Stack.Item>
+          {!!admin_mode && (
+            <Stack.Item>
               <Button
-                icon="eye"
+                icon={
+                  book.deleted
+                    ? 'trash-arrow-up'
+                    : book.protected
+                      ? 'unlock'
+                      : 'lock'
+                }
                 color="green"
                 onClick={() =>
-                  act('protect_external', { protect_external: book.id })
+                  act('protect_external', {
+                    protect_external: book.id,
+                  })
                 }
               >
                 {book.deleted
@@ -52,24 +65,10 @@ export const MenuArchiveStation = (props) => {
                     ? 'Unprotect'
                     : 'Protect'}
               </Button>
-            ) : (
-              ''
-            )}
-            <Divider />
-          </Section>
-        ))
-      ) : (
-        <Box>
-          <br />
-          <center>
-            <h2>ARCHIVE EMPTY</h2>
-          </center>
-          <br />
-          <center>Use linked scanner to upload new titles.</center>
-        </Box>
+            </Stack.Item>
+          )}
+        </Stack>
       )}
-      <Divider />
-      <MenuPageChanger />
-    </Section>
+    />
   );
 };

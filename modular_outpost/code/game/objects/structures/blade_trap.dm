@@ -7,7 +7,7 @@
 
 /obj/structure/blade_trap
 	name = "bear slap"
-	gender = PLURAL
+	gender = NEUTER
 	icon = 'modular_outpost/icons/obj/bladetrap.dmi'
 	icon_state = "bladetrap_1"
 	layer = 2.6
@@ -114,6 +114,8 @@
 			if(always_cut)
 				var/obj/item/organ/external/E = H.get_organ(check_zone(target_limb))
 				if(E && !E.cannot_amputate && CONFIG_GET(flag/limbs_can_break))
+					if(istype(E.parent))
+						E.parent.createwound(CUT, 10)
 					E.droplimb(TRUE, DROPLIMB_EDGE)
 	sprung = TRUE
 	update_icon()

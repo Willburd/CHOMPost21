@@ -5,6 +5,10 @@
 	},
 /turf/simulated/floor,
 /area/submap/outpost21/cross_A)
+"ab" = (
+/obj/effect,
+/turf/simulated/wall,
+/area/submap/outpost21/cross_A)
 "aj" = (
 /obj/effect/landmark{
 	name = "badbody"
@@ -217,7 +221,8 @@
 "kw" = (
 /obj/machinery/door/airlock/multi_tile/glass{
 	id_tag = "MedbayFoyerPort";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/corner/pink{
@@ -273,9 +278,7 @@
 	dir = 4
 	},
 /obj/machinery/door/window/westright{
-	name = "EVA Suit Storage";
-	req_access = newlist();
-	req_one_access = list(5,18)
+	name = "EVA Suit Storage"
 	},
 /turf/simulated/floor/tiled/dark,
 /area/submap/outpost21/cross_A)
@@ -311,8 +314,7 @@
 	base_state = "left";
 	dir = 8;
 	icon_state = "left";
-	name = "Medical Reception";
-	req_access = list(5)
+	name = "Medical Reception"
 	},
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 9
@@ -357,7 +359,8 @@
 /obj/machinery/door/airlock/medical{
 	id_tag = "surgery_observation";
 	name = "Observation Room";
-	req_access = newlist()
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/holosign/surgery,
 /obj/machinery/door/firedoor/border_only,
@@ -439,7 +442,8 @@
 "tH" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Medbay Equipment";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/white,
@@ -454,7 +458,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_medical{
 	name = "Medbay Equipment";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/white,
 /area/submap/outpost21/cross_A)
@@ -483,8 +488,7 @@
 	},
 /obj/structure/table/rack,
 /obj/machinery/door/window/westleft{
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/head/helmet/space/void/medical,
@@ -559,7 +563,8 @@
 	autoclose = 1;
 	dir = 2;
 	id_tag = "MedbayFoyer";
-	req_access = list(5)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/white,
@@ -795,8 +800,7 @@
 	},
 /obj/structure/table/rack,
 /obj/machinery/door/window/westright{
-	name = "EVA Suit Storage";
-	req_access = list(5)
+	name = "EVA Suit Storage"
 	},
 /obj/machinery/light{
 	dir = 4;
@@ -1145,8 +1149,7 @@
 "Xf" = (
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/southright{
-	name = "Chemistry Desk";
-	req_access = list(33)
+	name = "Chemistry Desk"
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/northright{
@@ -1169,7 +1172,8 @@
 "Xm" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Chemistry Laboratory";
-	req_access = list(33)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/white,
@@ -1330,7 +1334,7 @@ Ax
 eI
 dw
 eI
-Ax
+ab
 Ax
 Jc
 Jc

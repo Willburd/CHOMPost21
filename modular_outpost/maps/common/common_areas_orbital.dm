@@ -207,6 +207,13 @@ EXTERIOR_AREA_BEHAVIOR(/area/offworld/orbital/exterior/emitter_cooling)
 //-----------------------------------------------------------------------
 // Orbital : Airlocks and docking
 
+/area/offworld/orbital/station/north_civ_airlock
+	name = "\improper Orbital North Civilian Airlock"
+	icon_state = "shuttle2"
+	sound_env = SMALL_ENCLOSED
+	ambience = AMBIENCE_GENERIC
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
 /area/offworld/orbital/station/port_airlock
 	name = "\improper Orbital Port Airlock"
 	icon_state = "shuttle2"
@@ -374,6 +381,24 @@ EXTERIOR_AREA_BEHAVIOR(/area/offworld/orbital/exterior/emitter_cooling)
 	icon_state = "shuttle2"
 	sound_env = LARGE_ENCLOSED
 	ambience = AMBIENCE_SUBSTATION
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
+//
+//-----------------------------------------------------------------------
+// Orbital : Gravgen
+
+/area/offworld/orbital/station/grav_gen_entry
+	name = "\improper Orbital gravity generator access"
+	icon_state = "LP"
+	sound_env = SMALL_ENCLOSED
+	ambience = AMBIENCE_ENGINEERING
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
+/area/offworld/orbital/station/grav_gen
+	name = "\improper Orbital gravity generator"
+	icon_state = "toxtest"
+	sound_env = LARGE_ENCLOSED
+	ambience = AMBIENCE_ENGINEERING
 	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
 
 //
@@ -556,12 +581,12 @@ EXTERIOR_AREA_BEHAVIOR(/area/offworld/orbital/exterior/starboard_solars)
 	holomap_color = HOLOMAP_AREACOLOR_CARGO
 	color_grading = COLORTINT_DIM
 
-/area/offworld/orbital/station/storage
-	name = "\improper Orbital Primary Storage"
-	icon_state = "tcomsatlob"
+/area/offworld/orbital/station/orbital_gear_lockers
+	name = "\improper Orbital Gear Lockers"
+	icon_state = "locker"
 	sound_env = SMALL_ENCLOSED
 	ambience = AMBIENCE_GENERIC
-	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+	holomap_color = HOLOMAP_AREACOLOR_CARGO
 
 /area/offworld/orbital/station/storage_engine_core
 	name = "\improper Orbital Engine Core Storage"

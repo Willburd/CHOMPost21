@@ -280,7 +280,7 @@
 		var/mass = O.w_class/THROWNOBJ_KNOCKBACK_DIVISOR
 		var/momentum = speed*mass
 
-		if(throwingdatum.starting_turf && momentum >= THROWNOBJ_KNOCKBACK_SPEED)
+		if(throwingdatum?.starting_turf && momentum >= THROWNOBJ_KNOCKBACK_SPEED) // Outpost 21 edit(port) - Missing nullcheck
 			var/dir = get_dir(throwingdatum.starting_turf, src)
 
 			visible_message(span_filter_warning("[span_red("[src] staggers under the impact!")]"),span_filter_warning("[span_red("You stagger under the impact!")]"))

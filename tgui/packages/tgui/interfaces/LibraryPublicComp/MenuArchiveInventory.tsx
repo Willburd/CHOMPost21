@@ -1,7 +1,7 @@
 import { useBackend } from 'tgui/backend';
-import { Box, Button, Divider, Section } from 'tgui-core/components';
+import { Button, Stack } from 'tgui-core/components';
 
-import { MenuPageChanger } from './MenuParts';
+import { ArchiveList } from './LibraryComponents/ArchiveList';
 import type { Data } from './types';
 
 export const MenuArchiveInventory = (props) => {
@@ -10,43 +10,32 @@ export const MenuArchiveInventory = (props) => {
   const { inventory } = data;
 
   return (
-    <Section title="Scanned Inventory">
-      {inventory.length > 0 ? (
-        inventory.map((book) => (
-          <Section title={book.title} key={book.id}>
-            {book.author} - {book.category}
-            <br />
+    <ArchiveList
+      inventory={inventory}
+      title="Scanned Inventory"
+      errorTitle="CHECKOUT INVENTORY EMPTY"
+      errorBody="Scan books with a barcode scanner in mode 3 to add them to the inventory. The inventory is visible from the guest computer."
+      buttonActions={(book) => (
+        <Stack>
+          <Stack.Item>
             <Button.Confirm
-              icon="eye"
+              icon="circle-down"
               onClick={() => act('quickcheck', { delbook: book.ref })}
             >
               Checkout
             </Button.Confirm>
+          </Stack.Item>
+          <Stack.Item>
             <Button.Confirm
-              icon="eye"
+              icon="trash"
               color="red"
               onClick={() => act('delbook', { delbook: book.ref })}
             >
               Delete
             </Button.Confirm>
-            <Divider />
-          </Section>
-        ))
-      ) : (
-        <Box>
-          <br />
-          <center>
-            <h2>CHECKOUT INVENTORY EMPTY</h2>
-          </center>
-          <br />
-          <center>
-            Scan books with a barcode scanner in mode 3 to add them to the
-            inventory. The inventory is visible from the guest computer.
-          </center>
-        </Box>
+          </Stack.Item>
+        </Stack>
       )}
-      <Divider />
-      <MenuPageChanger />
-    </Section>
+    />
   );
 };

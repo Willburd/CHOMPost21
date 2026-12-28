@@ -80,7 +80,7 @@
 
 /mob/living/carbon/human/Destroy()
 	GLOB.human_mob_list -= src
-	QDEL_NULL_LIST(organs)
+	QDEL_LIST(organs)
 	/*  Outpost 21 edit - Nif removal
 	if(nif)
 		QDEL_NULL(nif)
@@ -1307,6 +1307,8 @@
 	species.create_organs(src)
 
 	species.apply_components(src)
+
+	species.apply_actions(src)
 
 	maxHealth = species.total_health
 	hunger_rate = species.hunger_factor

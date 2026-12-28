@@ -550,10 +550,17 @@
 		if(istype(to_despawn, /mob/living/dominated_brain))
 			depart_announce = FALSE
 
-		if(IS_OUTPOST_MAINT_JOB(job)) // Outpost 21 edit - Don't announce stowaways
+		// Outpost 21 edit start - Don't announce stowaways
+		if(IS_OUTPOST_MAINT_JOB(job))
 			depart_announce = FALSE
+		// Outpost 21 edit end
 
-		if(src.quiet) // CHOMPEdit - No announcement.
+		// CHOMPAdd Start - No annoumcement
+		if(src.quiet)
+			depart_announce = FALSE
+		// CHOMPAdd End
+
+		if(to_despawn.absorbed)
 			depart_announce = FALSE
 
 		if(depart_announce)
@@ -750,8 +757,7 @@
 
 		// Book keeping!
 		var/turf/location = get_turf(src)
-		log_admin("[key_name_admin(M)] has entered a stasis pod. (<A href='byond://?_src_=holder;[HrefToken()];adminplayerobservecoodjump=1;X=[location.x];Y=[location.y];Z=[location.z]'>JMP</a>)")
-		message_admins(span_notice("[key_name_admin(M)] has entered a stasis pod."))
+		log_and_message_admins("has entered a stasis pod at [ADMIN_VERBOSEJMP(location)]", M)
 
 		//Despawning occurs when process() is called with an occupant without a client.
 		add_fingerprint(M)

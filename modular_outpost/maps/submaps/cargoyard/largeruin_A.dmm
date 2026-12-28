@@ -98,7 +98,10 @@
 /turf/simulated/floor/plating/external/turfpack/muriki,
 /area/submap/outpost21/yard_generic)
 "E" = (
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_access = null;
+	req_one_access = null
+	},
 /obj/effect/auto_roof{
 	roof_type = /turf/simulated/floor/plating/external/turfpack/muriki
 	},

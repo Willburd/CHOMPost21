@@ -471,7 +471,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 4
@@ -614,7 +616,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
 	dir = 8;
@@ -791,7 +795,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
@@ -1379,7 +1385,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 4
@@ -2211,7 +2219,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/outpost21/yard_generic)
@@ -2308,7 +2318,8 @@
 "Py" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(5,10,11,18,19)
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -2951,7 +2962,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/structure/sign/christmas/wreath{
 	dir = 4
@@ -3041,7 +3054,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /obj/machinery/airlock_sensor/airlock_exterior/shuttle{
 	dir = 8;
@@ -3058,7 +3073,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1381;
 	icon_state = "door_locked";
-	locked = 1
+	locked = 1;
+	req_access = null;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/submap/outpost21/yard_generic)

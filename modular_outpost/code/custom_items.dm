@@ -220,7 +220,6 @@
 	icon_state = "ledger"
 	item_state = "ledger"
 	author = "ESHUI"
-	title = "Job Ledger"
 	due_date = 0 // Game time in 1/10th seconds
 	unique = 1   // 0 - Normal book, 1 - Should not be treated as normal book, unable to be copied, unable to be modified
 	var/ledge = list()
@@ -255,7 +254,6 @@
 
 /obj/item/book/ledger/astra
 	name = "Job Ledger (Astra)"
-	title = "Job Ledger (Astra)"
 	ledge = list(
 		list("5-Oct-2568","Chu Infestation","304T"),
 		list("Forever and ever~","Your space friend~","A delicious addition~")

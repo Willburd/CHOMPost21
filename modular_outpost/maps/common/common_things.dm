@@ -30,38 +30,15 @@
 	icon_state = "fwindow"
 	maxhealth = 80
 
-/obj/machinery/smartfridge/produce/plantvator
-	name = "\improper Smart plantavator - Upper"
-	desc = "A refrigerated storage unit for Food and plant storage. With a nice set of hydraulic racks to move items up and down."
-	var/obj/machinery/smartfridge/produce/plantvator/attached
-
-/obj/machinery/smartfridge/produce/plantvator/down/Destroy()
-	attached = null
-	return ..()
-
-/obj/machinery/smartfridge/produce/plantvator/down
-	name = "\improper Smart Plantavator - Lower"
-
-/obj/machinery/smartfridge/produce/plantvator/down/Initialize()
-	. = ..()
-	var/obj/machinery/smartfridge/produce/plantvator/above = locate(/obj/machinery/smartfridge/produce/plantvator,get_zstep(src,UP))
-	if(istype(above))
-		above.attached = src
-		attached = above
-		item_records = attached.item_records
-	else
-		to_chat(world, span_danger("[src] at [x],[y],[z] cannot find the unit above it!"))
-
 //"Red" Armory Door
 /obj/machinery/door/airlock/multi_tile/metal/red
 	name = "Red Armory"
 	//color = ""
 
 /obj/machinery/door/airlock/multi_tile/metal/red/allowed(mob/user)
-	if(get_security_level() in list("green","blue","yellow",/*"violet","orange"*/)) //OP edit: Violet and Orange alert levels are same status as red.
+	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW /*, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE*/))
 		return FALSE
-
-	return ..(user)
+	. = ..(user)
 
 /obj/machinery/door/airlock/highsecurity/red
 	name = "Bridge Holdout Armory"
@@ -69,22 +46,9 @@
 	req_one_access = list(ACCESS_HEADS)
 
 /obj/machinery/door/airlock/highsecurity/red/allowed(mob/user)
-	if(get_security_level() in list("green","yellow"))
+	if(get_security_level() in list(SEC_LEVEL_GREEN, SEC_LEVEL_BLUE, SEC_LEVEL_YELLOW /*, SEC_LEVEL_VIOLET, SEC_LEVEL_ORANGE*/))
 		return FALSE
-
-	return ..(user)
-
-//Again, need to be moved to a higher level in the code. These shouldn't be here, these aren't map-specific
-/obj/structure/closet/secure_closet/guncabinet/excursion
-	name = "expedition weaponry cabinet"
-	req_one_access = list(ACCESS_EXPLORER,ACCESS_BRIG)
-
-/obj/structure/closet/secure_closet/guncabinet/excursion/Initialize(mapload)
-	. = ..()
-	for(var/i = 1 to 4)
-		new /obj/item/gun/energy/locked/frontier(src)
-	for(var/i = 1 to 4)
-		new /obj/item/gun/energy/locked/frontier/holdout(src)
+	. = ..(user)
 
 //Taken from YW, why is this not in the dance pole's file itself? Redundant code, or just their mappers dumb? TODO: Fix.
 /obj/structure/dancepole/attackby(obj/item/O as obj, mob/user as mob)

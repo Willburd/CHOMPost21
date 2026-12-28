@@ -76,12 +76,11 @@
 			var/turf/get_dat_turf = get_turf(src)
 			tf_mob_holder.loc = get_dat_turf
 			tf_mob_holder.forceMove(get_dat_turf)
-		QDEL_LIST_NULL(tf_mob_holder.vore_organs)
-		tf_mob_holder.vore_organs = list()
+		QDEL_LIST(tf_mob_holder.vore_organs)
 		tf_mob_holder.mob_belly_transfer(src)
 	if(tf_mob_holder)
 		tf_mob_holder = null
-	QDEL_NULL_LIST(hud_list)
+	QDEL_LIST(hud_list)
 	QDEL_NULL(selected_image)
 	temp_language_sources = null
 	temp_languages = null
@@ -862,7 +861,7 @@
 
 /mob/living/proc/resist_buckle()
 	if(buckled)
-		if(istype(buckled, /obj/vehicle))
+		if(isvehicle(buckled))
 			var/obj/vehicle/vehicle = buckled
 			vehicle.unload()
 		else
@@ -1091,7 +1090,7 @@
 		lying = FALSE
 		canmove = TRUE
 	else
-		if(istype(buckled, /obj/vehicle))
+		if(isvehicle(buckled))
 			var/obj/vehicle/V = buckled
 			if(is_physically_disabled())
 				lying = FALSE

@@ -38,3 +38,59 @@
 	name = "Milky Plushie"
 	desc = "A plushie of snowy-white, furred canid. Maybe it'll trade something with you?"
 	icon_state = "milky"
+
+
+/obj/item/toy/plushie/expie/milky/neuman
+	name = "Neuman"
+	gender = MALE
+	desc = "He's not impressed, he can play those kinds of games too."
+
+/obj/item/toy/plushie/expie/milky/neuman/Initialize(mapload)
+	. = ..()
+	AddComponent(/datum/component/edit_complainer)
+
+
+/obj/item/toy/plushie/expie/zillibar
+	name = "Zillibar"
+	gender = MALE
+	desc = "They watch the gates of the abyss."
+	var/static/total_alive = 0
+	var/static/judgement_count = 0
+	var/static/total_dels = 0
+	var/static/total_hard_dels = 0
+	var/static/last_cache_time = 0
+
+/obj/item/toy/plushie/expie/zillibar/Initialize(mapload)
+	. = ..()
+	if(mapload)
+		addtimer(CALLBACK(src, PROC_REF(spawn_gift)), 1 HOUR, TIMER_DELETE_ME)
+
+/obj/item/toy/plushie/expie/zillibar/proc/spawn_gift()
+	update_the_abyss()
+	if(total_hard_dels > 0)
+		return
+	if(!length(GLOB.unique_gamma_loot))
+		return
+	var/thing = pick(GLOB.unique_gamma_loot)
+	new thing(get_turf(src))
+	message_admins("Zillibar gifted a [thing], for a round with no harddels in the first hour!")
+
+/obj/item/toy/plushie/expie/zillibar/proc/update_the_abyss()
+	if((last_cache_time + 10 SECONDS) >= world.time)
+		return
+	total_dels = 0
+	total_hard_dels = 0
+	total_alive = length(world.contents)
+	for(var/path in SSgarbage.items)
+		var/datum/qdel_item/I = SSgarbage.items[path]
+		total_dels += I.qdels
+		total_hard_dels += I.hard_deletes
+	judgement_count = 0
+	for (var/list/L in SSgarbage.queues)
+		judgement_count += length(L)
+	last_cache_time = world.time
+
+/obj/item/toy/plushie/expie/zillibar/examine(mob/user)
+	. = ..()
+	update_the_abyss()
+	. += "[num2text(total_alive,30)] souls reside amoung us. [judgement_count] await their judgement. [num2text(total_dels,30)] souls have passed the gates of oblivion. [total_hard_dels ? total_hard_dels : "None"] [total_hard_dels == 1 ? "has" : "have"] gone unwillingly."

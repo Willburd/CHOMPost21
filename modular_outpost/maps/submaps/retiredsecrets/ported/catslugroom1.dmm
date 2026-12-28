@@ -3,7 +3,10 @@
 /turf/simulated/wall,
 /area/space)
 "p" = (
-/obj/machinery/door/airlock/maintenance/int,
+/obj/machinery/door/airlock/maintenance/int{
+	req_access = null;
+	req_one_access = null
+	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/space)
 "v" = (

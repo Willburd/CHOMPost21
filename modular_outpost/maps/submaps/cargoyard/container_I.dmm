@@ -145,7 +145,9 @@
 "M" = (
 /obj/machinery/door/airlock/angled_bay/standard/color/cargo{
 	dir = 4;
-	name = "Cargo Container"
+	name = "Cargo Container";
+	req_access = null;
+	req_one_access = null
 	},
 /obj/effect/auto_roof{
 	roof_type = /turf/simulated/floor/plating/turfpack/muriki
