@@ -46,6 +46,9 @@
 	RegisterSignal(zombie, COMSIG_BEING_ELECTROCUTED, PROC_REF(on_electrocute))
 	RegisterSignal(zombie, COMSIG_EMBED_OBJECT, PROC_REF(embed_check))
 
+	RegisterSignal(parent, COMSIG_LIVING_LIFE, PROC_REF(process_life))
+	RegisterSignal(parent, COMSIG_ATOM_ATTACKBY, PROC_REF(process_hit_by))
+
 	// Update flags
 	zombie.species.flags |= (NO_DNA | NO_SLEEVE | NO_PAIN | NO_POISON | UNDEAD | NO_DEFIB)
 
@@ -91,6 +94,9 @@
 									COMSIG_CHECK_FOR_GODMODE, \
 									COMSIG_BEING_ELECTROCUTED, \
 									COMSIG_EMBED_OBJECT))
+
+	UnregisterSignal(parent, COMSIG_LIVING_LIFE)
+	UnregisterSignal(parent, COMSIG_ATOM_ATTACKBY)
 
 	zombie.status_flags |= CANSTUN | CANWEAKEN | CANPARALYSE
 	zombie.status_flags &= ~FAKEDEATH
@@ -255,3 +261,33 @@
 /datum/component/necromorph/proc/godmode_check(mob/living/carbon/human/zombie)
 	SIGNAL_HANDLER
 	return COMSIG_GODMODE_CANCEL
+
+
+// Chappy mechanics
+/datum/component/necromorph/proc/process_hit_by(mob/living/carbon/human/zombie, obj/item/target, mob/living/user)
+	SIGNAL_HANDLER
+	if(QDELETED(src))
+		return 0
+	if(user?.mind?.assigned_role == JOB_CHAPLAIN)
+		if(istype(target, /obj/item/nullrod) || istype(target, /obj/item/storage/bible))
+			exorcise_demon(TRUE, zombie)
+			return COMPONENT_CANCEL_ATTACK_CHAIN
+	return 0
+
+/datum/component/necromorph/proc/process_life(mob/living/carbon/human/zombie)
+	SIGNAL_HANDLER
+	if(QDELETED(src))
+		return
+
+	zombie.sleeping = 0
+	zombie.hallucination = 0
+	zombie.eye_blurry = 0
+	zombie.ear_damage = 0
+
+	var/turf/check_holy = get_turf(zombie)
+	var/holywater = zombie.touching.has_reagent(REAGENT_ID_HOLYWATER) || zombie.bloodstr.has_reagent(REAGENT_ID_HOLYWATER) || zombie.ingested.has_reagent(REAGENT_ID_HOLYWATER)
+	var/blessed_turf = (check_holy?.blessed && prob(5))
+	var/is_chapel = istype(get_area(zombie), /area/chapel)
+	if(holywater || blessed_turf || is_chapel)
+		exorcise_demon(TRUE, zombie)
+		return
