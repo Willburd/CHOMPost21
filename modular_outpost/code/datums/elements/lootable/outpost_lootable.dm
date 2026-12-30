@@ -94,6 +94,7 @@ GLOBAL_VAR_INIT(spawned_theta,FALSE) // Only one a ROUND
 		/obj/item/paper,
 		/obj/item/pen,
 		/obj/item/tape_roll,
+		/obj/item/reagent_containers/food/drinks/cans/canned_air,
 	)
 	var/static/list/outpost_uncommon_table = list(
 		/obj/item/research_sample/uncommon,
