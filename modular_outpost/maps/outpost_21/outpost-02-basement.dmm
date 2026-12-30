@@ -68329,7 +68329,6 @@
 	name = "Tram Control Substation";
 	req_one_access = null
 	},
-/obj/item/airlock_brace,
 /obj/structure/cable/heavyduty{
 	icon_state = "1-2"
 	},
@@ -68339,12 +68338,18 @@
 /turf/simulated/floor/tiled/techfloor/turfpack/muriki,
 /area/maintenance/substation/tram_control)
 "cMP" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/cable/heavyduty{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/catwalk,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/effect/landmark/redspaceexit,
+/obj/machinery/light/small{
+	dir = 4
+	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/substation/tram_control)
 "cMQ" = (
@@ -68359,81 +68364,54 @@
 /turf/simulated/floor/plating,
 /area/maintenance/incinerator)
 "cMR" = (
-/obj/machinery/atmospherics/unary/vent_pump/on{
-	dir = 4
-	},
-/obj/structure/catwalk,
-/turf/simulated/floor/plating/turfpack/muriki,
-/area/maintenance/substation/tram_control)
-"cMS" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "0-2"
-	},
-/obj/structure/cable/orange{
-	icon_state = "0-5"
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 10
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 6
-	},
-/obj/structure/catwalk,
-/turf/simulated/floor/plating/turfpack/muriki,
-/area/maintenance/substation/tram_control)
-"cMT" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 8
-	},
-/obj/structure/catwalk,
-/obj/effect/landmark/redspaceexit,
-/obj/machinery/light/small{
 	dir = 4
 	},
-/turf/simulated/floor/plating/turfpack/muriki,
-/area/maintenance/substation/tram_control)
-"cMU" = (
-/obj/structure/railing,
-/obj/machinery/power/apc{
-	dir = 1;
-	name = "north bump";
-	pixel_y = 24;
-	nightshift_setting = 2
+/obj/structure/railing{
+	dir = 4
 	},
-/obj/structure/cable/orange{
-	icon_state = "0-4"
-	},
+/obj/effect/landmark/pengmark,
 /obj/machinery/camera/motion/command{
 	dir = 4;
 	c_tag = "COM - Tram Control Breaker"
 	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/substation/tram_control)
-"cMV" = (
-/obj/structure/railing,
-/obj/machinery/power/breakerbox/activated{
-	RCon_tag = "Tram Control Breaker";
-	name = "Tram Control Breaker"
+"cMS" = (
+/obj/structure/catwalk,
+/obj/structure/cable/heavyduty{
+	icon_state = "0-2"
+	},
+/obj/machinery/power/apc{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24;
+	nightshift_setting = 2
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
 	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/substation/tram_control)
-"cMW" = (
-/obj/structure/railing,
-/obj/structure/cable/orange{
-	icon_state = "8-10"
+"cMT" = (
+/obj/machinery/computer/shuttle_control/multi{
+	name = "tram control console";
+	shuttle_tag = "Station Tram";
+	dir = 8
 	},
+/obj/structure/catwalk,
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/substation/tram_control)
 "cMX" = (
 /turf/simulated/wall,
 /area/maintenance/substation/tram_control)
 "cMY" = (
-/obj/machinery/computer/shuttle_control/multi{
-	name = "tram control console";
-	shuttle_tag = "Station Tram";
-	dir = 1
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
 	},
-/obj/structure/catwalk,
+/obj/structure/railing{
+	dir = 4
+	},
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/substation/tram_control)
 "cMZ" = (
@@ -103142,7 +103120,7 @@ kwU
 kwU
 kwU
 kwU
-cMN
+kwU
 cMN
 cMN
 cMN
@@ -103304,8 +103282,8 @@ kwU
 kwU
 kwU
 kwU
+kwU
 cMN
-cMU
 cMR
 cMY
 cMN
@@ -103466,8 +103444,8 @@ kwU
 kwU
 kwU
 kwU
+kwU
 cMN
-cMV
 cMS
 cMP
 cMO
@@ -103628,8 +103606,8 @@ kwU
 kwU
 kwU
 kwU
+kwU
 cMN
-cMW
 cMT
 cMN
 cMN
@@ -103790,7 +103768,7 @@ kwU
 kwU
 kwU
 kwU
-cMN
+kwU
 cMN
 cMN
 cMN
