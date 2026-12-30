@@ -58,7 +58,7 @@
 	var/slowdown = 0 // How much clothing is slowing you down. Negative values speeds you up
 	var/canremove = TRUE //Mostly for Ninja code at this point but basically will not allow the item to be removed if set to 0. /N
 	var/list/armor = list("melee" = 0, "bullet" = 0, "laser" = 0,"energy" = 0, "bomb" = 0, "bio" = 0, "rad" = 0)
-	var/list/allowed = null //suit storage stuff.
+	var/datum/shared_list/allowed = null //suit storage stuff.
 	var/obj/item/uplink/hidden/hidden_uplink = null // All items can have an uplink hidden inside, just remember to add the triggers.
 	var/zoomdevicename = null //name used for message when binoculars/scope is used
 	var/zoom = FALSE // if the item is currently zoomed in with a remote view, do not set manually. Handled by remote_view component.
@@ -85,11 +85,11 @@
 		)
 	If index term exists and icon_override is not set, this sprite sheet will be used.
 	*/
-	var/list/sprite_sheets
+	var/datum/shared_list/sprite_sheets
 
 	// Species-specific sprite sheets for inventory sprites
 	// Works similarly to worn sprite_sheets, except the alternate sprites are used when the clothing/refit_for_species() proc is called.
-	var/list/sprite_sheets_obj
+	var/datum/shared_list/sprite_sheets_obj
 
 	var/toolspeed = 1 // This is a multipler on how 'fast' a tool works.  e.g. setting this to 0.5 will make the tool work twice as fast.
 	var/attackspeed = DEFAULT_ATTACK_COOLDOWN // How long click delay will be when using this, in 1/10ths of a second. Checked in the user's get_attack_speed().
@@ -150,6 +150,10 @@
 
 /obj/item/Initialize(mapload)
 	. = ..()
+
+	allowed = SHAREDLIST(allowed)
+	sprite_sheets = SHAREDLIST(sprite_sheets)
+	sprite_sheets_obj = SHAREDLIST(sprite_sheets_obj)
 
 	for(var/path in actions_types)
 		add_item_action(path)
@@ -608,11 +612,12 @@ GLOBAL_LIST_INIT(slot_flags_enumeration, list(
 				if(!disable_warning)
 					to_chat(H, span_warning("You need a suit before you can attach this [name]."))
 				return 0
-			if(!H.wear_suit.allowed)
+			var/list/check_species_list = H.wear_suit.allowed?.get_list()
+			if(!check_species_list)
 				if(!disable_warning)
 					to_chat(usr, span_warning("You somehow have a suit with no defined allowed items for suit storage, stop that."))
 				return 0
-			if( !(istype(src, /obj/item/pda) || istype(src, /obj/item/pen) || is_type_in_list(src, H.wear_suit.allowed)) )
+			if( !(istype(src, /obj/item/pda) || istype(src, /obj/item/pen) || is_type_in_list(src, check_species_list)) )
 				return 0
 		if(slot_legcuffed) //Going to put this check above the handcuff check because the survival of the universe depends on it.
 			if(!istype(src, /obj/item/handcuffs/legcuffs)) //Putting it here might actually do nothing.
@@ -977,8 +982,9 @@ GLOBAL_LIST_EMPTY(blood_overlays_by_type)
 	var/species_sheet
 
 	//2: species-specific sprite sheets (skipped for inhands)
-	if(LAZYLEN(sprite_sheets) && !inhands)
-		species_sheet = sprite_sheets[body_type]
+	var/list/sprite_list = sprite_sheets?.get_list()
+	if(LAZYLEN(sprite_list) && !inhands)
+		species_sheet = sprite_list[body_type]
 		if(species_sheet)
 			if(icon_exists(species_sheet, icon_state)) //Checks to make sure our custom sheet actually HAS the icon_state
 				return species_sheet

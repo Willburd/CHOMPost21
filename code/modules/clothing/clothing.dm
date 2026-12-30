@@ -4,7 +4,7 @@
 	drop_sound = 'sound/items/drop/clothing.ogg'
 	pickup_sound = 'sound/items/pickup/clothing.ogg'
 	resistance_flags = FLAMMABLE
-	var/list/species_restricted = null //Only these species can wear this kit.
+	var/datum/shared_list/species_restricted = null //Only these species can wear this kit.
 
 	var/list/accessories
 	var/list/valid_accessory_slots
@@ -35,17 +35,16 @@
 	return
 
 /obj/item/clothing/Initialize(mapload)
+	species_restricted = SHAREDLIST(species_restricted)
 	. = ..()
 	if(starting_accessories)
 		for(var/T in starting_accessories)
 			var/obj/item/clothing/accessory/tie = new T(src)
 			src.attach_accessory(null, tie)
+	starting_accessories = null
 	set_clothing_index()
-
-	//VOREStation edit start
 	if(polychromic)
 		verbs |= /obj/item/clothing/proc/change_color
-	//VOREStation edit start
 
 /obj/item/clothing/update_icon()
 	cut_overlays() //This removes all the overlays on the sprite and then goes down a checklist adding them as required.
@@ -79,29 +78,30 @@
 	if (!..())
 		return 0
 
-	if(LAZYLEN(species_restricted) && ishuman(M))
+	var/list/check_species_list = species_restricted?.get_list()
+	if(LAZYLEN(check_species_list) && ishuman(M))
 		var/exclusive = null
 		var/wearable = null
 		var/mob/living/carbon/human/H = M
 
-		if("exclude" in species_restricted)
+		if("exclude" in check_species_list)
 			exclusive = TRUE
 
 		if(H.species)
 			var/our_species = H.species.get_bodytype(H)
 			if(exclusive)
-				if(!(our_species in species_restricted))
+				if(!(our_species in check_species_list))
 					wearable = TRUE
 			else
-				if(our_species in species_restricted)
+				if(our_species in check_species_list)
 					wearable = TRUE
 
 				///Prevent us from wearing clothing that is restricted to vox, werebeast, or teshari. This generally means it's custom designed for them and them only.
-				else if((((SPECIES_VOX in species_restricted) && our_species != SPECIES_VOX) || ((SPECIES_WEREBEAST in species_restricted) && our_species != SPECIES_WEREBEAST) || ((SPECIES_TESHARI in species_restricted) && our_species != SPECIES_TESHARI)))
+				else if((((SPECIES_VOX in check_species_list) && our_species != SPECIES_VOX) || ((SPECIES_WEREBEAST in check_species_list) && our_species != SPECIES_WEREBEAST) || ((SPECIES_TESHARI in check_species_list) && our_species != SPECIES_TESHARI)))
 					wearable = FALSE
 
 				///Prevent us from from wearing clothing if we ARE a teshari or werebeast. This is due to these two having different anatomy that don't fix most clothing.
-				else if((our_species == SPECIES_TESHARI || our_species == SPECIES_WEREBEAST) && !LAZYACCESS(sprite_sheets, our_species)) //teshari and werebeasts must have their own sprites. Vox can get away...somewhat
+				else if((our_species == SPECIES_TESHARI || our_species == SPECIES_WEREBEAST) && !LAZYACCESS(sprite_sheets?.get_list(), our_species)) //teshari and werebeasts must have their own sprites. Vox can get away...somewhat
 					wearable = FALSE
 				else
 					wearable = TRUE
@@ -162,28 +162,32 @@
 		return //this item doesn't use the species_restricted system
 
 	//Set species_restricted list
+	var/list/new_species_list = null
 	switch(target_species)
 		if(SPECIES_HUMAN, SPECIES_SKRELL)	//humanoid bodytypes
-			species_restricted = SPECIES_HUMANOID_CAN_WEAR
+			new_species_list = SPECIES_HUMANOID_CAN_WEAR
 		if(SPECIES_UNATHI)
-			species_restricted = SPECIES_UNATHI_CAN_WEAR
+			new_species_list = SPECIES_UNATHI_CAN_WEAR
 		if(SPECIES_TAJARAN)
-			species_restricted = SPECIES_TAJARAN_CAN_WEAR
+			new_species_list = SPECIES_TAJARAN_CAN_WEAR
 		if(SPECIES_VULPKANIN)
-			species_restricted = SPECIES_VULPKANIN_CAN_WEAR
+			new_species_list = SPECIES_VULPKANIN_CAN_WEAR
 		if(SPECIES_SERGAL)
-			species_restricted = SPECIES_SERGAL_CAN_WEAR
+			new_species_list = SPECIES_SERGAL_CAN_WEAR
 		if("Metamorphic")
-			if(sprite_sheets[SPECIES_TESHARI]) //We have a custom teshari species sprite. Sorry teshari, but otherwise the fallback looks awful on you.
-				species_restricted = SPECIES_ALL_CAN_WEAR
+			var/list/sprite_list = sprite_sheets?.get_list()
+			if(sprite_list && sprite_list[SPECIES_TESHARI]) //We have a custom teshari species sprite. Sorry teshari, but otherwise the fallback looks awful on you.
+				new_species_list = SPECIES_ALL_CAN_WEAR
 			else
-				species_restricted = SPECIES_ALL_BUT_TESHARI_CAN_WEAR
+				new_species_list = SPECIES_ALL_BUT_TESHARI_CAN_WEAR
 		else
-			species_restricted = list(target_species)
+			new_species_list = list(target_species)
+	species_restricted = SHAREDLIST(new_species_list)
 
 	//Set icon
-	if (sprite_sheets_obj && (target_species in sprite_sheets_obj))
-		icon = sprite_sheets_obj[target_species]
+	var/list/sprite_obj_list = sprite_sheets_obj?.get_list()
+	if (sprite_obj_list && (target_species in sprite_obj_list))
+		icon = sprite_obj_list[target_species]
 	else
 		icon = initial(icon)
 
@@ -570,10 +574,11 @@
 		add_overlay(helmet_light)
 
 		// Generate and cache the on-mob icon, which is used in update_inv_head().
+		var/list/sprite_list = sprite_sheets?.get_list()
 		var/body_type = (H && H.species.get_bodytype(H))
-		var/cache_key = "[light_overlay][body_type && LAZYACCESS(sprite_sheets, body_type) ? body_type : ""]"
+		var/cache_key = "[light_overlay][body_type && LAZYACCESS(sprite_list, body_type) ? body_type : ""]"
 		if(!GLOB.light_overlay_cache[cache_key])
-			var/use_icon = LAZYACCESS(sprite_sheets, body_type) || 'icons/mob/light_overlays.dmi'
+			var/use_icon = LAZYACCESS(sprite_list, body_type) || 'icons/mob/light_overlays.dmi'
 			GLOB.light_overlay_cache[cache_key] = image(icon = use_icon, icon_state = "[light_overlay]")
 
 	else if(helmet_light)
@@ -1227,10 +1232,11 @@
 		H = src.loc
 
 	var/icon/under_icon
+	var/list/sprite_list = sprite_sheets?.get_list()
 	if(icon_override && rolled_down_icon_override)
 		under_icon = icon_override
-	else if(H && LAZYACCESS(sprite_sheets, H.species.get_bodytype(H)))
-		under_icon = sprite_sheets[H.species.get_bodytype(H)]
+	else if(H && LAZYACCESS(sprite_list, H.species.get_bodytype(H)))
+		under_icon = sprite_list[H.species.get_bodytype(H)]
 	else if(LAZYACCESS(item_icons, slot_w_uniform_str))
 		under_icon = item_icons[slot_w_uniform_str]
 	else if (icon_exists(rolled_down_icon, worn_state))
@@ -1250,10 +1256,11 @@
 		H = src.loc
 
 	var/icon/under_icon
+	var/list/sprite_list = sprite_sheets?.get_list()
 	if(icon_override && rolled_sleeves_icon_override)
 		under_icon = icon_override
-	else if(H && LAZYACCESS(sprite_sheets, H.species.get_bodytype(H)))
-		under_icon = sprite_sheets[H.species.get_bodytype(H)]
+	else if(H && LAZYACCESS(sprite_list, H.species.get_bodytype(H)))
+		under_icon = sprite_list[H.species.get_bodytype(H)]
 	else if(LAZYACCESS(item_icons, slot_w_uniform_str))
 		under_icon = item_icons[slot_w_uniform_str]
 	else if (icon_exists(rolled_down_sleeves_icon, worn_state))
