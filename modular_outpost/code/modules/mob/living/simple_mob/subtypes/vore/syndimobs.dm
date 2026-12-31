@@ -138,16 +138,7 @@
 
 //Apparently default wolftaurs have these, so giving these guys their own
 /mob/living/simple_mob/vore/wolftaur/syndicate/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The taur gripped you firmly, their helmet retracting just long enough to jam your struggling shape down their throat, as you were sent down... into the forestomach, and right on down into that low hanging hammock underneath them.. normally spacious, now crushed in that tight armored suit, helping the stomach to knead and churn into you. You've gone from station defender, to a to-go meal for the mercenary... here's hoping your allies will rescue you before you're digested, or worse... kidnapped."
-	B.mode_flags = DM_FLAG_THICKBELLY
-	B.digest_brute = 2
-	B.digest_burn = 2
-	B.digest_oxy = 1
-	B.digestchance = 100
-	B.absorbchance = 0
-	B.escapechance = 5
-	B.selective_preference = DM_DIGEST
-	B.escape_stun = 5
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/synditaur(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data)
+	default_belly.escape_stun = 0.5 SECONDS
+	return default_belly

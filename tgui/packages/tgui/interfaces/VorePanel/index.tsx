@@ -37,6 +37,7 @@ export const VorePanel = () => {
     inside,
     our_bellies,
     selected,
+    max_egg_cycles,
     soulcatcher,
     abilities,
     prefs,
@@ -68,6 +69,7 @@ export const VorePanel = () => {
       activeVoreTab={active_vore_tab}
       our_bellies={our_bellies}
       selected={selected}
+      max_egg_cycles={max_egg_cycles}
       show_pictures={show_pictures}
       host_mobtype={host_mobtype}
       icon_overflow={icon_overflow}
