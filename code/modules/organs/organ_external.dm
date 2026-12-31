@@ -1586,14 +1586,16 @@ Note that amputating the affected organ does in fact remove the infection from t
 				return 1
 
 /obj/item/organ/external/proc/is_hidden_by_sprite_accessory(clothing_only = FALSE)			// Clothing only will mean the check should only be used in places where we want to hide clothing icon, not organ itself.
-	if(owner && owner.tail_style && owner.tail_style.hide_body_parts && (organ_tag in owner.tail_style.hide_body_parts))
+	var/list/tail_hidden_parts = owner?.tail_style?.hide_body_parts?.get_list()
+	if(tail_hidden_parts && (organ_tag in tail_hidden_parts))
 		return 1
 	if(clothing_only && markings.len)
 		for(var/M in markings)
 			if(!markings[M]["on"]) //If the marking is off, the organ isn't hidden by it.
 				continue
 			var/datum/sprite_accessory/marking/mark = markings[M]["datum"]
-			if(mark.hide_body_parts && (organ_tag in mark.hide_body_parts))
+			var/list/marking_hidden_parts = mark.hide_body_parts?.get_list()
+			if(marking_hidden_parts && (organ_tag in marking_hidden_parts))
 				return 1
 
 #undef DROPLIMB_THRESHOLD_EDGE
