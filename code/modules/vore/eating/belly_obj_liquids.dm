@@ -212,21 +212,21 @@
 		// Outpost 21 edit begin - Spoods
 		if(REAGENT_SPIDEREGG)
 			generated_reagents = list(REAGENT_ID_SPIDEREGG = 1)
-			if(reagent_name in our_reagents)
-				reagent_name = lowertext(REAGENT_SPIDEREGG)
+			if(belly_data.reagent_name in our_reagents)
+				belly_data.reagent_name = lowertext(REAGENT_SPIDEREGG)
 			gen_amount = 1
 			gen_cost = 20
-			reagentid = REAGENT_ID_SPIDEREGG
+			belly_data.reagentid = REAGENT_ID_SPIDEREGG
 			reagentcolor = "#efe9e9"
 		// Outpost 21 edit end
 		// Outpost 21 edit begin - Coffee machine belly
 		if(REAGENT_COFFEE)
 			generated_reagents = list(REAGENT_ID_COFFEE = 1)
-			if(reagent_name in our_reagents)
-				reagent_name = lowertext(REAGENT_COFFEE)
+			if(belly_data.reagent_name in our_reagents)
+				belly_data.reagent_name = lowertext(REAGENT_COFFEE)
 			gen_amount = 1
 			gen_cost = 10
-			reagentid = REAGENT_ID_COFFEE
+			belly_data.reagentid = REAGENT_ID_COFFEE
 			reagentcolor = "#482000"
 		// Outpost 21 edit end
 		if(REAGENT_ETHANOL)

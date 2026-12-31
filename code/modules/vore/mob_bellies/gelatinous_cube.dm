@@ -12,6 +12,7 @@
 	escapechance = 10
 	escapetime = 5 SECONDS
 	selective_preference = DM_DIGEST
+	item_digest_mode = IM_DIGEST_FOOD
 
 /datum/belly_data/basic/gelatinous_cube/New(mob/owner)
 	return

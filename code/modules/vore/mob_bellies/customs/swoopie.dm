@@ -25,6 +25,10 @@
 	reagent_name = "caustic trash-sludge"
 	custom_reagentcolor = "#3c3030"
 	reagent_touches = FALSE
+	// Outpost 21 edit begin - Escapable swoopies
+	escapable = B_ESCAPABLE_DEFAULT
+	escapechance = 10
+	// Outpost 21 edit end
 
 /datum/belly_data/swoopie_throat
 	affects_vore_sprites = TRUE
