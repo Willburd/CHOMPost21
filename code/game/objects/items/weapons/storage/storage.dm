@@ -17,10 +17,10 @@
 	show_messages = 1
 	matter = list(MAT_FIBERS = 50) //CHOMPAdd
 
-	/// List of objects which this item can store (if set, it can't store anything else). Becomes linked to a global list after init. See: update_storage_filters()
-	var/list/can_hold
+	/// List of objects which this item can store (if set, it can't store anything else).
+	var/datum/shared_list/can_hold
 	/// List of objects which this item can't store (in effect only if can_hold isn't set)
-	var/list/cant_hold
+	var/datum/shared_list/cant_hold
 	/// List of mobs which are currently seeing the contents of this item's storage
 	var/list/is_seeing
 
@@ -57,6 +57,9 @@
 	var/special_handling = FALSE
 
 /obj/item/storage/Initialize(mapload)
+	can_hold = SHAREDLIST(can_hold)
+	cant_hold = SHAREDLIST(cant_hold)
+
 	. = ..()
 
 	if(allow_quick_empty)
@@ -110,8 +113,6 @@
 		update_icon()
 
 	calibrate_size()
-
-	can_hold = update_storage_filters(src, can_hold)
 
 /obj/item/storage/Destroy()
 	close_all()
@@ -455,14 +456,16 @@
 			to_chat(usr, span_notice("[src] is full, make some space."))
 		return 0 //Storage item is full
 
-	if(LAZYLEN(can_hold) && !is_type_in_list(W, can_hold))
+	var/list/can_hold_list = can_hold?.get_list()
+	if(LAZYLEN(can_hold_list) && !is_type_in_list(W, can_hold_list))
 		if(!stop_messages)
 			if (istype(W, /obj/item/hand_labeler))
 				return 0
 			to_chat(usr, span_notice("[src] cannot hold [W]."))
 		return 0
 
-	if(LAZYLEN(cant_hold) && is_type_in_list(W, cant_hold))
+	var/list/cant_hold_list = cant_hold?.get_list()
+	if(LAZYLEN(cant_hold_list) && is_type_in_list(W, cant_hold_list))
 		if(!stop_messages)
 			to_chat(usr, span_notice("[src] cannot hold [W]."))
 		return 0
@@ -777,14 +780,14 @@
 /obj/item/storage/proc/make_exact_fit()
 	storage_slots = contents.len
 
-	LAZYCLEARLIST(can_hold)
-	can_hold = list()
+	var/list/new_can_hold = list()
 	max_w_class = 0
 	max_storage_space = 0
 	for(var/obj/item/I in src)
-		can_hold[I.type]++
+		new_can_hold[I.type]++
 		max_w_class = max(I.w_class, max_w_class)
 		max_storage_space += I.get_storage_cost()
+	can_hold = SHAREDLIST(new_can_hold)
 
 /*
  * Trinket Box - READDING SOON
