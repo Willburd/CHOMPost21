@@ -12,7 +12,6 @@
 	health = 110
 
 	vore_bump_chance = 2
-	vore_default_mode = DM_HOLD
 	vore_active = TRUE
 	vore_standing_too = FALSE
 	vore_pounce_chance = 0
@@ -26,6 +25,11 @@
 		"Eyes" = "#3bbdf0",
 		"Blood" = "#e1960c"
 	)
+
+/mob/living/simple_mob/vore/alienanimals/chu/chips/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/chu/chips(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, 2 SECONDS, 3 SECONDS)
+	return default_belly
 
 /mob/living/simple_mob/vore/alienanimals/chu/chips/update_icon()
 	. = ..()

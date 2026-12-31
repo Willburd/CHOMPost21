@@ -6,10 +6,9 @@
 	speak = list("*weh","Who're you?","Hello~", "Fuck", "You're cute, Trashfire", "How did they die this time?", "I'm so bored", "!moans", "Who's a good space parasite?", "*merp", "Let me brush your teeth!", "NO! Spit that out!", "Spit me out!", "Good morning", "Dah", "Pinche coyo", "Ne", "OFFICER NEEDING HELP", "Sup") //some pre-sampled lines so it doesn't freak out. //Added some more from our local RD, and some references.
 	//Vore Section
 	vore_capacity = 2
-	vore_digest_chance = 70 //He's greedy
 	vore_pounce_chance = 80
 	vore_bump_chance = 50 //Don't go running through them all the time //Upped from 10 to 50, because people keep feeding him, so he's getting bold~
-	vore_escape_chance = 10
+
 
 /mob/living/simple_mob/animal/synx/ai/pet/grins/Initialize(mapload)
 	//Configure speaker list for their name
@@ -26,6 +25,11 @@
 	overlay_colors["Eyes"] = "#FF0000"
 	has_collar = TRUE
 	. = ..()
+
+/mob/living/simple_mob/animal/synx/ai/pet/grins/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/synx/grins(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data)
+	return default_belly
 
 /mob/living/simple_mob/animal/synx/ai/pet/synth/goodboy
 	//hostile = 0
