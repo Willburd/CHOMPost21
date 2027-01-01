@@ -138,8 +138,6 @@
 	balloon_alert(user, "transfered [trans] units to [target]")
 	if(!QDELETED(target) && target.reagents) // Outpost 21 edit - Check PPE
 		target.reagents.ppe_affect(user)
-	return 1
-
 	return TRUE
 
 /obj/item/reagent_containers/extrapolator_act(mob/living/user, obj/item/extrapolator/extrapolator, dry_run = FALSE)
