@@ -1,0 +1,7 @@
+/datum/controller/subsystem/media_tracks/proc/reload_all_tracks()
+	all_tracks.Cut()
+	jukebox_tracks.Cut()
+	lobby_tracks.Cut()
+	casino_tracks.Cut()
+	load_tracks()
+	sort_tracks()

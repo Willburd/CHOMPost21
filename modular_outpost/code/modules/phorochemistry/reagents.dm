@@ -208,3 +208,7 @@
 	color = "#61E34F"
 	supply_conversion_value = REFINERYEXPORT_VALUE_COMMON
 	industrial_use = REFINERYEXPORT_REASON_WEAPONS
+
+/datum/reagent/nocturnol/affect_blood(mob/living/carbon/M, alien, removed)
+	. = ..()
+	M.add_chemical_effect(CE_DARKSIGHT, 1)

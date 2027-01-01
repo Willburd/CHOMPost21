@@ -47,7 +47,6 @@
 	pass_flags = PASSTABLE
 
 	vore_active = TRUE
-	vore_default_mode = DM_HOLD
 	vore_standing_too = TRUE
 	vore_capacity = 2
 	vore_pounce_chance = 40
@@ -72,6 +71,12 @@
 		"Eyes" = "#FFFFFF",
 		"Blood" = "#FFFFFF"
 	)
+
+/mob/living/simple_mob/vore/alienanimals/chu/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/chu(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, 2 SECONDS, 3 SECONDS)
+	default_belly.escape_stun = 0.5 SECONDS
+	return default_belly
 
 /mob/living/simple_mob/vore/alienanimals/chu/Initialize(mapload)
 	. = ..()
