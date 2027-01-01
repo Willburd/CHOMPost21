@@ -140,10 +140,10 @@
 /area/specialty/redspace)
 "aaz" = (
 /obj/machinery/door/airlock/centcom/nameddorm{
-	matchnames = list("Tasesii","Pioneer");
-	name = "Tasesii's Residence"
+	matchnames = list("Tasesii","P10-N33R");
+	name = "Tasesii and P10-N33R's Residence"
 	},
-/turf/simulated/floor/wood,
+/turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
 "aaA" = (
 /obj/structure/table/standard,
@@ -909,7 +909,7 @@
 	pixel_y = 2;
 	pixel_x = -6
 	},
-/obj/structure/sign/painting{
+/obj/structure/sign/calendar{
 	pixel_y = 32
 	},
 /turf/simulated/floor/wood/oak/panel,
@@ -976,37 +976,9 @@
 /obj/structure/table/marble,
 /turf/simulated/floor/tiled/white,
 /area/centcom/living)
-"acn" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 10
-	},
-/obj/item/tool/screwdriver,
-/obj/item/tool/wrench{
-	pixel_x = 6;
-	pixel_y = -6
-	},
-/obj/item/tool/wirecutters{
-	pixel_y = -7
-	},
-/turf/unsimulated/floor/reinforced/turfpack,
-/area/centcom/living)
 "aco" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 6
-	},
-/turf/unsimulated/floor/reinforced/turfpack,
-/area/centcom/living)
-"acp" = (
-/obj/structure/table/oak{
-	pixel_x = -2;
-	pixel_y = -2
-	},
-/turf/simulated/floor/wood/oak/panel,
-/area/centcom/living)
-"acq" = (
 /obj/structure/closet/crate/large/einstein{
-	pixel_x = -9;
-	pixel_y = -4
+	pixel_y = 0
 	},
 /obj/item/stack/cable_coil/random{
 	pixel_y = 8;
@@ -1019,6 +991,21 @@
 /obj/item/airlock_electronics{
 	pixel_y = -12;
 	pixel_x = -10
+	},
+/obj/item/tool/wirecutters{
+	pixel_y = -7
+	},
+/obj/item/tool/screwdriver,
+/obj/item/tool/wrench{
+	pixel_x = 6;
+	pixel_y = -6
+	},
+/turf/simulated/floor/wood/oak/panel,
+/area/centcom/living)
+"acp" = (
+/obj/structure/table/oak{
+	pixel_x = -2;
+	pixel_y = -2
 	},
 /turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
@@ -1044,22 +1031,6 @@
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/centcom/living)
-"act" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 8
-	},
-/obj/effect/decal/cleanable/blood/oil/streak{
-	pixel_x = 13;
-	pixel_y = 1
-	},
-/turf/unsimulated/floor/reinforced/turfpack,
-/area/centcom/living)
-"acu" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 4
-	},
-/turf/unsimulated/floor/reinforced/turfpack,
-/area/centcom/living)
 "acv" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 8
@@ -1081,35 +1052,21 @@
 /turf/simulated/floor/carpet/oracarpet,
 /area/centcom/living)
 "acx" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 9
-	},
-/obj/item/robot_parts/robot_component/actuator{
-	pixel_x = -3;
-	pixel_y = -6
-	},
-/obj/item/robot_parts/robot_component{
-	pixel_y = 2;
-	pixel_x = 6
-	},
-/turf/unsimulated/floor/reinforced/turfpack,
+/obj/structure/table/rack/shelf/wood,
+/obj/item/toy/plushie/teshari/y_yw,
+/turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
 "acy" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 5
-	},
-/obj/structure/sign/painting{
-	pixel_y = 32
-	},
-/obj/item/kit{
-	name = "Pioneer's Spare Parts"
-	},
-/turf/unsimulated/floor/reinforced/turfpack,
+/obj/machinery/recharge_station,
+/turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
 "acz" = (
-/obj/structure/sign/calendar{
-	pixel_y = 32
+/obj/structure/closet/cabinet{
+	pixel_y = 4;
+	pixel_x = 10;
+	name = "Pio's Wardrobe"
 	},
+/obj/item/toy/plushie/jil,
 /turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
 "acA" = (
@@ -1133,6 +1090,10 @@
 	pixel_x = -7;
 	pixel_y = 12;
 	name = "teleportation scroll"
+	},
+/obj/item/clothing/head/paper_crown{
+	pixel_y = 13;
+	pixel_x = 6
 	},
 /turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
@@ -6900,6 +6861,10 @@
 	},
 /turf/unsimulated/floor/steel,
 /area/centcom/main_hall)
+"apb" = (
+/obj/structure/simple_door/wood,
+/turf/simulated/floor/wood/oak/panel,
+/area/centcom/living)
 "apc" = (
 /obj/effect/floor_decal/corner/blue{
 	dir = 10
@@ -56441,11 +56406,11 @@ nMI
 eHO
 aas
 acx
-act
-acn
+abV
+acp
 aaw
 aaw
-gqN
+liv
 aaw
 aas
 tPH
@@ -56603,7 +56568,7 @@ afm
 yfb
 aas
 acy
-acu
+abV
 aco
 aaw
 acg
@@ -56766,7 +56731,7 @@ sdB
 aas
 acz
 abV
-acp
+abV
 aaw
 ach
 abV
@@ -56928,7 +56893,7 @@ ooL
 aas
 acA
 abV
-acq
+abV
 aaw
 aci
 abV
@@ -57091,7 +57056,7 @@ aas
 acB
 abV
 abV
-gqN
+apb
 abV
 abV
 abV
