@@ -287,7 +287,8 @@
 		var/datum/sprite_accessory/S = GLOB.hair_styles_list[hairstyle]
 		if(S.name == DEVELOPER_WARNING_NAME)
 			continue
-		if(!(pref_species in S.species_allowed) && (!custom_base || !(custom_base in S.species_allowed)))
+		var/list/allowed_species_list = S.species_allowed?.get_list()
+		if(!(pref_species in allowed_species_list) && (!custom_base || !(custom_base in allowed_species_list)))
 			continue
 		if(!S.can_be_selected && (!client || !check_rights_for(client, R_HOLDER)))
 			continue
@@ -308,7 +309,8 @@
 			continue
 		if(bio_gender == FEMALE && S.gender == MALE)
 			continue
-		if(!(pref_species in S.species_allowed) && (!custom_base || !(custom_base in S.species_allowed)))
+		var/list/allowed_species_list = S.species_allowed?.get_list()
+		if(!(pref_species in allowed_species_list) && (!custom_base || !(custom_base in allowed_species_list)))
 			continue
 		if(!S.can_be_selected && (!client || !check_rights_for(client, R_HOLDER)))
 			continue

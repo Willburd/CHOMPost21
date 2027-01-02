@@ -47,7 +47,6 @@
 	var/cell_type =  /obj/item/cell/high
 	var/air_type =   /obj/item/tank/oxygen
 
-
 	//Component/device holders.
 	var/obj/item/tank/air_supply                       // Air tank, if any.
 	var/obj/item/clothing/shoes/boots = null                  // Deployable boots, if any.
@@ -623,8 +622,9 @@
 		var/species_icon = default_mob_icon
 		// Since setting mob_icon will override the species checks in
 		// update_inv_wear_suit(), handle species checks here.
-		if(wearer && LAZYACCESS(sprite_sheets, wearer.species.get_bodytype(wearer)))
-			species_icon = sprite_sheets[wearer.species.get_bodytype(wearer)]
+		var/list/sprite_list = sprite_sheets?.get_list()
+		if(wearer && LAZYACCESS(sprite_list, wearer.species.get_bodytype(wearer)))
+			species_icon = sprite_list[wearer.species.get_bodytype(wearer)]
 		mob_icon = icon(icon = species_icon, icon_state = "[icon_state]")
 
 	chest.cut_overlays()

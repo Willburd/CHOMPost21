@@ -104,7 +104,7 @@ GLOBAL_LIST_EMPTY(turf_edge_cache)
 // This proc adds a 'layer' on top of the turf.
 /* CHOMP Removal start
 /turf/simulated/floor/outdoors/proc/promote(new_turf_type)
-	var/list/new_turf_layer_list = turf_layers.Copy()
+	var/list/new_turf_layer_list = turf_layers.get_list()
 	var/list/coords = list(x, y, z)
 
 	new_turf_layer_list.Add(src.type)
@@ -112,19 +112,19 @@ GLOBAL_LIST_EMPTY(turf_edge_cache)
 	ChangeTurf(new_turf_type)
 	var/turf/simulated/floor/outdoors/T = locate(coords[1], coords[2], coords[3])
 	if(istype(T))
-		T.turf_layers = new_turf_layer_list.Copy()
+		T.turf_layers = SHAREDLIST(new_turf_layer_list)
 
 // This proc removes the topmost layer.
 /turf/simulated/floor/outdoors/proc/demote()
 	if(!turf_layers.len)
 		return // Cannot demote further.
-	var/list/new_turf_layer_list = turf_layers.Copy()
+	var/list/new_turf_layer_list = turf_layers.get_list()
 	var/list/coords = list(x, y, z)
 
 	ChangeTurf(pop(new_turf_layer_list))
 	var/turf/simulated/floor/outdoors/T = locate(coords[1], coords[2], coords[3])
 	if(istype(T))
-		T.turf_layers = new_turf_layer_list.Copy()
+		T.turf_layers = SHAREDLIST(new_turf_layer_list)
 CHOMP Removal End */
 // Called by weather processes, and maybe technomancers in the future.
 /turf/simulated/floor/proc/chill()
