@@ -22,7 +22,7 @@
 
 /obj/item/toy/plushie/expie/update_icon()
 	. = ..()
-	item_state_slots = SHARED_LIST(list(slot_r_hand_str = "[icon_state]_R", slot_l_hand_str = "[icon_state]_L", slot_head_str = "[icon_state]_H")) // Hacky
+	item_state_slots = SHAREDLIST(list(slot_r_hand_str = "[icon_state]_R", slot_l_hand_str = "[icon_state]_L", slot_head_str = "[icon_state]_H")) // Hacky
 
 /obj/item/toy/plushie/expie/proc/reagent_splashed(datum/source, datum/reagent/reagent, amount) //spill milk on the expie to make it milky
 	if(istype(src,/obj/item/toy/plushie/expie/milky))
