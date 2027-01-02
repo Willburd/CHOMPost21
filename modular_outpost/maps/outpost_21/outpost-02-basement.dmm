@@ -15155,12 +15155,10 @@
 /area/muriki/atmos/voxdump)
 "aBS" = (
 /obj/machinery/atmospherics/pipe/simple/visible/scrubbers,
-/obj/machinery/atmospherics/pipe/manifold/visible/supply{
-	dir = 4
-	},
 /obj/machinery/light{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/visible/supply,
 /turf/simulated/floor/tiled/techfloor,
 /area/muriki/atmos/voxdump)
 "aBT" = (
@@ -15757,15 +15755,6 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/meter,
-/turf/simulated/floor/tiled/techfloor,
-/area/muriki/atmos/voxdump)
-"aDe" = (
-/obj/machinery/atmospherics/pipe/simple/visible/scrubbers{
-	dir = 4
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
 /turf/simulated/floor/tiled/techfloor,
 /area/muriki/atmos/voxdump)
 "aDf" = (
@@ -16862,7 +16851,6 @@
 /area/engineering/refinery/main)
 "aFb" = (
 /obj/machinery/atmospherics/pipe/simple/visible/black,
-/obj/effect/floor_decal/industrial/warning,
 /obj/machinery/firealarm{
 	dir = 8;
 	pixel_x = -26
@@ -17454,14 +17442,10 @@
 /obj/machinery/atmospherics/pipe/simple/visible/black{
 	dir = 4
 	},
-/obj/effect/floor_decal/industrial/warning{
-	dir = 8
-	},
 /obj/structure/disposalpipe/segment{
 	dir = 4;
 	icon_state = "pipe-c"
 	},
-/obj/structure/catwalk,
 /obj/machinery/meter,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
@@ -17472,7 +17456,6 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/structure/catwalk,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGc" = (
@@ -17480,7 +17463,6 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/structure/catwalk,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGd" = (
@@ -17504,7 +17486,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/structure/catwalk,
+/obj/machinery/meter,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGf" = (
@@ -17954,9 +17936,6 @@
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGQ" = (
-/obj/effect/floor_decal/industrial/warning/corner{
-	dir = 4
-	},
 /obj/machinery/atmospherics/pipe/simple/visible/supply{
 	dir = 5
 	},
@@ -17964,39 +17943,28 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
+/obj/effect/floor_decal/industrial/warning{
+	dir = 4
+	},
 /obj/structure/catwalk,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGR" = (
-/obj/effect/floor_decal/industrial/warning{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/simple/visible/supply{
-	dir = 4
-	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/structure/catwalk,
+/obj/machinery/atmospherics/pipe/simple/visible/universal{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGS" = (
-/obj/effect/floor_decal/industrial/warning/corner{
-	dir = 1
-	},
 /obj/structure/disposalpipe/segment{
 	dir = 8;
 	icon_state = "pipe-c"
 	},
-/obj/machinery/atmospherics/pipe/simple/visible/supply{
-	dir = 4
-	},
-/obj/structure/catwalk,
 /obj/machinery/meter,
-/turf/simulated/floor/plating,
-/area/muriki/atmos/voxdump)
-"aGT" = (
-/obj/machinery/atmospherics/pipe/simple/visible/universal{
+/obj/machinery/atmospherics/pipe/simple/visible/blue{
 	dir = 4
 	},
 /turf/simulated/floor/plating,
@@ -18005,7 +17973,6 @@
 /obj/machinery/atmospherics/pipe/simple/visible/blue{
 	dir = 4
 	},
-/obj/structure/catwalk,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGV" = (
@@ -18019,9 +17986,10 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/machinery/atmospherics/valve/digital/open{
+/obj/machinery/atmospherics/pipe/simple/visible/blue{
 	dir = 4
 	},
+/obj/machinery/meter,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGX" = (
@@ -18033,7 +18001,6 @@
 /obj/machinery/atmospherics/pipe/simple/visible/blue{
 	dir = 9
 	},
-/obj/structure/catwalk,
 /turf/simulated/floor/plating,
 /area/muriki/atmos/voxdump)
 "aGY" = (
@@ -19371,6 +19338,9 @@
 	pixel_x = 6;
 	pixel_y = -25
 	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/muriki/atmos/voxdump)
 "aJz" = (
@@ -19390,6 +19360,9 @@
 	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/muriki/atmos/voxdump)
 "aJA" = (
@@ -19402,15 +19375,20 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay4)
 "aJB" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
@@ -32356,6 +32334,12 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/rnd/hallway/lowmain)
+"bkl" = (
+/obj/machinery/atmospherics/valve/digital/open{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/muriki/atmos/voxdump)
 "bkm" = (
 /obj/structure/sign/christmas/lights{
 	dir = 4
@@ -74848,12 +74832,6 @@
 /obj/item/material/shard,
 /turf/simulated/floor/plating,
 /area/maintenance/oldbridge)
-"dRo" = (
-/obj/machinery/atmospherics/unary/vent_pump/on{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/techfloor,
-/area/muriki/atmos/voxdump)
 "dRR" = (
 /obj/machinery/light{
 	dir = 4
@@ -129492,7 +129470,7 @@ aDc
 aEd
 aFd
 aGb
-aGT
+aGV
 wnH
 cQl
 kXW
@@ -129816,7 +129794,7 @@ voA
 aEf
 aFf
 aGd
-aGV
+bkl
 etm
 cQl
 aJx
@@ -129973,8 +129951,8 @@ adT
 adv
 azI
 aAI
-dRo
-aDe
+fZt
+voA
 aEg
 aFg
 aGe
